@@ -2,11 +2,12 @@
 INVEST.txt — RESUMO CONSOLIDADO DE NOTÍCIAS
 Fontes consultadas (28/11/2026): Times Brasil | CNBC, CNN Brasil Money,
         Valor Econômico, InvestNews e Bloomberg Línea
-Data da consolidação: 28/11/2026 (sábado)
+Data da consolidação: 28/11/2026 (sábado, atualização 21:38 UTC)
 Legenda das fontes: [TB] Times Brasil | CNBC · [CNN] CNN Brasil Money ·
         [VALOR] Valor Econômico · [IN] InvestNews · [BL] Bloomberg Línea
+        [FOLHA] Folha de S.Paulo · [GLOBO] O Globo
 Observação: sábado sem pregão. As cotações abaixo são do último pregão,
-        sexta-feira 27/11/2026; as notícias vão até a manhã de 28/11.
+        sexta-feira 27/11/2026; as notícias vão até 28/11.
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -34,7 +35,10 @@ Observação: sábado sem pregão. As cotações abaixo são do último pregão,
   obrigatórias. Ainda não está definido se a PEC será enviada em 2026; a
   sinalização é de novas medidas por projeto de lei antes do recesso. A
   convocação extraordinária do Congresso em janeiro é considerada remota.
-  [VALOR][CNN][TB]
+  Em live no sábado (28/11), Lula disse que escolheu Trabuco para "gerar
+  confiança" e afirmou que ele "não vai trabalhar contra o povo pobre";
+  declarou que terá de fazer ajustes, mas sem prejudicar os mais vulneráveis.
+  [VALOR][CNN][TB][FOLHA][GLOBO]
 - PCE/JUROS AMERICANOS: o PCE de outubro veio em linha com o esperado,
   0,3% no mês e 3,8% no ano (de 3,6%); o núcleo foi a 3,3%, maior patamar em
   três anos. O PIB do 3º tri foi revisado de 3,4% para 4,3% anualizado. O

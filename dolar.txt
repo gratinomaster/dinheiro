@@ -1,3 +1,4 @@
-Oi! Tudo bem, obrigado. Como posso ajudar?
-
-Data: 28/11/2026
+Dólar comercial (venda) - referência fechamento 27/11/2026 (sábado 28/11/2026 sem pregão)
+USDBRL=X: R$ 5,5156
+Variação no dia: -3,97% | Semana: -7,07%
+Fonte: B3/Yahoo Finance; confirmado em notícias (UOL, CNN Brasil, InfoMoney, Exame) em 28/11/2026

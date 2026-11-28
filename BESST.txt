@@ -1,6 +1,6 @@
 BEST.txt - RELATORIO COMPARATIVO: MELHORES ATIVOS POR SETOR
 
-Data: 28/11/2026 (cotacoes do pregao de 27/11/2026)
+Data: 28/11/2026 21:38 UTC (cotacoes do pregao de 27/11/2026)
 Fontes: INVEST.txt (contexto e cotacoes) e b3_completo_fundamentos.xlsx
         (aba Cotacoes_Atuais_B3, 2007 linhas; fundamentos de 19/10/2026)
 

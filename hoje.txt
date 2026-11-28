@@ -1,6 +1,6 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — hoje.txt
-Data da análise: 28/11/2026 (sábado)
+Data da análise: 28/11/2026 (sábado, atualização 21:38 UTC)
 Fontes: INVEST.txt (notícias consolidadas em 28/11/2026) e
         b3_completo_fundamentos.xlsx (atualizada em 28/11/2026 com
         cotações do pregão de 27/11/2026; fundamentos e proventos
