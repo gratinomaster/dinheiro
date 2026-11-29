@@ -1,14 +1,15 @@
 BESST.txt - RELATÓRIO COMPARATIVO: MELHORES ATIVOS POR SETOR
 
-Data de geração: 28/11/2026
-Fontes: INVEST.txt e b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotação 27/11/2026; fundamentos base Fundamentus 19/10/2026)
+Data de geração: 29/11/2026
+Fontes: INVEST.txt, EXCLUIDOS.txt e b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotação 27/11/2026; fundamentos base Fundamentus 19/10/2026)
+Revisão: arquivos localizados e recarregados em 29/11/2026; os 6 tickers de GPAR/RANDONCORP listados em EXCLUIDOS.txt já não constam da planilha e nenhuma métrica fundamentalista foi alterada desde a última geração, portanto os rankings abaixo foram confirmados.
 
 METODOLOGIA
 - Escopo: ações/units B3 (excluídas séries "F") classificadas nos setores Bancos, Energia, Saneamento, Seguros e Telecomunicações.
 - Métricas usadas: P/L, P/VP, Dividend Yield (%), ROE (%), LPA, Market Cap e cotação; payout estimado = DY * P/L.
 - Filtro de elegibilidade: P/L > 0 e <= 30, P/VP > 0 e <= 15, ROE > 0, DY >= 0. Ativos com métricas ausentes/distorcidas foram desconsiderados no ranking.
 - Score comparativo intra-setor (0-1): 30% ROE + 30% DY + 25% P/L invertido + 15% P/VP invertido. Score é relativo ao setor, não absoluto entre setores.
-- Limitação: a planilha não traz margem líquida/EBITDA diretamente; usei ROE, payout e P/VP como proxies de qualidade/margem financeira.
+- Limitação: a planilha não traz receita por ação ou margem líquida/EBITDA diretamente; usei ROE, payout (DY x P/L) e P/VP como proxies de qualidade/margem financeira.
 
 ====================================================================================================
 RESUMO EXECUTIVO - MELHOR ATIVO POR CATEGORIA
