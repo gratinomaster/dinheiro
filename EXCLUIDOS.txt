@@ -1,29 +1,37 @@
 Empresas excluídas da planilha b3_completo_fundamentos.xlsx
 Data da confirmação: 29/11/2026
 Critérios: OPA vigente/em andamento, recuperação judicial/em andamento, recuperação extrajudicial/em andamento ou falência decretada.
-Total de empresas: 2
-Total de ativos/tickers removidos: 6
+Total de empresas: 1
+Total de ativos/tickers removidos: 2
 
-1) Tickers removidos: GPAR3, GPAR3F
-Empresa: CIA CELG DE PARTICIPAÇÕES - CELGPAR
-Motivo: recuperação extrajudicial em andamento.
-Situação jurídica: cadastro oficial da CVM indica SIT_EMISSOR = EM RECUPERAÇÃO EXTRAJUDICIAL, com início em 01/04/2026, vigente no dataset atualizado em 28/11/2026 (CNPJ 08.560.444/0001-93; CD_CVM 21393).
-Fonte oficial: CVM - Cadastro de Companhias Abertas.
-Links:
-https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-https://dados.cvm.gov.br/api/3/action/package_show?id=cia_aberta-cad
-Data da confirmação: 29/11/2026
-
-2) Tickers removidos: RAPT3, RAPT3F, RAPT4, RAPT4F
-Empresa: RANDONCORP S.A.
+1) Tickers removidos: KEPL3, KEPL3F
+Empresa: KEPLER WEBER S.A.
 Motivo: OPA vigente/em andamento.
-Situação jurídica: OPA facultativa sobre ações RAPT3, com edital entregue em 23/10/2026, leilão realizado em 16/11/2026 e período de aquisição de ações remanescentes até 16/12/2026; exclusão aplicada a todos os tickers da companhia conforme o critério adotado.
-Fonte oficial: CVM/RAD - Oferta pública de aquisição.
+Situação jurídica: Oferta Pública Voluntária Parcial para aquisição de até 61.276.658 ações ordinárias, registrada em 27/11/2026 sob o nº CVM/SRE/OPA/VOL/2026/003, pelo rito de registro automático da Resolução CVM nº 215, com preço de R$ 7,50 por ação e validade até o leilão previsto para 17/12/2026; exclusão aplicada a todos os tickers da companhia conforme o critério adotado.
+Fonte oficial: CVM/RAD - Fato Relevante e edital oficial da Oferta Pública de Aquisição.
 Links:
-https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1579941&numSequencia=1104647&numVersao=1
-https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1590113&numSequencia=1114819&numVersao=1
-https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1590117&numSequencia=1114823&numVersao=1
+https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594630
+https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/f831442c-6ba8-4641-97c4-2caa30efefdf
 Data da confirmação: 29/11/2026
 
-Não foram excluídas AMERICANAS S.A. (recuperação judicial encerrada em 19/10/2026) nem LIGHT S.A. (recuperação judicial encerrada em 09/09/2026), conforme documentos oficiais no CVM/RAD.
+Não foram excluídas AMERICANAS S.A. (recuperação judicial encerrada em 19/10/2026) nem LIGHT S.A. (recuperação judicial encerrada em 09/09/2026), conforme documentos oficiais no CVM/RAD:
+https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
+https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+
+Não foi excluída BRASKEM S.A.: o leilão da OPA ocorreu em 16/10/2026 e o período de Aquisições Supervenientes terminou em 16/11/2026, conforme CVM/RAD:
+https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578099&numSequencia=1102805&numVersao=1
+
+Não foi excluída NORDON INDUSTRIAS METALURGICAS S.A. (NORD3, NORD3F): o cadastro da CVM indica SIT_EMISSOR = PARALISADA, situação que não corresponde aos quatro critérios adotados.
+
+Não foram excluídos GEPA3, GEPA3F, GEPA4 e GEPA4F de RIO PARANAPANEMA ENERGIA S.A. (CNPJ 02.998.301/0001-81): a companhia em recuperação judicial é PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL (CNPJ 60.398.369/0004-79, PMAM3), pessoa jurídica distinta.
+https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+
+Não foi excluído MNDL3 de MUNDIAL S.A. - PRODUTOS DE CONSUMO (CNPJ 88.610.191/0001-54): a massa falida "MUNDIAL ARTEFATOS DE COURO S/A" tem CNPJ 33.042.961/0001-18 e é pessoa jurídica distinta.
+https://www.mundial.com/images/Biftl1sMkn0w.pdf
+https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+
+Demais OPAs consultadas na B3 e na CVM estavam encerradas, revogadas/indeferidas ou em análise sem registro vigente em 29/11/2026:
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/princopas.asp
+
 Nenhuma exclusão por falência decretada foi confirmada nesta rodada.
