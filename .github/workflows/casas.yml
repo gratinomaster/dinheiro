@@ -76,13 +76,104 @@ jobs:
           echo "===================================="
 
           opencode run --dir "$GITHUB_WORKSPACE" \
-            "- **BTG Pactual** (03/11): 10SIM reduziu risco — saíram Itaú, Cury e Axia; entraram CXSE3, UGPA3 e TIMS3; PETR4 segue 15% e 35% em câmbio. Em 19/11 rebaixou o Brasil para neutra (PIB 0,6% e inflação 5,9% em 2027) e zerou consumo.
-- **Itaú BBA** (05/11): trocou EQTL3, BBDC4, DIRR3, BPAC11 e GGBR4 por SBSP3, CPFE3, Cury, XP e WEG. Em 17/11 destacou 6 papéis do 3T (EMBJ3, SMFT3, GGBR4, SAUD3, RDOR3, SBSP3); vê Ibov a 195 mil em 2027 e mantém compra em B3, com alvo cortado de R$ 23 para R$ 16.
-- **Bradesco BBI/Ágora** (06/11): rebaixou B3 para neutra (alvo R$ 16), manteve BTG (R$ 64) e XP (R$ 104) em compra. Em 26/11 elevou o Brasil para *overweight*, MSCI Brazil a 1.920 (+30%) e aumentou peso em XP, BTG, UGPA3 e RENT3, reduzindo SUZB3/EMBJ3/JBS.
-- **XP** (03/11): rebaixou a bolsa para neutra (valor justo do Ibov: 200 mil em 2027); tirou BPAC11 e ROXO34 da Top Ações e incluiu JBS, WEG e CXSE3; WEG subiu para compra (alvo R$ 60). Em 17/11 reforçou preferência por Cury/Direcional/Tenda no setor imobiliário, com MRV como exceção.
-- **Safra** (05 e 24/11): rebaixou Itaú, Bradesco e BB; depois manteve BTG em compra (R$ 64) e cortou XP (US$ 16) e B3 (R$ 17) para neutra, citando risco de recessão, inadimplência e volumes menores.
-- **BB Investimentos**: carteira 5+ com CXSE3, VALE3, ITUB4, PETR4 e VBBR3; na fundamentalista mantém B3SA3, AXIA3, GGBR4, EMBJ3 e WEG. Vê Vale diversificando resultados via cobre.
-- **Santander**: Carteira Valor manteve ITUB4, MULT3, PETR3 e SBSP3, trocou Localiza por Embraer (alvo R$ 143,10); Orizon é sua *top pick* em saneamento/energia e Iguatemi é aposta defensiva.
-- **Genial**: Ibovespa 10+ com PETR4, SUZB3, BBSE3, CXSE3, EMBJ3, GGBR4, FLRY3 e outros; trocou metade da small caps e segue com recomendação baixa de exposição à bolsa (~5%).
-- **J.P. Morgan**: não achei nota datada de novembro; na lista divulgada em dez/2026 eram 8 preferidas (NU, PETR3, VALE3, SUZB3, HYPE3, RENT3, SBSP3, CYRE3). Em 19/11, reportagem do UOL citou JPM entre bancos que reduziram exposição ao Brasil.
-- **Blue3 Research**: sem relatório datado encontrado neste mês; o Stock Guide segue consolidando 111 ações da B3 com preço-alvo, upside e recomendação.
+            veja o que recentemente foi dito por elas e está em consenso
+            salve em CASAS.txt
+            "- **BTG Pactual**
+            - **Itaú BBA** 
+            - **Bradesco BBI/Ágora** 
+            - **XP** 
+            - **Safra**
+            - **BB Investimentos**
+            - **Santander**
+            - **Genial**
+            - **J.P. Morgan**
+            - **Blue3 Research**
+            "
+
+
+
+      # =====================================
+      # 6. Verificar arquivos
+      # =====================================
+      - name: Verificar arquivos atualizados
+        run: |
+          set -euo pipefail
+
+          echo "===================================="
+          echo "ARQUIVOS DO REPOSITÓRIO"
+          echo "===================================="
+
+          git status --short
+
+          echo "===================================="
+          echo "ARQUIVOS DE TEXTO"
+          echo "===================================="
+
+          find . -type f \
+            \( -iname "*.txt" -o -iname "*.md" \) \
+            -not -path "./.git/*" \
+            -print
+
+          echo "===================================="
+          echo "PLANILHAS EXCEL"
+          echo "===================================="
+
+          find . -type f \
+            -iname "*.xlsx" \
+            -not -path "./.git/*" \
+            -print
+
+      # =====================================
+      # 7. Commit e push
+      # =====================================
+      - name: Commit e push para o GitHub
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+
+            echo "Nenhuma alteração para commit."
+
+          else
+
+            git commit -m \
+              "Atualização automática dos arquivos de texto e Excel"
+
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+
+            echo "===================================="
+            echo "COMMIT E PUSH CONCLUÍDOS"
+            echo "===================================="
+
+          fi
+
+      # =====================================
+      # 8. Resumo
+      # =====================================
+      - name: Resumo da execução
+        if: success()
+        run: |
+          echo "===================================="
+          echo "EXECUÇÃO CONCLUÍDA"
+          echo "===================================="
+
+          echo "Solicitação:"
+          echo "Atualizar os 2 arquivos de textos e a planilha Excel."
+
+          echo "Frequência: A cada 1 hora"
+          echo "Destino: Raiz do repositório"
+          echo "Commit: Automático"
+          echo "Push: Automático"
+
+          echo "===================================="
+          
+          
+          
+  
