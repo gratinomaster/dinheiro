@@ -1,3 +1,4 @@
+
 name: CASAS
 
 on:
@@ -36,6 +37,8 @@ jobs:
       # =====================================
       - name: Instalar dependências
         run: |
+          set -euo pipefail
+
           sudo apt-get update
 
           sudo apt-get install -y \
@@ -52,6 +55,8 @@ jobs:
       # =====================================
       - name: Instalar OpenCode
         run: |
+          set -euo pipefail
+
           curl -fsSL https://opencode.ai/install | bash
 
           echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
@@ -62,38 +67,115 @@ jobs:
       # =====================================
       - name: Verificar OpenCode
         run: |
+          set -euo pipefail
+
           opencode --version
 
       # =====================================
-      # 5. Executar solicitação automática
+      # 5. Pesquisar as 10 casas e atualizar
+      # CASAS.txt
       # =====================================
-      - name: Atualizar arquivos de texto e Excel
+      - name: Atualizar CASAS.txt
+        shell: bash
         run: |
           set -euo pipefail
 
           echo "===================================="
-          echo "INICIANDO ATUALIZAÇÃO"
+          echo "INICIANDO PESQUISA DAS 10 CASAS"
           echo "===================================="
 
-          opencode run --dir "$GITHUB_WORKSPACE" \
-            veja o que recentemente foi dito por elas e está em consenso
-            salve em CASAS.txt
-            "- **BTG Pactual**
-            - **Itaú BBA** 
-            - **Bradesco BBI/Ágora** 
-            - **XP** 
-            - **Safra**
-            - **BB Investimentos**
-            - **Santander**
-            - **Genial**
-            - **J.P. Morgan**
-            - **Blue3 Research**
-            "
+          PROMPT=$(cat <<'PROMPT_EOF'
+          Pesquise as recomendações, análises e visões mais recentes das seguintes 10 casas:
 
+          - BTG Pactual
+          - Itaú BBA
+          - Bradesco BBI/Ágora
+          - XP
+          - Safra
+          - BB Investimentos
+          - Santander
+          - Genial
+          - J.P. Morgan
+          - Blue3 Research
 
+          OBJETIVO:
+
+          1. Pesquisar o que cada uma das 10 casas publicou recentemente.
+          2. Identificar recomendações e opiniões individuais.
+          3. Identificar os pontos de consenso entre as instituições.
+          4. Apresentar também as divergências.
+          5. Informar fontes, links e datas das publicações.
+          6. Priorizar informações dos últimos 30 dias.
+          7. Não inventar informações ou atribuir opiniões sem fontes verificáveis.
+          8. Diferenciar consenso efetivo de opiniões isoladas.
+          9. Informar quando não houver informações recentes disponíveis para alguma instituição.
+
+          ORGANIZAÇÃO DO ARQUIVO:
+
+          Salve o resultado completo em CASAS.txt, na raiz do repositório.
+
+          Utilize o mesmo padrão de organização, detalhamento e apresentação dos demais relatórios de texto existentes no repositório.
+
+          O arquivo deve conter:
+
+          - Data e horário da atualização.
+          - Análise individual das 10 casas.
+          - Consensos identificados.
+          - Divergências identificadas.
+          - Ativos e setores mais mencionados.
+          - Fontes e datas.
+          - Conclusão geral.
+
+          IMPORTANTE:
+
+          Atualize o arquivo existente, sem simplesmente acrescentar informações antigas.
+
+          Não invente dados.
+
+          Preserve a estrutura dos demais relatórios.
+
+          Verifique se CASAS.txt foi criado e contém informações antes de concluir.
+          PROMPT_EOF
+          )
+
+          echo "===================================="
+          echo "EXECUTANDO OPENCODE"
+          echo "===================================="
+
+          opencode run \
+            --dir "$GITHUB_WORKSPACE" \
+            "$PROMPT"
+
+          # =====================================
+          # Verificar arquivo gerado
+          # =====================================
+
+          echo "===================================="
+          echo "VERIFICANDO CASAS.txt"
+          echo "===================================="
+
+          ARQUIVO="$GITHUB_WORKSPACE/CASAS.txt"
+
+          if [ ! -s "$ARQUIVO" ]; then
+            echo "ERRO: CASAS.txt não foi criado ou está vazio."
+            exit 1
+          fi
+
+          echo "Arquivo encontrado:"
+          ls -lh "$ARQUIVO"
+
+          echo "Quantidade de linhas:"
+          wc -l "$ARQUIVO"
+
+          echo "Primeiras linhas:"
+          head -n 20 "$ARQUIVO"
+
+          echo "===================================="
+          echo "ARQUIVO VERIFICADO COM SUCESSO"
+          echo "===================================="
 
       # =====================================
-      # 6. Verificar arquivos
+      # 6. Verificar arquivos do repositório
       # =====================================
       - name: Verificar arquivos atualizados
         run: |
@@ -124,7 +206,7 @@ jobs:
             -print
 
       # =====================================
-      # 7. Commit e push
+      # 7. Commit e push para o GitHub
       # =====================================
       - name: Commit e push para o GitHub
         run: |
@@ -135,6 +217,10 @@ jobs:
           git config user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
 
+          echo "===================================="
+          echo "PREPARANDO COMMIT"
+          echo "===================================="
+
           git add -A
 
           if git diff --cached --quiet; then
@@ -144,7 +230,7 @@ jobs:
           else
 
             git commit -m \
-              "Atualização automática dos arquivos de texto e Excel"
+              "Atualização automática das análises das casas"
 
             git push origin "HEAD:${GITHUB_REF_NAME}"
 
@@ -155,7 +241,7 @@ jobs:
           fi
 
       # =====================================
-      # 8. Resumo
+      # 8. Resumo da execução
       # =====================================
       - name: Resumo da execução
         if: success()
@@ -164,16 +250,28 @@ jobs:
           echo "EXECUÇÃO CONCLUÍDA"
           echo "===================================="
 
-          echo "Solicitação:"
-          echo "Atualizar os 2 arquivos de textos e a planilha Excel."
+          echo "Pesquisa:"
+          echo "10 casas de análise e investimentos"
 
-          echo "Frequência: A cada 1 hora"
-          echo "Destino: Raiz do repositório"
-          echo "Commit: Automático"
-          echo "Push: Automático"
+          echo "Arquivo:"
+          echo "CASAS.txt"
+
+          echo "Conteúdo:"
+          echo "Recomendações, consensos e divergências"
+
+          echo "Frequência:"
+          echo "A cada 1 hora"
+
+          echo "Execução:"
+          echo "Automática e manual"
+
+          echo "Destino:"
+          echo "Raiz do repositório"
+
+          echo "Commit:"
+          echo "Automático"
+
+          echo "Push:"
+          echo "Automático"
 
           echo "===================================="
-          
-          
-          
-  
