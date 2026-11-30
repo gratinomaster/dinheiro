@@ -1,31 +1,31 @@
 BESST.txt - RELATÓRIO COMPARATIVO: MELHORES ATIVOS POR SETOR
 
-Data de geração: 29/11/2026 (reprocessamento integral dos arquivos vigentes)
-Fontes carregadas: INVEST.txt (consolidação de notícias de 28/11/2026), b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotações de 27/11/2026; fundamentos da base Fundamentus de 19/10/2026) e EXCLUIDOS.txt.
-Arquivos localizados e lidos novamente nesta execução. KEPL3 e KEPL3F (KEPLER WEBER, OPA vigente, conforme EXCLUIDOS.txt) foram removidos do universo; nenhum deles pertence às cinco categorias avaliadas.
+Data de geração: 30/11/2026 (reprocessamento integral dos arquivos vigentes)
+Fontes carregadas: INVEST.txt (consolidação de notícias de 28/11/2026), b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotações de 27/11/2026; fundamentos da base Fundamentus de 19/10/2026) e EXCLUIDOS.txt (confirmação de 30/11/2026).
+Arquivos localizados e lidos novamente nesta execução. A planilha vigente já não contém KEPL3/KEPL3F, SANB11/SANB3/SANB4 (e séries F), DESK3/DESK3F nem FIQE3/FIQE3F; as mesmas exclusões foram reaplicadas a partir do EXCLUIDOS.txt. Assim, FIQE3 deixou de competir em Telecomunicações e SANB11 deixou de competir em Bancos.
 
 METODOLOGIA
-- Universo: ações/ units B3 (Tipo = stock), excluídas séries "F", ativos sem Setor/Subsetor preenchido e tickers listados em EXCLUIDOS.txt.
-- Classificação: pelo campo Subsetor da planilha (Bancos/Bancos Diversificados; Energia Elétrica/Gás/Exploração, Refino e Distribuição/Petróleo e Gás Integrado/Exploração e Produção de Petróleo; Água e Saneamento; Seguradoras/Resseguradoras/Corretoras de Seguros e Resseguros; Telecomunicações).
+- Universo: ações/units B3 (Tipo = stock), excluídas séries "F", ativos sem Setor/Subsetor preenchido, métricas ausentes e tickers listados em EXCLUIDOS.txt.
+- Classificação: pelo campo Subsetor da planilha (Bancos/Bancos Diversificados; Energia Elétrica/Gás/Petróleo e Gás Integrado/Exploração e Produção de Petróleo/Exploração, Refino e Distribuição e sua variante com ponto; Água e Saneamento; Seguradoras/Resseguradoras/Corretoras de Seguros e Resseguros; Telecomunicações).
 - Métricas: P/L, P/VP, Dividend Yield (%), ROE (%), LPA, preço e market cap. A planilha não traz margem líquida/EBITDA: ROE e payout estimado (DY x P/L) foram usados como proxies de qualidade e de capacidade de remuneração.
-- Elegibilidade: P/L > 0 e <= 30; P/VP > 0 e <= 15; ROE > 0; DY >= 0; métricas presentes. Ativos com prejuízo ou múltiplos distorcidos ficaram de fora.
+- Elegibilidade: P/L > 0 e <= 30; P/VP > 0 e <= 15; ROE > 0; DY >= 0; métricas presentes. Ativos com prejuízo ou múltiplos distorcidos ficaram de fora (ex.: TIMS3, com P/L 3780,7 e ROE 0,05%).
 - Score intra-setor (0 a 1): normalização min-max dentro do conjunto elegível de cada setor — 35% ROE + 30% DY + 20% P/L invertido + 15% P/VP invertido (menor melhor). O score é relativo ao setor, não comparável entre setores.
 
-====================================================================================================
+================================================================================================================
 RESUMO EXECUTIVO - MELHOR ATIVO POR CATEGORIA
-====================================================================================================
+================================================================================================================
 Bancos: BAZA3 - BCO AMAZONIA S.A. | Preço R$ 61.57 | P/L 4.25 | P/VP 0.57 | DY 17.24% | ROE 12.14% | Score 0.656
 Energia: CGAS3 - CIA GAS DE SAO PAULO - COMGAS | Preço R$ 114.25 | P/L 10.19 | P/VP 9.78 | DY 10.27% | ROE 95.90% | Score 0.654
 Saneamento: SBSP3 - CIA SANEAMENTO BASICO EST SAO PAULO | Preço R$ 29.95 | P/L 11.96 | P/VP 2.74 | DY 12.73% | ROE 17.80% | Score 0.865
 Seguros: BBSE3 - BB SEGURIDADE PARTICIPAÇÕES S.A. | Preço R$ 37.34 | P/L 7.99 | P/VP 6.77 | DY 12.14% | ROE 84.38% | Score 0.787
-Telecomunicações: FIQE3 - UNIFIQUE TELECOMUNICAÇÕES S.A. | Preço R$ 6.90 | P/L 9.78 | P/VP 2.16 | DY 12.61% | ROE 18.40% | Score 0.824
+Telecomunicações: VIVT3 - TELEFÔNICA BRASIL S.A | Preço R$ 35.00 | P/L 16.58 | P/VP 1.66 | DY 7.48% | ROE 10.05% | Score 0.706
 
-====================================================================================================
+================================================================================================================
 DETALHAMENTO POR SETOR
-====================================================================================================
+================================================================================================================
 
 ## BANCOS
-Total analisado: 22 | Elegíveis no ranking: 22
+Total analisado: 20 | Elegíveis no ranking: 20
 
 Top candidatos (ordenados por score):
 Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
@@ -37,7 +37,7 @@ BMGB4 | BANCO BMG S.A. | R$ 5.22 | 5.34 | 0.88 | 10.46 | 14.47 | 55.9% | R$ 3.34
 
 Melhor ativo: BAZA3 - BCO AMAZONIA S.A.
 Justificativa: P/L 4.25; P/VP 0.57; DY 17.24%; ROE 12.14%; payout estimado 73.3%; LPA R$ 15.3768.
-Riscos/observações: market cap menor, com risco de liquidez.
+Riscos/observações: Market cap reduzido e volume muito baixo (4 mil ações no pregão); payout estimado elevado e ROE apenas moderado.
 
 ## ENERGIA
 Total analisado: 37 | Elegíveis no ranking: 29
@@ -52,7 +52,7 @@ PETR4 | PETROLEO BRASILEIRO S.A. PETROBRAS | R$ 42.14 | 4.47 | 1.38 | 7.99 | 27.
 
 Melhor ativo: CGAS3 - CIA GAS DE SAO PAULO - COMGAS
 Justificativa: P/L 10.19; P/VP 9.78; DY 10.27%; ROE 95.90%; payout estimado 104.7%; LPA R$ 11.5746.
-Riscos/observações: payout estimado acima de 100% do lucro corrente; P/VP elevado, dependente da manutenção do ROE.
+Riscos/observações: P/VP muito elevado e payout estimado acima de 100% do lucro corrente; ROE excepcional depende da manutenção dos resultados.
 
 ## SANEAMENTO
 Total analisado: 4 | Elegíveis no ranking: 3
@@ -65,7 +65,7 @@ SAPR3 | CIA SANEAMENTO DO PARANA - SANEPAR | R$ 8.01 | 21.71 | 0.98 | 1.52 | 3.7
 
 Melhor ativo: SBSP3 - CIA SANEAMENTO BASICO EST SAO PAULO
 Justificativa: P/L 11.96; P/VP 2.74; DY 12.73%; ROE 17.80%; payout estimado 152.3%; LPA R$ 2.2762.
-Riscos/observações: payout estimado acima de 100% do lucro corrente.
+Riscos/observações: Payout estimado acima de 100% do lucro corrente; exigências de capex e regulação tarifária.
 
 ## SEGUROS
 Total analisado: 5 | Elegíveis no ranking: 4
@@ -79,33 +79,32 @@ CXSE3 | CAIXA SEGURIDADE PARTICIPAÇÕES S.A. | R$ 20.52 | 14.53 | 4.93 | 6.32 |
 
 Melhor ativo: BBSE3 - BB SEGURIDADE PARTICIPAÇÕES S.A.
 Justificativa: P/L 7.99; P/VP 6.77; DY 12.14%; ROE 84.38%; payout estimado 97.0%; LPA R$ 4.6738.
-Riscos/observações: P/VP elevado, dependente da manutenção do ROE.
+Riscos/observações: P/VP elevado e payout estimado próximo do lucro; ROE alto sensível ao cenário de juros.
 
 ## TELECOMUNICAÇÕES
-Total analisado: 6 | Elegíveis no ranking: 4
+Total analisado: 4 | Elegíveis no ranking: 3
 
 Top candidatos (ordenados por score):
 Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-FIQE3 | UNIFIQUE TELECOMUNICAÇÕES S.A. | R$ 6.90 | 9.78 | 2.16 | 12.61 | 18.40 | 123.3% | R$ 2.69 bi | 0.824
-VIVT3 | TELEFÔNICA BRASIL S.A | R$ 35.00 | 16.58 | 1.66 | 7.48 | 10.05 | 124.0% | R$ 111.85 bi | 0.438
-TELB3 | TELEC BRASILEIRAS S.A. TELEBRAS | R$ 11.09 | 8.26 | 1.36 | 0.00 | 8.14 | 0.0% | R$ 1.13 bi | 0.390
-BRST3 | BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. | R$ 2.68 | 19.84 | 0.75 | 1.51 | 3.77 | 30.0% | R$ 1.17 bi | 0.186
+VIVT3 | TELEFÔNICA BRASIL S.A | R$ 35.00 | 16.58 | 1.66 | 7.48 | 10.05 | 124.0% | R$ 111.85 bi | 0.706
+TELB3 | TELEC BRASILEIRAS S.A. TELEBRAS | R$ 11.09 | 8.26 | 1.36 | 0.00 | 8.14 | 0.0% | R$ 1.13 bi | 0.493
+BRST3 | BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. | R$ 2.68 | 19.84 | 0.75 | 1.51 | 3.77 | 30.0% | R$ 1.17 bi | 0.211
 
-Melhor ativo: FIQE3 - UNIFIQUE TELECOMUNICAÇÕES S.A.
-Justificativa: P/L 9.78; P/VP 2.16; DY 12.61%; ROE 18.40%; payout estimado 123.3%; LPA R$ 0.5562.
-Riscos/observações: payout estimado acima de 100% do lucro corrente; market cap menor, com risco de liquidez.
+Melhor ativo: VIVT3 - TELEFÔNICA BRASIL S.A
+Justificativa: P/L 16.58; P/VP 1.66; DY 7.48%; ROE 10.05%; payout estimado 124.0%; LPA R$ 2.0528.
+Riscos/observações: P/L mais caro que os pares e payout estimado acima de 100%; ROE modesto e pressão competitiva.
 
-====================================================================================================
+================================================================================================================
 CONTEXTO DE MERCADO (INVEST.txt)
-====================================================================================================
+================================================================================================================
 - Sábado sem pregão: cotações de 27/11/2026; Ibovespa 176.573,35 pts, semana +6,13%.
 - "Efeito Trabuco": confirmação de Luiz Carlos Trabuco na Fazenda reduziu prêmios de risco; dólar a R$ 5,5146 (-7,07% na semana) e DIs em queda, com Copom de 09/12 precificado em manutenção a 13,75%.
 - Petrobras aprovou R$ 15,6 bi em dividendos extraordinários (data com 07/12), antecipação a descontar da AGO de 2027; riscos sobre capex do plano 2027-2031.
 - Tarifas adicionais dos EUA sobre açúcar e aeronaves e PCE americano em alta são riscos externos para energia, agro e exportadoras.
 
-====================================================================================================
+================================================================================================================
 OBSERVAÇÕES FINAIS
-====================================================================================================
+================================================================================================================
 - Relatório informativo, não recomendação de investimento.
 - Payout estimado (DY x P/L) é aproximação; validar proventos, endividamento, qualidade do lucro, liquidez e mudanças regulatórias antes de decidir.
-- Scores refletem apenas os dados da planilha e são relativos a cada setor.
+- Scores refletem apenas os dados da planilha e são relativos a cada setor; a exclusão de ativos com OPA vigente reduziu o universo de Bancos e Telecomunicações nesta rodada.
