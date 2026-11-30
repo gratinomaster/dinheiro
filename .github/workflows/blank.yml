@@ -26,7 +26,7 @@ jobs:
         run: |
           opencode run "LEIA https://timesbrasil.com.br/ https://www.cnnbrasil.com.br/money/ https://valor.globo.com/ https://investnews.com.br/ https://www.bloomberglinea.com.br/ e crie um arquivo INVEST.txt com um resumo consolidado das principais notícias de todos os sites."
           opencode run "analise a planilha b3_completo_fundamentos.xlsx disponível no repositório; eu tenho R$ 100,00, diga o que comprar para receber dividendos no mês que vem e indique apenas as melhores opções, sem inventar dados e deixando claro que é uma análise informativa"
-          opencode run "salve em hoje.txt uma recomendação objetiva do que comprar, baseada nas notícias coletadas e nos números da planilha b3_completo_fundamentos.xlsx, incluindo justificativa, riscos e a data da análise"
+          opencode run "salve em hoje.txt uma recomendação objetiva do que comprar, baseada nas notícias coletadas e nos números da planilha b3_completo_fundamentos.xlsx, incluindo justificativa, riscos e a data da análise, sou investidor conservador "
 
       - name: Commit INVEST.txt
         run: |
