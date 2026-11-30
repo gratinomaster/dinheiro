@@ -1,245 +1,263 @@
 ================================================================================
 INVEST.txt — RESUMO CONSOLIDADO DE NOTÍCIAS
-Fontes consultadas (28/11/2026): Times Brasil | CNBC, CNN Brasil Money,
-        Valor Econômico, InvestNews e Bloomberg Línea
-Data da consolidação: 28/11/2026 (sábado, atualização 21:38 UTC)
+Fontes consultadas (30/11/2026): Times Brasil | CNBC, CNN Brasil Money,
+        Valor Econômico, InvestNews, Bloomberg Línea, Estadão, InfoMoney,
+        FGV IBRE, Ministério do Trabalho e Emprego e Banco Central
+Data da consolidação: 30/11/2026 (segunda-feira, atualização 11:25 UTC /
+        08:25 BRT)
 Legenda das fontes: [TB] Times Brasil | CNBC · [CNN] CNN Brasil Money ·
         [VALOR] Valor Econômico · [IN] InvestNews · [BL] Bloomberg Línea
-        [FOLHA] Folha de S.Paulo · [GLOBO] O Globo
-Observação: sábado sem pregão. As cotações abaixo são do último pregão,
-        sexta-feira 27/11/2026; as notícias vão até 28/11.
+        [EST] Estadão · [IM] InfoMoney · [FGV] FGV IBRE · [MTE] Ministério
+        do Trabalho e Emprego · [BCB] Banco Central
+Observação: consolidação feita antes da abertura da B3. As cotações abaixo
+        são do último pregão, sexta-feira 27/11/2026; as notícias vão até
+        30/11/2026, 11:25 UTC. Focus, dados fiscais e Caged ainda devem ser
+        revalidados quando publicados/Atualizados nas fontes oficiais.
 ================================================================================
 
 --------------------------------------------------------------------------------
 1. DESTAQUES DO DIA
 --------------------------------------------------------------------------------
-- "EFEITO TRABUCO": o Palácio do Planalto confirmou na noite de 26/11 que
-  Luiz Carlos Trabuco Cappi, presidente do conselho do Bradesco, assumirá a
-  Fazenda em janeiro de 2027. A indicação foi lida como chancelamento de um
-  ajuste fiscal mais ortodoxo e provocou a maior queda semanal do dólar desde
-  2008 (-7,07%), com o câmbio fechando a R$ 5,51 na sexta. O Ibovespa subiu
-  6,07% na quinta e fechou a semana com +6,13%. [TB][CNN][VALOR][IN][BL]
-- JUROS: os DIs despencaram pela quinta sessão seguida. O DI janeiro/2028
-  passou de 14,185% para 13,70%; janeiro/2029 de 14,455% para 13,705%;
-  janeiro/2031 de 14,62% para 13,93% e janeiro/2037 de 14,76% para 14,175%.
-  A curva apagou as apostas de alta da Selic em 2027: a taxa terminal caiu de
-  15,45% na segunda (23) para 13,56% na sexta. O Copom de 09/12 segue
-  precificado em manutenção a 13,75%. [TB][CNN][VALOR][IN]
-- CÂMBIO: dólar comercial fechou em queda de cerca de 4%, a R$ 5,5146 (venda
-  R$ 5,5156), com mínima de R$ 5,4795. O real era o mais forte entre as 33
-  moedas mais líquidas na sessão. Na segunda-feira (23) a moeda havia tocado
-  R$ 6,00; antes do segundo turno estava em R$ 4,98. [VALOR][CNN][IN]
-- TRABUCO/AGENDA: Lula deu "carta branca" para a montagem da equipe. O
-  futuro ministro deve contribuir com o novo pacote fiscal, será ouvido sobre
-  os quatro diretores do Banco Central e sobre a PEC das despesas
-  obrigatórias. Ainda não está definido se a PEC será enviada em 2026; a
-  sinalização é de novas medidas por projeto de lei antes do recesso. A
-  convocação extraordinária do Congresso em janeiro é considerada remota.
-  Em live no sábado (28/11), Lula disse que escolheu Trabuco para "gerar
-  confiança" e afirmou que ele "não vai trabalhar contra o povo pobre";
-  declarou que terá de fazer ajustes, mas sem prejudicar os mais vulneráveis.
-  [VALOR][CNN][TB][FOLHA][GLOBO]
-- PCE/JUROS AMERICANOS: o PCE de outubro veio em linha com o esperado,
-  0,3% no mês e 3,8% no ano (de 3,6%); o núcleo foi a 3,3%, maior patamar em
-  três anos. O PIB do 3º tri foi revisado de 3,4% para 4,3% anualizado. O
-  Livro Bege mostrou crescimento leve a moderado e consumo estagnado. O
-  FedWatch dava cerca de 96%-97% de chance de +25 pontos-base em dezembro.
-  [TB][IN][BL]
-- IPCA-15: a prévia de novembro subiu 0,22% no mês, bem abaixo da mediana
-  Bloomberg (0,36%) e da projeção XP (0,37%); em 12 meses foi a 4,64%.
-  Alimentos e bebidas avançaram 1,51%; transportes recuaram 0,71%.
-  [BL][TB]
-- TARIFAS: o USTR anunciou nova rodada tarifária contra 14 parceiros. Para o
-  Brasil, acabou a isenção das aeronaves acabadas (10%) e vieram taxas
-  adicionais de US$ 0,44/kg para o açúcar bruto e US$ 0,60/kg para o
-  refinado. A alíquota efetiva das exportações brasileiras iria de 17,4%
-  para cerca de 18,1%. Brasília respondeu que "não cederá" e ameaçou
-  medidas recíprocas. [IN][BL][TB]
-- PETROBRAS: o conselho aprovou R$ 15,6 bilhões em dividendos
-  extraordinários (R$ 1,21035949 por ação), com data com em 07/12, ex em
-  08/12 e pagamento em 23/12. A remuneração é antecipação, a ser descontada
-  da distribuição aprovada na AGO de 2027, com correção pela Selic. Magda
-  Chambriard disse que o valor era uma "possibilidade", não uma promessa.
-  [VALOR][IN][CNN]
-- SENTIMENTO: o Índice de Sentimento XP tocou o piso da escala (pessimismo
-  extremo) antes do "efeito Trabuco". Leituras similares precederam, em
-  média, alta de 6,9% do Ibovespa nos 60 pregões seguintes; a visão de longo
-  prazo da XP segue neutra por causa dos juros altos. [IN]
+- TESTE DE FÔLEGO: o "Trabuco Trade" entra no primeiro pregão após a
+  confirmação do nome. A semana passada terminou com Ibovespa +6,13%,
+  dólar -7,07% a R$ 5,51 e juros futuros em forte queda, mas investidores
+  agora cobram sinais concretos de ajuste fiscal. O Bradesco BBI elevou
+  o Brasil para overweight com alvo de MSCI Brazil de US$ 1.920; o Citi
+  reconhece a credibilidade do banqueiro, mas diz que ganhos duradouros
+  dependem de execução fiscal. [TB][CNN][VALOR][BL][EST]
+- TRABUCO/CUSTO DE CAPITAL: em coluna publicada no domingo (29), Trabuco
+  escreveu que "o ponto crucial é o custo do capital, que inibe
+  investimentos, inovação e o espírito empreendedor" e que enfrentar a
+  taxa de juros elevada é central para resolver os demais detratores da
+  competitividade. A leitura é de viés pró-mercado, mas sem ajuste já
+  entregue. [IM][EST][CNN]
+- FOCUS: a leitura do BCB estava programada para 08:25 e a API de
+  Expectativas consultada às 11:25 UTC ainda exibia apenas dados da
+  pesquisa encerrada em 19/11, divulgada em 23/11. Como referência
+  anterior: IPCA 2026 5,15%, Selic 2026 13,75%, dólar 2026 R$ 5,55 e PIB
+  2026 1,70%; para 2027, IPCA 5,12%, Selic 13,00%, dólar R$ 5,50 e PIB
+  1,00%. Não há nova mediana de 30/11 confirmada nas fontes consultadas.
+  [BCB][IM][EST]
+- DADOS FISCAIS: o Governo Central registrou superávit primário de R$
+  52,268 bilhões em outubro, acima da mediana de R$ 50 bilhões esperada
+  pelo mercado, segundo o Estadão. O Tesouro também divulga dívida
+  bruta, dívida líquida e balanço orçamentário; os números ajudam a
+  dimensionar a capacidade de controle de despesas e endividamento.
+  [EST]
+- CAGED: o dado oficial de outubro sai às 14:30, em coletiva do ministro
+  Luiz Marinho. As estimativas divergem: InfoMoney cita 100 mil vagas e
+  a Times Brasil/Análise Econômica projeta 64,8 mil, o pior outubro da
+  série do novo Caged. Em setembro foram criados 121.305 postos formais.
+  Até 11:25 UTC não havia resultado oficial de outubro. [IM][TB][MTE]
+- JUROS: o Valor relatou que o mercado tirou a alta da Selic do radar e
+  passou a discutir possíveis cortes em janeiro ou março. A curva havia
+  apagado quase totalmente a chance de alta no curto prazo; a taxa
+  terminal de 2027 caiu de 15,45% na segunda (23) para 13,56% na sexta.
+  O Copom de 09/12 segue precificado em manutenção a 13,75%. [VALOR][IN]
+- INCERTEZA/CONFIANÇA: o IIE-Br do FGV IBRE subiu 10,6 pontos em
+  novembro, para 119,6, e a média móvel trimestral avançou 2,6 pontos,
+  para 113,1. O ICE recuou 1,9 ponto, para 86,7, o quinto mês seguido
+  de queda; o componente de Expectativas caiu 3,6 pontos, para 84,0, o
+  menor desde junho/2020. A pesquisa foi encerrada antes do anúncio de
+  Trabuco, portanto não captou o alívio de fim de mês. [FGV]
+- PETRÓLEO/OPEP+: a Opep+ deve manter as metas de produção no primeiro
+  trimestre de 2027, segundo a Times Brasil, e o petróleo caminhava para
+  a maior queda mensal desde junho após o impasse no cartel. A CNN
+  observou que uma nova tensão no Oriente Médio freia parte da queda.
+  É risco relevante para PETR4. [TB][CNN]
+- BLACK FRIDAY/VAREJO: a CNN citou pesquisa com alta de faturamento e
+  R$ 5,45 bilhões na Black Friday; o Valor foi mais cauteloso e escreveu
+  que uma Black Friday fraca coloca o Natal sob pressão no varejo.
+  [CNN][VALOR]
+- M&A/IPOS: a Times Brasil informou que empresas e mercado financeiro se
+  preparam para retomar os IPOs com Trabuco na Fazenda; o Valor mostrou
+  que juros elevados e dívida pressionam empresas a vender negócios, com
+  alavancagem de M&A no maior nível desde 2014. A InvestNews destacou a
+  oferta da Mubadala por até 45% da Kepler Weber. [TB][VALOR][IN]
+- EXTERNO: as bolsas da Ásia se recuperaram com Nvidia, o Banco do Japão
+  sinalizou possível alta de juros em dezembro, a atividade industrial
+  chinesa caiu pelo segundo mês seguido e os conservadores venceram as
+  eleições na Espanha. [TB][VALOR][BL]
 
 --------------------------------------------------------------------------------
 2. MERCADOS E COTAÇÕES
 --------------------------------------------------------------------------------
-- Pregão de 27/11/2026 (sexta, com negociação reduzida nos EUA pela Black
-  Friday). Cotações gravadas na planilha b3_completo_fundamentos.xlsx.
-- Ibovespa: 176.573,35 pontos, -0,13% no dia; máxima de 183.625,66
-  (+3,86%) e mínima de 175.898,80. Volume de R$ 40,9 bi a R$ 55,2 bi,
-  conforme a fonte. Na quinta (26) o índice havia subido 6,07%, aos
-  176.799,84 pontos. Semana: +6,13%. Mês: +5,15%. [TB][CNN][VALOR][BL]
-- Dólar comercial: R$ 5,5146 (compra R$ 5,5151 / venda R$ 5,5156), -4,00%
-  no dia e -7,07% na semana. Mínima de R$ 5,4795. DXY +0,36%, a 104,03.
-  [VALOR][IN][CNN]
-- Juros futuros (27/11): DI jan/28 13,70%; jan/29 13,705%; jan/30 13,785%;
-  jan/31 13,93%; jan/37 14,175%. Tesouro Prefixado 2029 a 13,73%, 2032 a
-  13,96% e IPCA+ 2050 a IPCA + 6,98%. [TB][IN]
-- Ações na cotação da planilha (27/11): PETR4 R$ 42,14 (-2,43%); VALE3 R$
-  57,19 (-2,62%); ITUB4 R$ 42,73 (+0,40%); BBDC4 R$ 16,07 (+1,52%); BBAS3
-  R$ 16,90 (+2,18%); CMIG4 R$ 11,32 (+0,27%); PSSA3 R$ 43,65 (+1,37%);
-  MGLU3 R$ 10,59 (+9,74%); SANB11 R$ 27,66 (+0,11%); SBSP3 R$ 29,95
-  (-1,32%); CPFE3 R$ 45,26 (-0,96%); BBSE3 R$ 37,34 (-0,59%); VIVT3 R$
-  35,00 (-2,91%); B3SA3 R$ 17,23 (+6,62%); EMBJ3 R$ 101,93 (-3,88%).
-- Na quinta (26), a alta foi liderada por BBAS3 (+12,59%), BBDC4 (+11,56%),
-  BPAC11 (+11,50%), ITUB4 (+6,37%), MRVE3 (+15,37%) e RENT3 (+15,18%). O
-  índice imobiliário acumulou cerca de +16% na semana. [TB]
-- EWZ (ETF de ações brasileiras nos EUA) chegou a +12,89% no pré-mercado de
-  sexta; ADRs do Bradesco +17,76% e da Petrobras +9,23%. [IN][CNN]
-- Índices americanos no fechamento de 27/11: S&P 500 7.297,49 (+1,60%),
-  Dow Jones 50.774,94 (+1,18%) e Nasdaq 24.129,50 (+2,31%). [TB]
-- Ouro (contrato de dezembro) US$ 3.668,50 (+2,91%); prata US$ 43,70
-  (+7,81%); bitcoin US$ 59.816,52 (-1,68%). [TB]
+- Pregão de 27/11/2026 (sexta). Não há cotação da B3 em 30/11 até 11:25
+  UTC. Os preços gravados na planilha b3_completo_fundamentos.xlsx seguem
+  sendo os do último pregão disponível.
+- Ibovespa: 176.573,35 pontos, -0,13% no dia; quinta (26) +6,07%;
+  semana +6,13%; mês +5,15%. [TB][VALOR][BL]
+- Dólar comercial: R$ 5,5146 (venda R$ 5,5156), -4,00% no dia e -7,07%
+  na semana. Painéis de Times Brasil e Bloomberg exibiam referências de
+  R$ 5,54 e R$ 5,5499 no fim de semana, sem negociação local. [VALOR][TB][BL]
+- Juros futuros (27/11): DI jan/28 13,70%; jan/29 13,705%; jan/30
+  13,785%; jan/31 13,93%; jan/37 14,175%. [TB][IN]
+- Ações na cotação da planilha (27/11): PETR4 R$ 42,14 (-2,43%); VALE3
+  R$ 57,19 (-2,62%); ITUB4 R$ 42,73 (+0,40%); BBDC4 R$ 16,07 (+1,52%);
+  BBAS3 R$ 16,90 (+2,18%); CMIG4 R$ 11,32 (+0,27%); PSSA3 R$ 43,65
+  (+1,37%); MGLU3 R$ 10,59 (+9,74%); SANB11 R$ 27,66 (+0,11%); SBSP3
+  R$ 29,95 (-1,32%); CPFE3 R$ 45,26 (-0,96%); BBSE3 R$ 37,34 (-0,59%);
+  VIVT3 R$ 35,00 (-2,91%); B3SA3 R$ 17,23 (+6,62%); EMBJ3 R$ 101,93
+  (-3,88%).
+- Índices externos de 27/11: S&P 500 7.297,49 (+1,60%); Dow Jones
+  50.774,94 (+1,18%); Nasdaq 24.129,50 (+2,31%); DAX 25.441,24 (+0,90%);
+  Nikkei 58.711,12 (+2,11%). [TB][BL]
+- Bitcoin: referências de US$ 59.611 a US$ 59.663 no fim de semana,
+  com variações próximas de zero a -1,35%. [TB][BL]
+- Agenda externa de 30/11: CPI da Alemanha às 10h, PMI de Chicago às
+  11h45, discursos de Christine Lagarde às 11h30 e 13h30. [EST][IM]
 
 --------------------------------------------------------------------------------
 3. FISCAL, JUROS, INFLAÇÃO E CÂMBIO
 --------------------------------------------------------------------------------
-- A nomeação de Trabuco reduziu os prêmios de risco fiscal: o dólar caiu
-  7,07% na semana e os DIs recuaram mais de 1 ponto percentual em vários
-  vencimentos. O movimento foi batizado de "Trabuco Trade". [TB][CNN]
-- Trabuco defende ajuste gradual, negociado e sem aumento de impostos:
-  recuperar o controle do Orçamento, reduzir benefícios tributários e cortar
-  despesas preservando saúde, educação e benefícios sociais. Também cobra
-  responsabilidade fiscal de Congresso, Judiciário e setor empresarial e
-  vê espaço para reduzir a Selic depois de superávit e queda da dívida/PIB.
-  [VALOR][IN]
-- O economista-chefe da EQI atribuiu 90% do alívio da sexta à escolha de
-  Trabuco: "propostas de André Lara Resende, mudança na meta de inflação,
-  nomes heterodoxos no BC... tudo isso diminuiu de risco". [TB]
-- A Ancord calcula que cada ponto de queda nos juros futuros abre cerca de
-  R$ 65 bilhões de espaço fiscal. [CNN]
-- O Bradesco BBI elevou ações brasileiras para overweight, com alvo de
-  US$ 1.920 para o MSCI Brazil (potencial de ~30%): "o catalisador chegou".
-  [TB]
-- O Citi avalia que o rali é de sentimento e reposicionamento, não de
-  mudança nos fundamentos: "ainda são necessárias medidas fiscais
-  concretas". [IN]
-- A equipe econômica projeta crescimento abaixo de 2% em 2026 e 2027.
-  Analistas do BC agora veem Selic de 13% no fim de 2027, mais de um ponto
-  acima da previsão anterior à reeleição. [BL]
-- O real liderou os emergentes e teve a melhor semana desde 2008. Ainda
-  assim, dados da B3 mostram estrangeiros com cerca de US$ 78,3 bilhões em
-  posição comprada de dólar via derivativos — a maior desde junho/2024.
-  O Société Générale alerta: se o câmbio não defender R$ 5,60, pode testar
-  R$ 5,42-5,36 (média móvel de 50 dias). [VALOR][IN]
+- O choque de credibilidade com Trabuco reduziu prêmio fiscal, mas as
+  medições de confiança do FGV mostram que o cenário de novembro era de
+  mais incerteza antes da nomeação. [FGV][VALOR]
+- O IIE-Br subiu pelo segundo mês após queda em outubro; o FGV IBRE
+  atribuiu a alta à intensificação das discussões fiscais e à maior
+  dispersão das projeções de câmbio e inflação. [FGV]
+- O ICE recuou pelo quinto mês consecutivo, com queda de 3,6 pontos no
+  componente de Expectativas, para 84,0. O FGV IBRE citou crédito mais
+  restrito, pressão sobre o orçamento das famílias e piora das
+  expectativas para juros, câmbio e inflação. [FGV]
+- O Daycoval calcula que o fim da escala 6x1 pode somar 0,5 ponto ao
+  IPCA de 2027 e reduzir o PIB; o banco trata o efeito como risco, fora
+  do cenário-base, e vê Selic até 0,5 ponto mais alta. [BL]
+- O Valor noticiou projeção de primeira queda do PIB no 3º trimestre
+  desde 2021; a Times Brasil citava estagnação da atividade no período.
+  [VALOR][TB]
+- A alíquota da CBS pode ser revista com a definição final do Imposto
+  Seletivo; STF e STJ começaram a desenhar o sistema de julgamentos do
+  IBS/CBS. [VALOR]
+- O real liderou os emergentes na semana passada, mas a Bloomberg Línea
+  alerta que o dólar forte enfrenta desafio de menor liquidez e mudança
+  de carteiras em dezembro. [BL]
+- Sem nova mediana do Focus até a consolidação, mantêm-se como referência
+  os números divulgados em 23/11: IPCA/Selic/dólar/PIB acima. [BCB]
 
 --------------------------------------------------------------------------------
 4. POLÍTICA E REGULAÇÃO
 --------------------------------------------------------------------------------
-- Trabuco assume em janeiro de 2027 no lugar de Dario Durigan. Moretti
-  permanece no Planejamento, mas perde protagonismo. [VALOR][CNN]
-- Lula articulou o nome com o mercado durante toda a semana; a confirmação
-  veio após reunião no Palácio da Alvorada. Durigan publicou mensagem de
-  apoio: "o país caminha bem quando conduzido com seriedade e ética".
-  [CNN][TB]
-- O Congresso espera que Trabuco participe da redação final das novas
-  medidas fiscais. A PEC das despesas obrigatórias pode vir por PL antes do
-  recesso; convocação extraordinária em janeiro é remota. [VALOR]
-- O VXBR, índice de volatilidade implícita da B3, segue em torno de 22
-  pontos — faixa que a B3 classifica como volatilidade média. [CNN]
-- O USTR justificou as novas tarifas com "excesso de capacidade"; a
-  implementação deve ocorrer no fim de janeiro, após consulta pública.
-  Brasil e EUA não se falam em negociações desde setembro. [IN][BL]
+- Trabuco assume a Fazenda em janeiro de 2027. A CNN listou como
+  desafios conteção de gastos obrigatórios, transição tributária,
+  endividamento e estatais; o Valor destacou a necessidade de apoio
+  político para reforma fiscal. [CNN][VALOR]
+- A Times Brasil informou que Trabuco terá de enfrentar R$ 168 bilhões
+  em estímulos fiscais fora das despesas primárias. [TB]
+- O UBS avalia que Trabuco dependerá de Lula nas decisões impopulares
+  para não repetir o caso Levy; o Citi diz que a nomeação melhora o
+  humor, sem mudança imediata dos fundamentos. [BL]
+- Lula deve anunciar Camilo Santana na Casa Civil e Geraldo Alckmin em
+  um novo Ministério da Segurança Pública, segundo Valor, InfoMoney e
+  Bloomberg Línea. [VALOR][IM][BL]
+- A Febraban elogiou a escolha e espera que Trabuco dê o tom da próxima
+  gestão; o mercado cobra autonomia e ajustes para a continuação do
+  efeito Trabuco. [CNN]
+- A COP31 terminou sem acordo político amplo; o Valor destacou que
+  avanços práticos seguem fora das salas de negociação. [VALOR]
+- A redução da quarentena em estatais foi recebida com preocupação pelo
+  setor, na leitura da CNN. [CNN]
 
 --------------------------------------------------------------------------------
 5. EMPRESAS E SETORES
 --------------------------------------------------------------------------------
-- Petrobras: plano 2027-2031 com US$ 122 bi de investimentos (US$ 29,5 bi
-  em 2027 e US$ 28,3 bi em 2028), dividendos ordinários de US$ 55-60 bi no
-  quinquênio e produção estimada de 2,9 milhões de barris/dia. Itaú BBA,
-  Santander e JPMorgan alertam que o capex inicial reduz o caixa e torna a
-  remuneração sensível ao Brent. [IN][CNN][VALOR]
-- O extraordinário de R$ 15,6 bi será antecipação descontada da AGO de 2027
-  com correção pela Selic; Magda Chambriard ressaltou que a empresa manterá
-  alavancagem e que o pagamento depende de caixa e dívida. [VALOR]
-- A estatal comprou 42% da Neomille (etanol de milho da CerradinhoBio) por
-  R$ 2,8 bi e deve retomar a perfuração na Foz do Amazonas no 1º tri/2027.
-  [CNN][BL]
-- Porto Seguro pagou R$ 0,89 por ação em 27/11 (data com 31/03/2026).
-  Nas agenda da semana, CPFL pagou R$ 1,13 e Petrobras R$ 0,67 em JCP.
-  [TB]
-- Embraer: a tarifa de 10% sobre aeronaves acabadas atinge principalmente
-  os Praetors; a XP estima impacto de até -0,9 p.p. na margem EBIT de 2027,
-  com efeito indireto na aviação comercial. [IN]
-- Bradesco: Noronha vê "luz no fim do túnel" com ajuste fiscal e alerta que
-  câmbio de R$ 5,80-6,00 por três ou quatro meses pressionaria inflação e
-  juros. A indicação de Trabuco, ligado ao banco, foi bem recebida por
-  BBDC4. [VALOR][IN]
-- YDUQS aprovou incorporação da Afya (acionistas ficam com 69%); Raia
-  Drogasil aprovou recompra de até R$ 600 mi; Smart Fit anunciou JCP de
-  R$ 0,8904/ação; Rede D'Or antecipou R$ 0,9517/ação. [IN][BL]
-- Braskem: acordo com credores não é vinculante e a ação caiu 21,92% na
-  semana; a empresa mantém suspensão por 120 dias. [IN]
+- Petrobras: a InvestNews detalhou proposta para liberar R$ 24 bilhões
+  e encerrar disputa de mais de 15 anos com a ANP, com cerca de R$ 16
+  bilhões ao poder público e R$ 8 bilhões ao consórcio formado por
+  Petrobras, Shell e Petrogal. A mesma fonte alerta que o plano de US$
+  122 bilhões em investimentos reduz espaço para dividendos futuros.
+  [IN]
+- Petrobras: o extraordinário de R$ 1,21035949 por ação (R$ 15,6
+  bilhões) mantém data com em 07/12, ex em 08/12 e pagamento em 23/12;
+  é antecipação a ser descontada da remuneração de 2026 na AGO/2027.
+  [VALOR][IN]
+- BBDC4: a ligação de Trabuco com o Bradesco ajudou o papel na semana,
+  mas a cotação já capturou parte do movimento e o tema de conflito de
+  interesse exige acompanhamento. [CNN][VALOR][BL]
+- CMIG4/PSSA3: seguem como alternativas de renda e baixa volatilidade
+  relativa dentro da carteira; não houve fato novo relevante hoje.
+  [IN][VALOR]
+- Bradesco BBI elevou ações brasileiras para overweight com potencial
+  de ~30% para o MSCI Brazil; o Citi recomenda cautela até medidas
+  concretas. [BL][EST]
+- Mubadala: oferta por até 45% da Kepler Weber e ampliação da presença
+  no Brasil via Burger King e silos. Axia Energia e Alupar reorganizam
+  ativos de transmissão. [IN]
+- Varejo: os dados de Black Friday divergem entre alta de faturamento
+  e pressão sobre o Natal, deixando o setor com leitura mista. [CNN][VALOR]
+- Embraer segue exposta à tarifa americana de 10% sobre aeronaves
+  acabadas e à disputa comercial Brasil-EUA. [IN][BL]
 
 --------------------------------------------------------------------------------
 6. MUNDO E GEOPOLÍTICA
 --------------------------------------------------------------------------------
-- Fed: PCE em linha, núcleo em alta e PIB revisado para cima mantêm a
-  perspectiva de mais altas; o mercado precifica 4,25%-4,50% nos EUA.
-  [TB][IN]
-- A nova rodada do USTR atingiu China (até 20%), União Europeia, Japão e
-  Coreia do Sul (15%) e mais economias. China e UE defendem os acordos
-  existentes; Singapura e Japão sinalizam preferência por negociação.
-  [BL][IN]
-- O Brasil acionou a OMC e prometeu medidas recíprocas; a disputa comercial
-  se soma à agenda doméstica de Trabuco. [CNN][BL]
-- A COP31 terminou sem acordo político abrangente (Pacto de Antália), com
-  divisões sobre combustíveis fósseis e financiamento climático. [IN]
+- Fed/EUA: o mercado monitora dados de emprego e inflação e discute a
+  possibilidade de alta em dezembro; os índices americanos fecharam a
+  sexta em alta, com tecnologia liderando. [TB][VALOR]
+- China: atividade industrial caiu pelo segundo mês seguido, reforçando
+  temores de deflação; a Times Brasil citou recuperação das bolsas
+  asiáticas com Nvidia. [BL][TB]
+- Opep+/petróleo: produção e geopolítica seguem no centro da queda
+  mensal do Brent e da pressão sobre exportadoras brasileiras. [TB][CNN]
+- Japão: presidente do Banco do Japão sinalizou possível alta de juros
+  em dezembro. [TB][VALOR]
+- Espanha: conservadores venceram eleição e devem governar com apoio do
+  Vox; a CNN também destacou pressão de Trump sobre Filipinas e risco
+  para o agro brasileiro. [TB][BL][CNN]
 
 --------------------------------------------------------------------------------
 7. COMMODITIES, ENERGIA E AGRO
 --------------------------------------------------------------------------------
-- Petróleo caiu na sexta e pressionou PETR4 e PETR3; o Brent havia fechado
-  abaixo de US$ 90 na segunda-feira. [CNN][IN]
-- Minério de ferro fraquejou na China e derrubou VALE3 (-2,62%). [TB][CNN]
-- Ouro e prata subiram forte com o dólar mais fraco no Brasil, enquanto o
-  DXY avançava no exterior. [TB]
-- A inadimplência rural segue pressionando o preço de terras e deve afetar
-  o caixa dos frigoríficos em 2027. [CNN]
+- Petróleo: maior queda mensal desde junho após impasse na Opep+; nova
+  tensão no Oriente Médio limita parte do movimento. [TB][CNN]
+- Minério de ferro fraquejou na China na sexta e pressionou VALE3.
+  [TB][CNN]
+- Ouro e prata subiram na sexta com dólar mais fraco no Brasil;
+  commodities agrícolas seguem influenciadas por tarifas e câmbio.
+  [TB][IN]
+- A soja no Mato Grosso escapou do pior do El Niño com chuvas de
+  novembro, segundo a InvestNews; o Valor mostrou frete alto no Centro-
+  Oeste e comercialização recorde de etanol hidratado em outubro.
+  [IN][VALOR]
+- Leilões de reserva de capacidade devem inserir o Brasil na tendência
+  de baterias(BESS), com investimentos bilionários potenciais. [VALOR]
 
 --------------------------------------------------------------------------------
 8. INVESTIMENTOS, CRIPTO E FINANÇAS PESSOAIS
 --------------------------------------------------------------------------------
-- Juros reais dos IPCA+ longos voltaram à casa de 6,9% e os prefixados
-  caíram abaixo de 14% com a reprecificação fiscal. [IN]
-- Para quem entra em renda variável agora, o consenso das fontes é que o
-  "efeito Trabuco" melhora o curto prazo, mas exige execução: nome é
-  catalisador, não ajuste entregue. [TB][IN][VALOR]
-- A renovação do otimismo depende das primeiras medidas de Trabuco, da
-  equipe econômica e da tramitação no Congresso; o cenário-base segue com
-  Selic parada em 13,75% no Copom de dezembro. [CNN][VALOR]
-- O InvestNews volta a recomendar reserva de emergência mais próxima de 12
+- O consenso das fontes segue o mesmo: o "efeito Trabuco" melhora o
+  curto prazo, mas exige execução fiscal, equipe técnica e tramitação
+  no Congresso. Nome é catalisador, não ajuste entregue. [TB][IN][VALOR]
+- A recomendação em hoje.txt mantém a carteira de 28/11 e condiciona a
+  primeira tranche à abertura, câmbio, volume e aos dados do dia.
+- Renda fixa: juros futuros recuaram, mas o Copom de 09/12 ainda é
+  precificado em manutenção; títulos IPCA+ longos seguem com juros reais
+  próximos de 6,9%. [IN][TB]
+- A InvestNews volta a sugerir reserva de emergência mais próxima de 12
   meses do que de seis no cenário de juro alto e endividamento recorde.
   [IN]
-- A B3 deve incorporar BDRs ao Ibovespa em maio e o número de ETFs no
-  Brasil pode ultrapassar 400 em 2027. [IN][BL]
-- A versão anterior deste arquivo (24/11/2026) está no histórico do Git;
-  este é apenas o resumo vigente.
+- ETFs podem ultrapassar 400 produtos no Brasil em 2027; a B3 deve
+  incorporar BDRs ao Ibovespa em maio. [IN][BL]
 
 --------------------------------------------------------------------------------
 9. FONTES, DATAS E METODOLOGIA
 --------------------------------------------------------------------------------
 - Notícias: Times Brasil | CNBC (timesbrasil.com.br), CNN Brasil Money
   (cnnbrasil.com.br/money), Valor Econômico (valor.globo.com), InvestNews
-  (investnews.com.br) e Bloomberg Línea (bloomberglinea.com.br), consultados
-  em 28/11/2026, com publicações de 23 a 28/11/2026.
-- Cotações: último dado disponível no Yahoo Finance (chart API) em
-  28/11/2026, correspondente ao pregão de 27/11/2026. Como 28/11 é sábado,
-  não houve negociação na B3; valores americanos são do fechamento de 27/11.
-- A planilha b3_completo_fundamentos.xlsx foi atualizada no próprio arquivo
-  em 28/11/2026: 2.007 linhas na base, 1.925 linhas com cotação de 27/11 e
-  82 tickers sem retorno recente mantiveram seus últimos preços.
-  Fundamentos (P/L, P/VP, DY, ROE, LPA) e proventos seguem preservados da
-  base do Fundamentus de 19/10/2026; market cap foi recalculado pela
-  variação proporcional do preço.
-- A recomendação em hoje.txt foi revisada com os preços de 27/11 e com a
-  mudança de cenário após a confirmação de Trabuco na Fazenda.
+  (investnews.com.br), Bloomberg Línea (bloomberglinea.com.br), Estadão,
+  InfoMoney, FGV IBRE, MTE e BCB, consultados em 30/11/2026 até 11:25 UTC.
+- Dados oficiais: MTE confirmou Caged de outubro para 14:30; a API de
+  Expectativas do BCB ainda não trazia mediana de 30/11 às 11:25 UTC.
+  Não foram inventados resultados para Focus ou Caged.
+- Cotações: último dado disponível no Yahoo Finance, correspondente ao
+  pregão de 27/11/2026. Como 30/11 é dia útil, mas a consolidação ocorreu
+  antes da abertura, a planilha foi mantida com os preços de 27/11 e
+  apenas seus metadados/observações foram atualizados.
+- Fundamentos (P/L, P/VP, DY, ROE, LPA) e proventos seguem preservados
+  da base do Fundamentus de 19/10/2026; abas, fórmulas e histórico da
+  planilha b3_completo_fundamentos.xlsx foram preservados.
+- A versão anterior deste arquivo (28/11/2026) está no histórico do Git;
+  este é o resumo vigente.
 - Este resumo é informativo. Confirme dados, horários e números antes de
   qualquer decisão de investimento.
 ================================================================================

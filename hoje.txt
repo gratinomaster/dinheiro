@@ -1,25 +1,23 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — hoje.txt
-Data da análise: 28/11/2026 (sábado, atualização 21:38 UTC)
-Fontes: INVEST.txt (notícias consolidadas em 28/11/2026) e
-        b3_completo_fundamentos.xlsx (atualizada em 28/11/2026 com
+Data da análise: 30/11/2026 (segunda-feira, atualização 11:25 UTC /
+        08:25 BRT, pré-abertura)
+Fontes: INVEST.txt (notícias consolidadas em 30/11/2026),
+        b3_completo_fundamentos.xlsx (metadados atualizados em 30/11,
         cotações do pregão de 27/11/2026; fundamentos e proventos
-        preservados da base do Fundamentus de 19/10/2026)
-Atenção: hoje não há pregão. Esta decisão vale para 30/11/2026
-(segunda-feira), primeiro pregão após a confirmação de Trabuco na
-Fazenda. Revalidar abertura, câmbio, volume e notícias antes da ordem.
-A versão anterior (24/11/2026) está no histórico do Git.
+        preservados da base do Fundamentus de 19/10/2026),
+        Estadão, InfoMoney, FGV IBRE, MTE e BCB.
+Atenção: a B3 ainda não abriu. Não há cotação de 30/11 e não havia
+        mediana atualizada do Focus na API do BCB até 11:25 UTC.
+        O Caged de outubro sai às 14:30. Revalidar abertura, câmbio,
+        volume, Focus e dados fiscais antes de qualquer ordem.
+A versão anterior (28/11/2026) está no histórico do Git.
 ================================================================
 
 RESUMO DA RECOMENDAÇÃO
 ----------------------------------------------------------------
 Carteira sugerida (perfil moderado, horizonte de 6 a 12 meses,
-entrada em três tranches). A mudança em relação a 24/11 é tática:
-PETR4 volta de 30% para 25% e CMIG4 sobe de 25% para 30%. O dólar
-caiu 7,07% na semana, para R$ 5,51, e ativou o gatilho da versão
-anterior ("se ficar abaixo de R$ 5,80 por alguns dias, revisar a
-tese de hedge cambial da Petrobras"). O dividendo de dezembro
-permanece, mas a função de proteção cambial do papel enfraqueceu.
+entrada em três tranches). A recomendação de 28/11 é mantida:
 
   CMIG4  30%   R$ 11,32   âncora defensiva / energia elétrica
   BBDC4  25%   R$ 16,07   banco / valor e liquidez
@@ -28,27 +26,26 @@ permanece, mas a função de proteção cambial do papel enfraqueceu.
 
   Métricas ponderadas aproximadas (fundamentos da base 19/10):
   P/L 6,55; DY 8,24%; P/VP 1,44; ROE 19,76%; payout 53,55%.
-  Fundamentos e proventos não mudaram; apenas os preços foram
-  atualizados para 27/11. Com os novos preços, os yields efetivos
-  caem: CMIG4 ~9,02%, BBDC4 ~7,83%, PETR4 ~8,59%, PSSA3 ~6,87%
-  (proventos 12m divididos pela cotação atual).
+  Os fundamentos não mudaram; apenas os preços foram atualizados
+  para 27/11. Os yields efetivos com esses preços são: CMIG4 ~9,02%,
+  BBDC4 ~7,83%, PETR4 ~8,59% e PSSA3 ~6,87%.
 
 Para R$ 100,00 (valor citado na rotina de análise):
   R$ 30,00 em CMIG4, R$ 25,00 em BBDC4, R$ 25,00 em PETR4 e
-  R$ 20,00 em PSSA3. Use ordens limitadas: a semana foi de alta
-  forte (Ibovespa +6,13%) e o pregão de 30/11 pode ser volátil.
+  R$ 20,00 em PSSA3. Não usar ordem a mercado na abertura: a semana
+  foi de alta forte (Ibovespa +6,13%) e o pregão de hoje pode ser
+  volátil até a digestão de Focus/dados fiscais.
 
 Quem quer o caixa de dezembro deve comprar PETR4 até 07/12 (data
-com em 07/12, ex-dividendos em 08/12 e pagamento em 23/12). O
-valor aprovado é de R$ 1,21035949 por ação, ou ~2,87% sobre R$
-42,14. Não é ganho "grátis": na data-ex o preço é ajustado para
-baixo. O objetivo é receber o caixa, não arbitragem.
+com em 07/12, ex-dividendos em 08/12 e pagamento em 23/12). O valor
+aprovado é R$ 1,21035949 por ação, ou ~2,87% sobre R$ 42,14. Não é
+ganho "grátis": na data-ex o preço é ajustado para baixo.
 
 Se for comprar uma única ação, a preferência de longo prazo segue
 sendo CMIG4 (P/L 6,99 na base, DY 9,26%, payout 64,7%, receita
-regulada) — agora com o reforço do cenário de juros menores. Para
-o evento específico de dezembro, a escolha é PETR4, com o menor
-P/L da carteira, embora o real mais forte reduza seu apelo.
+regulada). Para o evento específico de dezembro, a escolha é PETR4,
+com o menor P/L da carteira, embora o real mais forte reduza seu
+apelo de hedge cambial.
 
   Ativo    Peso   Preço(R$)     P/L    P/VP    DY(%)    ROE(%)    Payout    Vol(mi)   Mkt Cap
   CMIG4     30%       11,32    6,99    1,25     9,26     15,75     64,7%      17,49   32,38 bi
@@ -56,213 +53,223 @@ P/L da carteira, embora o real mais forte reduza seu apelo.
   PETR4     25%       42,14    4,47    1,38     7,99     27,73     35,7%      64,63  575,78 bi
   PSSA3     20%       43,65    8,38    2,11     6,46     22,84     54,2%       8,34   27,95 bi
 
-  Payout = proventos 12m / LPA. LPA e proventos seguem da base
-  de 19/10/2026; não foram recalculados com os preços de 27/11.
+  Payout = proventos 12m / LPA. LPA e proventos seguem da base de
+  19/10/2026; não foram recalculados com os preços de 27/11.
 
-1. O QUE MUDOU DESDE 24/11
+1. O QUE MUDOU DESDE 28/11
 ----------------------------------------------------------------
-- Fiscal: Trabuco foi confirmado na Fazenda para 2027. O dólar
-  despencou 7,07% na semana (de ~R$ 6,00 na 2ª para R$ 5,51 na
-  6ª) e os DIs recuaram mais de 1 p.p.; a Selic terminal de 2027
-  passou de 15,45% para 13,56%. [TB][CNN][VALOR][IN][BL]
-- Bolsa: Ibovespa +6,07% na quinta e -0,13% na sexta (176.573),
-  fechando a semana em +6,13%. Bancos e imobiliárias lideraram;
-  exportadoras caíram com o real forte e o petróleo mais fraco.
-  [TB][CNN][IN]
-- Preços: PETR4 R$ 42,14 (-2,43%); BBDC4 R$ 16,07 (+1,52%);
-  CMIG4 R$ 11,32 (+0,27%); PSSA3 R$ 43,65 (+1,37%). Na quinta,
-  BBDC4 havia subido 11,56% e BBAS3 12,59%. [TB][IN]
-- PCE/IPCA-15: o PCE americano veio em linha (3,8% a/a, núcleo
-  3,3%) e o IPCA-15 ficou abaixo do esperado (0,22% no mês, 4,64%
-  em 12 meses). As duas condições para a segunda tranche foram
-  atendidas, mas o Copom de 09/12 segue precificado em 13,75%.
-  [TB][BL][IN]
-- Petrobras: o extraordinário de R$ 15,6 bi está confirmado (data
-  com 07/12, ex 08/12, pagamento 23/12), mas será antecipação
-  descontada na AGO de 2027 com correção pela Selic. Magda
-  Chambriard evitou chamar o valor de "promessa". [VALOR][IN]
-- Tarifas: o USTR propôs 10% sobre aeronaves acabadas e novas
-  taxas sobre o açúcar brasileiro; o Brasil prometeu medidas
-  recíprocas. Risco setorial, fora da carteira. [IN][BL]
+- Dados fiscais: o Estadão informou superávit primário do Governo
+  Central de R$ 52,268 bilhões em outubro, acima da mediana de R$
+  50 bilhões. É leitura favorável ao enredo de Trabuco, mas ainda
+  precisa ser complementada pelos dados de dívida/balanço e pela
+  execução de medidas. [EST]
+- Juros: o Valor relatou que o mercado tirou a alta da Selic do radar
+  e voltou a discutir cortes em janeiro ou março. A taxa terminal de
+  2027 havia caído para 13,56%; o Copom de 09/12 segue precificado
+  em manutenção a 13,75%. [VALOR][IN]
+- Trabuco: em artigo no Estadão, defendeu que o custo de capital é o
+  ponto central do Custo Brasil. A CNN e o Valor listaram desafios:
+  gastos obrigatórios, dívida, estatais, transição tributária e
+  apoio político. O UBS alertou que ele dependerá de Lula nas
+  decisões impopulares. [EST][CNN][VALOR][BL]
+- Confiança: o IIE-Br subiu 10,6 pontos em novembro, para 119,6, e o
+  ICE recuou 1,9 ponto, para 86,7; Expectativas caíram para 84,0, o
+  menor nível desde junho/2020. A pesquisa não captou o anúncio de
+  Trabuco. [FGV]
+- Focus/Caged: até 11:25 UTC, a API do BCB ainda não trazia nova
+  mediana; o Caged de outubro será divulgado às 14:30. Estimativas
+  variam entre 64,8 mil e 100 mil vagas. Não alterar a carteira com
+  número estimado. [BCB][MTE][IM][TB]
+- Petróleo: a Opep+ deve manter metas de produção no 1º tri/2027 e o
+  petróleo caminhava para a maior queda mensal desde junho; esse é o
+  principal risco novo para PETR4. [TB][CNN]
+- Câmbio/preços: não houve pregão desde 27/11. Dólar de referência
+  R$ 5,51 e ações da carteira mantidas nos preços da última sexta.
+  [VALOR][BL]
 
-Leitura: a reprecificação fiscal é o evento mais relevante desde a
-última análise e favorece ativos domésticos e sensíveis a juros.
-Não significa ajuste entregue: o Citi classifica o rali como
-sentimento e posicionamento, e o Bradesco BBI elevou o Brasil para
-"overweight" com alvo de MSCI Brazil de US$ 1.920. Mantemos o núcleo
-em lucro recorrente e payout coberto, trocando parte da exposição
-cambial da Petrobras pela âncora regulada da Cemig.
+Leitura: a reprecificação fiscal continua favorecendo ativos
+domésticos e sensíveis a juros, mas os indicadores de confiança e a
+ausência de execução fiscal recomendam cautela. Manter a carteira de
+28/11, entrar parcelado e condicionar a primeira tranche à abertura
+e ao câmbio.
 
 2. JUSTIFICATIVA POR ATIVO
 ----------------------------------------------------------------
-- CMIG4 (30% — âncora defensiva, agora com vento fiscal favorável):
+- CMIG4 (30% — âncora defensiva):
   * Números (planilha, cotação de 27/11): R$ 11,32; P/L 6,99;
     P/VP 1,25; DY 9,26%; ROE 15,75%; LPA R$ 1,578; proventos 12m
-    de R$ 1,0211 (data-ex 22/09/2026); payout 64,7%; volume de
-    17,49 milhões; valor de mercado de R$ 32,38 bilhões.
-  * Tese: utility regulada, receita previsível e menor beta. Com a
-    curva de juros recuando mais de 1 p.p., é a beneficiária direta
-    do novo cenário. Voltou a 30% porque o dólar abaixo de R$ 5,80
-    removeu a razão do reforço em PETR4, não por piora da Petrobras.
+    de R$ 1,0211; payout 64,7%; volume de 17,49 milhões; valor de
+    mercado de R$ 32,38 bilhões.
+  * Tese: utility regulada, receita previsível e menor beta. É a
+    beneficiária direta da queda da curva de juros e do cenário de
+    Trabuco, sem depender de petróleo ou câmbio.
   * Monitorar: tramitação da PEC de despesas obrigatórias,
     hidrologia, controlador estatal e propostas de imposto sobre
     dividendos.
 
 - BBDC4 (25% — banco / valor e liquidez):
   * Números: R$ 16,07; P/L 6,64; P/VP 1,21; DY 8,67%; ROE
-    14,13%; LPA R$ 2,1878; proventos 12m de R$ 1,2585 (data-ex
-    01/10/2026); payout 57,5%; volume de 151,34 milhões; valor de
-    mercado de R$ 179,43 bilhões.
+    14,13%; LPA R$ 2,1878; proventos 12m de R$ 1,2585; payout
+    57,5%; volume de 151,34 milhões; valor de mercado de R$ 179,43
+    bilhões.
   * Tese: Trabuco, presidente do conselho do Bradesco, é o novo
-    ministro da Fazenda — o mercado leu a indicação como sinal de
-    ajuste e os ADRs do banco subiram 17,76% no pré-mercado de
-    sexta. A ação já capturou parte disso (+11,56% na quinta,
-    +1,52% na sexta).
-  * Por que não aumentar: o papel subiu 17% em dois pregões e o
-    DY efetivo caiu para ~7,83% com a nova cotação. Manter 25% e
-    não perseguir preço.
-  * Monitorar: custo de risco e provisões no 4T26, além da
-    inadimplência rural. Se piorar acima dos pares, reduzir a 20%.
+    ministro da Fazenda e o mercado leu a indicação como sinal de
+    ajuste. A Febraban elogiou a escolha e espera que ele dê o tom da
+    próxima gestão.
+  * Por que não aumentar: o papel já subiu 17% em dois pregões, o DY
+    efetivo caiu para ~7,83% e há tema de conflito de interesse.
+    Manter 25% e não perseguir preço.
+  * Monitorar: custo de risco e provisões no 4T26, inadimplência
+    rural e eventuais medidas de governança envolvendo Trabuco.
 
 - PETR4 (25% — dividendo em dezembro, sem a tese de hedge):
   * Números: R$ 42,14; P/L 4,47; P/VP 1,38; DY 7,99%; ROE
-    27,73%; LPA R$ 10,1282; proventos 12m de R$ 3,6186 (data-ex
-    21/08/2026); payout 35,7%; volume de 64,63 milhões; valor de
-    mercado de R$ 575,78 bilhões.
+    27,73%; LPA R$ 10,1282; proventos 12m de R$ 3,6186; payout
+    35,7%; volume de 64,63 milhões; valor de mercado de R$ 575,78
+    bilhões.
   * Evento mantido: R$ 15,6 bilhões em remuneração extraordinária,
     R$ 1,21035949 por ação (~2,87% sobre o preço atual), com data
     com em 07/12, ex em 08/12 e pagamento em 23/12. É antecipação
     a ser abatida da remuneração de 2026 na AGO de 2027.
-  * Por que reduzir para 25%: o dólar caiu para R$ 5,51 e o petróleo
-    recuou; a proteção cambial que justificava 30% enfraqueceu.
-    A gestão também sinalizou cautela com o caráter do extraordinário.
+  * Risco novo: Opep+/petróleo em queda mensal e China com atividade
+    industrial em retração reduzem o suporte para o papel.
   * Por que manter 25%: é o menor P/L da carteira, o payout é o
-    menor (35,7%) e há caixa confirmado em dezembro.
+    menor e há caixa confirmado em dezembro. Não recompor a 30%
+    sem ver o dólar voltar acima de R$ 5,80.
   * Gatilho: após 23/12, se o guidance de 2027 confirmar dividendos
     menores ou dívida em alta, avaliar saída total da posição.
 
 - PSSA3 (20% — seguros com payout coberto):
   * Números: R$ 43,65; P/L 8,38; P/VP 2,11; DY 6,46%; ROE
-    22,84%; LPA R$ 5,5392; proventos 12m de R$ 2,9995 (data-ex
-    23/09/2026); payout 54,2%; volume de 8,34 milhões; valor de
-    mercado de R$ 27,95 bilhões.
-  * Tese: exposição a seguros com payout sustentável, sem a
-    dependência da controladora em crise. A companhia pagou R$
-    0,89 por ação em 27/11, reforçando o histórico de remuneração.
-  * Trade-off: DY menor e liquidez limitada (8,34 milhões de
-    ações/dia). É ativo doméstico, o que agora ajuda, mas o papel
-    já subiu 3,5% desde 24/11. Manter 20%, sem reforço.
+    22,84%; LPA R$ 5,5392; proventos 12m de R$ 2,9995; payout
+    54,2%; volume de 8,34 milhões; valor de mercado de R$ 27,95
+    bilhões.
+  * Tese: exposição a seguros com payout sustentável, sem depender
+    de petróleo ou exportação. É ativo doméstico, o que ajuda no
+    cenário de juros menores.
+  * Trade-off: DY menor e liquidez limitada. Manter 20%, sem reforço.
   * Alternativa descartada: CPFE3 (R$ 45,26; P/L 8,45; DY 8,49%;
     ROE 26,43%; payout 71,7%) é boa utility, mas já há CMIG4.
 
 3. GATILHOS ESPECÍFICOS PARA 30/11
 ----------------------------------------------------------------
-- Câmbio: se o dólar defender R$ 5,60 e seguir caindo para R$
-  5,42-5,36 (faixa citada pelo SocGen), manter CMIG4 em 30% e
-  não recompor PETR4; se voltar acima de R$ 5,80, reavaliar o
-  hedge cambial e retornar PETR4 a 30%.
-- Fiscal: se Trabuco anunciar equipe técnica e medidas concretas
-  de corte de despesas, manter a carteira e acelerar a segunda
-  tranche; se ficar só no discurso, adiar a segunda tranche e
-  reduzir CMIG4/BBDC4 antes de mexer em PETR4.
+- Antes da ordem: 08:00 FGV, 08:25 Focus, 08:30 Nota de Política
+  Fiscal, 10:00 CPI da Alemanha, 11:30/13:30 Lagarde e 14:30 Caged.
+  Revalidar câmbio e índice após 10:00.
+- Câmbio: se o dólar defender R$ 5,60 e seguir para R$ 5,42-5,36
+  (faixa do SocGen), manter CMIG4 em 30% e não recompor PETR4; se
+  voltar acima de R$ 5,80, adiar compras de ativos domésticos e
+  reavaliar o hedge cambial da Petrobras.
+- Focus: se a nova mediana de Selic/IPCA/dólar piorar de forma
+  relevante, adiar a primeira tranche; se confirmar ou melhorar os
+  números de 23/11, manter o plano.
+- Dados fiscais: se o superávit e a dívida confirmarem melhora,
+  acelerar a primeira tranche; se a leitura de dívida piorar, manter
+  só metade da tranche.
+- Caged: se vier abaixo de 65 mil vagas, reduzir exposição a
+  ativos domésticos cíclicos; se acima de 100 mil, confirmar o
+  viés positivo para BBDC4/PSSA3 sem aumentar peso.
 - Juros: o Copom de 09/12 está precificado em manutenção a 13,75%.
-  Se a curva voltar a subir, diminuir o peso de ativos domésticos.
+  Se a curva voltar a subir, diminuir CMIG4 e PSSA3.
 - Petrobras: comprar até 07/12 para o extraordinário; após o
   pagamento em 23/12, revisar a posição com o guidance de 2027.
+- Petróleo: se Brent acelerar a queda por Opep+/China, reduzir
+  PETR4 para 20% antes da data-ex.
 - Crédito: se inadimplência e provisões do Bradesco piorarem no
   4T26, reduzir BBDC4 para 20%.
-- Tarifas: implementação prevista para o fim de janeiro; impacto
-  direto em Embraer e açúcar, indireto no restante da carteira.
-- Volatilidade: o VXBR está em ~22 pontos (volatilidade média)
-  e o pregão de 30/11 é o primeiro após o anúncio; usar ordens
-  limitadas e não perseguir abertura.
+- Volatilidade: o VXBR estava em ~22 pontos e hoje é o primeiro
+  pregão após o anúncio; usar ordens limitadas e não perseguir a
+  abertura.
 
 4. RISCOS
 ----------------------------------------------------------------
-- Fiscal/político: a nomeação é um choque de credibilidade, não
-  ajuste entregue. A PEC das despesas obrigatórias pode ficar para
-  2027 ou ser desidratada; Lula preserva programas sociais.
-- Câmbio: o real valorizou 7% em uma semana, mas estrangeiros
-  ainda têm cerca de US$ 78,3 bi em posição comprada de dólar via
-  derivativos — a maior desde junho/2024. O movimento pode reverter.
-- Juros externos: PCE em linha, mas núcleo em 3,3% e Fed com
-  probabilidade ~96% de alta em dezembro limitam cortes no Brasil.
-- Petrobras: capex de US$ 122 bi, dependência do Brent e o
-  extraordinário com caráter de antecipação, não recorrente.
+- Fiscal/político: a nomeação é choque de credibilidade, não ajuste
+  entregue. Reforma fiscal depende de apoio político e de decisões
+  impopulares; a PEC pode ficar para 2027 ou ser desidratada.
+- Dados: Focus e Caged de hoje ainda não estavam disponíveis às
+  11:25 UTC; cotações são de 27/11 e fundamentos de 19/10/2026.
+- Confiança: IIE-Br em alta e ICE no quinto mês de queda mostram
+  que o otimismo do mercado financeiro não é consenso na economia
+  real.
+- Câmbio: o real valorizou 7% em uma semana e o movimento pode
+  reverter, especialmente com menor liquidez e mudança de carteiras
+  em dezembro.
+- Juros externos: núcleo do PCE em 3,3% e Fed com chance de alta em
+  dezembro limitam cortes no Brasil.
+- Petrobras: capex de US$ 122 bilhões, dependência do Brent, queda
+  do petróleo e extraordinário com caráter de antecipação.
 - Crédito/agro: inadimplência rural e pressão sobre famílias
   endividadas afetam BBDC4 e PSSA3.
-- Tributário: projetos que taxam dividendos, JCP e produtos
-  isentos reduzem o rendimento líquido da carteira.
-- Dados: cotações são de 27/11 e fundamentos de 19/10/2026. O
-  3T26 já pode ter alterado P/L, DY, ROE e payout. Revalidar.
-- Liquidez: PSSA3 negocia cerca de 8,34 milhões de ações/dia;
+- Tributário: CBS/Imposto Seletivo e projetos que taxam dividendos
+  ou JCP reduzem o rendimento líquido da carteira.
+- Liquidez: PSSA3 negocia cerca de 8,34 milhões de ações por dia;
   entrar e sair pode levar mais tempo.
 
 5. PLANO DE EXECUÇÃO PARA R$ 100,00
 ----------------------------------------------------------------
-- Primeira tranche (40%): R$ 12 em CMIG4, R$ 10 em BBDC4, R$
-  10 em PETR4 e R$ 8 em PSSA3, com ordens limitadas na abertura
-  de 30/11, após conferir câmbio e volatilidade.
+- Primeira tranche (40%): R$ 12 em CMIG4, R$ 10 em BBDC4, R$ 10 em
+  PETR4 e R$ 8 em PSSA3, com ordens limitadas. Executar apenas após
+  as 10:00, se dólar estiver abaixo de R$ 5,60 e Focus/fiscal não
+  piorarem. Se o dólar estiver entre R$ 5,60 e R$ 5,80, comprar
+  metade da tranche; se acima de R$ 5,80, adiar.
 - Segunda tranche (30%): após o Copom de 09/12 e sinais concretos
   do novo ministro. Aplicar R$ 9,00 / 7,50 / 7,50 / 6,00,
   ajustando os gatilhos da seção 3.
-- Terceira tranche (30%): após resultados do 4T26 e maior
-  clareza tributária; mesma proporção da segunda.
+- Terceira tranche (30%): após resultados do 4T26 e maior clareza
+  tributária; mesma proporção da segunda.
 - Objetivo específico de dezembro: comprar PETR4 até 07/12 para
   receber o extraordinário; não confundir recebimento com ganho
   líquido, pois o preço é ajustado na data-ex de 08/12.
 - Não usar alavancagem, não comprometer a reserva de emergência
-  (o InvestNews sugere até 12 meses de custo de vida) e respeitar
-  a liquidez menor de PSSA3 em cada ordem.
+  (o InvestNews sugere até 12 meses de custo de vida) e respeitar a
+  liquidez menor de PSSA3 em cada ordem.
 
 6. O QUE EVITAR NESTE MOMENTO
 ----------------------------------------------------------------
-- Perseguir a alta: BBAS3 subiu 12,59% na quinta e BBDC4 11,56%
-  em dois pregões. Perseguir preço depois do "Trabuco Trade" é
-  entrar no rali, não na tese.
-- BBAS3: P/L 5,92 e P/VP 0,65, mas ROE de 7,99% na planilha,
-  lucro ajustado em queda no 3T26 e inadimplência do agro. É
-  armadilha de valor, não oportunidade.
+- Perseguir a abertura: o rali da semana passada foi de reposição
+  de risco; entrar a mercado pode pagar o catalisador.
+- BBAS3: P/L 5,92 e P/VP 0,65, mas ROE de 7,99% na planilha, lucro
+  ajustado em queda no 3T26 e inadimplência do agro.
 - SANB11: R$ 27,66; evento de permuta com teto próximo ao preço
   atual; melhor deixar a exposição bancária em BBDC4.
 - BBSE3: R$ 37,34, payout de 97,0%, P/VP de 6,77 e risco político
   na controladora — apesar do DY de 12,14% na base antiga.
-- MGLU3: R$ 10,59 (+9,74% na sexta), P/L 63,24 e ROE 0,79% —
+- MGLU3: R$ 10,59 (+9,74% na sexta), P/L 63,24 e ROE 0,79%;
   momentum de Black Friday, não fundamento.
-- VALE3: R$ 57,19 (-2,62%), P/L 27,16 e payout de 240,0%.
-  Queda não basta para torná-la barata.
-- EMBJ3: R$ 101,93 (-3,88%) com a nova tarifa de 10% do USTR
-  sobre aeronaves acabadas. Risco regulatório, não valuation.
-- Small caps que dispararam na semana (MRVE3 +11%, HAPV3 +10%,
-  MOVI3 +12%, TEND3 +13%): juros altos e fluxo externo cauteloso
-  não favorecem esse perfil após alta de 6% do índice.
-- CSAN3, BRKM5, CSNA3 e RAIZ4: fora por balanço, liquidez ou
-  preço. A Braskem segue em recuperação extrajudicial.
-- POMO4, SBSP3, VIVT3, UNIP6 e TIMS3: dividendos não cobertos
-  ou múltiplos distorcidos.
+- VALE3: R$ 57,19 (-2,62%), P/L 27,16 e payout de 240,0%; queda
+  não basta para torná-la barata.
+- EMBJ3: R$ 101,93 (-3,88%) com tarifa de 10% do USTR sobre
+  aeronaves acabadas; risco regulatório, não valuation.
+- Small caps que dispararam na semana: juros altos e fluxo externo
+  cauteloso não favorecem esse perfil após alta de 6% do índice.
+- CSAN3, BRKM5, CSNA3 e RAIZ4: fora por balanço, liquidez ou preço.
+  A Braskem segue em recuperação extrajudicial.
+- POMO4, SBSP3, VIVT3, UNIP6 e TIMS3: dividendos não cobertos ou
+  múltiplos distorcidos.
 
-7. MUDANÇAS EM RELAÇÃO À VERSÃO DE 24/11/2026
+7. MUDANÇAS EM RELAÇÃO À VERSÃO DE 28/11/2026
 ----------------------------------------------------------------
-  Ativo     24/11    28/11    Motivo
-  CMIG4       25%      30%    dólar abaixo de R$ 5,80 ativou revisão do hedge
-  BBDC4       25%      25%    mantido; já subiu 17% em dois pregões
-  PETR4       30%      25%    tese cambial enfraquecida; dividendo mantido
+  Ativo     28/11    30/11    Motivo
+  CMIG4       30%      30%    mantido; âncora defensiva
+  BBDC4       25%      25%    mantido; alta recente e conflito
+  PETR4       25%      25%    mantido; dividendo, mas risco Opep+
   PSSA3       20%      20%    mantido; liquidez e perfil doméstico
 
-O que mudou no cenário: Trabuco confirmado na Fazenda, dólar de
-R$ 5,90 para R$ 5,51, DIs recuando mais de 1 p.p., Selic terminal
-de 2027 de 15,45% para 13,56%, PCE em linha, IPCA-15 abaixo do
-esperado e novas tarifas americanas.
+O que mudou no cenário: superávit primário acima da mediana, mercado
+discutindo cortes de Selic, artigo de Trabuco sobre custo de capital,
+IIE-Br em alta, confiança empresarial em queda, petróleo com risco de
+nova queda e Caged/Focus ainda pendentes.
 
-O que não mudou: preferência por lucro recorrente, payout coberto
-e liquidez; rejeição a small caps de alta beta e armadilhas de
-valor; entrada parcelada e sem alavancagem.
+O que não mudou: preços da planilha (27/11), fundamentos de 19/10,
+preferência por lucro recorrente, payout coberto e liquidez;
+rejeição a small caps de alta beta e armadilhas de valor; entrada
+parcelada e sem alavancagem.
 
 ----------------------------------------------------------------
-AVISO: análise baseada exclusivamente nos arquivos INVEST.txt e
-b3_completo_fundamentos.xlsx, com cotações de 27/11/2026 e
-fundamentos de 19/10/2026. Não é recomendação formal de
-investimento; não considera perfil, patrimônio ou objetivos
-específicos do investidor. Decisões de investimento são de
-responsabilidade do usuário.
+AVISO: análise baseada nos arquivos INVEST.txt e
+b3_completo_fundamentos.xlsx, com cotações de 27/11/2026,
+fundamentos de 19/10/2026 e notícias até 30/11/2026 11:25 UTC. Não
+é recomendação formal de investimento; não considera perfil,
+patrimônio ou objetivos específicos do investidor. Decisões de
+investimento são de responsabilidade do usuário.
 ================================================================
