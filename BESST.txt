@@ -1,111 +1,76 @@
-BESST.txt - RELATÓRIO COMPARATIVO: MELHORES ATIVOS POR SETOR
+BESST.txt — RELATÓRIO COMPARATIVO: MELHORES ATIVOS POR SETOR
+Gerado em 30/11/2026, 15:06 UTC (reprocessamento integral dos arquivos vigentes)
 
-Data de geração: 30/11/2026 (reprocessamento integral dos arquivos vigentes; consolidação até 11:25 UTC / 08:25 BRT, pré-abertura)
-Fontes carregadas: INVEST.txt (consolidação de notícias de 30/11/2026), b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotações de 27/11/2026; fundamentos da base Fundamentus de 19/10/2026) e EXCLUIDOS.txt (confirmação de 30/11/2026).
-Arquivos localizados e lidos novamente nesta execução: 1.930 linhas de ativos na planilha, com fundamentos e cotações preservados conforme a aba Resumo (revalidação em 30/11/2026 às 11:25 UTC). A planilha vigente já não contém KEPL3/KEPL3F, SANB11/SANB3/SANB4 (e séries F), DESK3/DESK3F nem FIQE3/FIQE3F; as mesmas exclusões foram reaplicadas a partir do EXCLUIDOS.txt. Assim, FIQE3 deixou de competir em Telecomunicações e SANB11 deixou de competir em Bancos.
+ARQUIVOS LOCALIZADOS E CARREGADOS
+- INVEST.txt: resumo consolidado de notícias de 30/11/2026 (258 linhas; Times Brasil/CNBC, CNN Money, Valor, InvestNews e Bloomberg Línea).
+- b3_completo_fundamentos.xlsx: abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 (1.930 ativos, 22 colunas) e Resumo.
+- Referência cruzada: EXCLUIDOS.txt (OPAs/recuperações em andamento). KEPL3, SANB11/SANB3/SANB4, DESK3 e FIQE3 já não constam da planilha vigente; as exclusões não alteraram este ranking.
+- Cotações: pregão de 27/11/2026, revalidadas em 30/11/2026 às 11:25 UTC (pré-abertura da B3). Fundamentos/proventos: base Fundamentus de 19/10/2026.
 
-METODOLOGIA
-- Universo: ações/units B3 (Tipo = stock), excluídas séries "F", ativos sem Setor/Subsetor preenchido, métricas ausentes e tickers listados em EXCLUIDOS.txt.
-- Classificação: pelo campo Subsetor da planilha (Bancos/Bancos Diversificados; Energia Elétrica/Gás/Petróleo e Gás Integrado/Exploração e Produção de Petróleo/Exploração, Refino e Distribuição e sua variante com ponto; Água e Saneamento; Seguradoras/Resseguradoras/Corretoras de Seguros e Resseguros; Telecomunicações).
-- Métricas: P/L, P/VP, Dividend Yield (%), ROE (%), LPA, preço e market cap. A planilha não traz margem líquida/EBITDA: ROE e payout estimado (DY x P/L) foram usados como proxies de qualidade e de capacidade de remuneração.
-- Elegibilidade: P/L > 0 e <= 30; P/VP > 0 e <= 15; ROE > 0; DY >= 0; métricas presentes. Ativos com prejuízo ou múltiplos distorcidos ficaram de fora (ex.: TIMS3, com P/L 3780,7 e ROE 0,05%).
-- Score intra-setor (0 a 1): normalização min-max dentro do conjunto elegível de cada setor — 35% ROE + 30% DY + 20% P/L invertido + 15% P/VP invertido (menor melhor). O score é relativo ao setor, não comparável entre setores.
+METODOLOGIA (resumo)
+- Universo: Tipo = stock, com Setor/Subsetor preenchido. Classificação por Subsetor em cinco categorias: Bancos (Bancos e Bancos Diversificados), Energia (Energia Elétrica, Gás, Petróleo e Gás Integrado, Exploração e Produção e Exploração/Refino/Distribuição), Saneamento (Água e Saneamento), Seguros (Seguradoras, Resseguradoras e Corretoras) e Telecomunicações.
+- Elegibilidade: P/L entre 0 e 30, P/VP entre 0 e 15, ROE > 0, Dividend Yield >= 0 e métricas presentes. Ativos com prejuízo ou múltiplos distorcidos ficaram fora (ex.: GEPA3, com P/L e ROE negativos, e TIMS3, com P/L de 3780,7).
+- A planilha não traz margem líquida/EBITDA. Como proxy de qualidade e capacidade de remuneração, foram usados ROE e payout estimado (DY x P/L).
+- Score intra-setor por normalização min-max: 35% ROE + 30% DY + 20% P/L invertido + 15% P/VP invertido. Scores são relativos a cada setor, não comparáveis entre categorias.
 
-================================================================================================================
-RESUMO EXECUTIVO - MELHOR ATIVO POR CATEGORIA
-================================================================================================================
-Bancos: BAZA3 - BCO AMAZONIA S.A. | Preço R$ 61.57 | P/L 4.25 | P/VP 0.57 | DY 17.24% | ROE 12.14% | Score 0.656
-Energia: CGAS3 - CIA GAS DE SAO PAULO - COMGAS | Preço R$ 114.25 | P/L 10.19 | P/VP 9.78 | DY 10.27% | ROE 95.90% | Score 0.654
-Saneamento: SBSP3 - CIA SANEAMENTO BASICO EST SAO PAULO | Preço R$ 29.95 | P/L 11.96 | P/VP 2.74 | DY 12.73% | ROE 17.80% | Score 0.865
-Seguros: BBSE3 - BB SEGURIDADE PARTICIPAÇÕES S.A. | Preço R$ 37.34 | P/L 7.99 | P/VP 6.77 | DY 12.14% | ROE 84.38% | Score 0.787
-Telecomunicações: VIVT3 - TELEFÔNICA BRASIL S.A | Preço R$ 35.00 | P/L 16.58 | P/VP 1.66 | DY 7.48% | ROE 10.05% | Score 0.706
+RESUMO EXECUTIVO — MELHOR ATIVO POR CATEGORIA
+Categoria        Vencedor  Preço     P/L    P/VP   DY%    ROE%   Score  Vice-colocado
+Bancos           BAZA3     R$ 61,57   4,25   0,57  17,24  12,14  0,656  PINE3 (0,594)
+Energia          CGAS3     R$ 114,25 10,19   9,78  10,27  95,90  0,654  RECV3 (0,613)
+Saneamento       SBSP3     R$ 29,95  11,96   2,74  12,73  17,80  0,865  CSMG3 (0,442)
+Seguros          BBSE3     R$ 37,34   7,99   6,77  12,14  84,38  0,787  WIZC3 (0,557)
+Telecomunicações VIVT3     R$ 35,00  16,58   1,66   7,48  10,05  0,706  TELB3 (0,493)
 
-================================================================================================================
-DETALHAMENTO POR SETOR
-================================================================================================================
+===============================================================================================================
+DETALHAMENTO POR SETOR (top 3; payout estimado = DY x P/L)
+===============================================================================================================
 
-## BANCOS
-Total analisado: 20 | Elegíveis no ranking: 20
+## BANCOS — 20 analisados / 20 elegíveis
+Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | Score
+BAZA3 | BCO AMAZONIA S.A. | R$ 61,57 | 4,25 | 0,57 | 17,24 | 12,14 | 73,3% | 0,656
+PINE3 | BCO PINE S.A. | R$ 10,42 | 4,55 | 1,52 | 0,00 | 33,43 | 0,0% | 0,594
+BRBI11 | BRBI BR PARTNERS S.A. | R$ 11,68 | 6,82 | 1,89 | 13,27 | 19,70 | 90,5% | 0,590
+Melhor: BAZA3 — combina P/L de 4,25, P/VP de 0,57 e o maior DY do setor (17,24%), com payout estimado coberto. Atenção: market cap de R$ 3,45 bi e liquidez baixa.
 
-Top candidatos (ordenados por score):
-Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-BAZA3 | BCO AMAZONIA S.A. | R$ 61.57 | 4.25 | 0.57 | 17.24 | 12.14 | 73.3% | R$ 3.45 bi | 0.656
-PINE3 | BCO PINE S.A. | R$ 10.42 | 4.55 | 1.52 | 0.00 | 33.43 | 0.0% | R$ 2.60 bi | 0.594
-BRBI11 | BRBI BR PARTNERS S.A. | R$ 11.68 | 6.82 | 1.89 | 13.27 | 19.70 | 90.5% | N/D | 0.590
-BMEB3 | BCO MERCANTIL DO BRASIL S.A. | R$ 49.49 | 7.22 | 1.90 | 6.60 | 26.21 | 47.7% | R$ 6.39 bi | 0.554
-BMGB4 | BANCO BMG S.A. | R$ 5.22 | 5.34 | 0.88 | 10.46 | 14.47 | 55.9% | R$ 3.34 bi | 0.538
+## ENERGIA — 37 analisados / 29 elegíveis
+Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | Score
+CGAS3 | CIA GAS DE SAO PAULO - COMGAS | R$ 114,25 | 10,19 | 9,78 | 10,27 | 95,90 | 104,7% | 0,654
+RECV3 | PETRORECÔNCAVO S.A. | R$ 10,54 | 6,30 | 0,71 | 15,88 | 11,26 | 100,0% | 0,613
+EQPA3 | EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A. | R$ 4,90 | 6,76 | 2,27 | 11,22 | 29,89 | 75,8% | 0,568
+Melhor: CGAS3 — ROE de 95,90% e DY de 10,27% lideram o score ponderado. Atenção: P/VP de 9,78 e payout estimado acima de 100% do lucro corrente; o ROE elevado pode não se repetir.
 
-Melhor ativo: BAZA3 - BCO AMAZONIA S.A.
-Justificativa: P/L 4.25; P/VP 0.57; DY 17.24%; ROE 12.14%; payout estimado 73.3%; LPA R$ 15.3768.
-Riscos/observações: Market cap reduzido e volume muito baixo (4 mil ações no pregão); payout estimado elevado e ROE apenas moderado.
+## SANEAMENTO — 4 analisados / 3 elegíveis
+Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | Score
+SBSP3 | CIA SANEAMENTO BASICO EST SAO PAULO | R$ 29,95 | 11,96 | 2,74 | 12,73 | 17,80 | 152,3% | 0,865
+CSMG3 | CIA SANEAMENTO DE MINAS GERAIS-COPASA MG | R$ 62,90 | 16,08 | 2,93 | 3,61 | 14,60 | 58,0% | 0,442
+SAPR3 | CIA SANEAMENTO DO PARANA - SANEPAR | R$ 8,01 | 21,71 | 0,98 | 1,52 | 3,76 | 33,0% | 0,150
+Melhor: SBSP3 — melhor equilíbrio do setor, com DY de 12,73% e ROE de 17,80%. Atenção: payout estimado de 152,3%, capex e regulação tarifária.
 
-## ENERGIA
-Total analisado: 37 | Elegíveis no ranking: 29
+## SEGUROS — 5 analisados / 4 elegíveis
+Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | Score
+BBSE3 | BB SEGURIDADE PARTICIPAÇÕES S.A. | R$ 37,34 | 7,99 | 6,77 | 12,14 | 84,38 | 97,0% | 0,787
+WIZC3 | WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. | R$ 6,36 | 4,96 | 1,33 | 9,90 | 26,78 | 49,1% | 0,557
+PSSA3 | PORTO SEGURO S.A. | R$ 43,65 | 8,38 | 2,11 | 6,46 | 22,84 | 54,1% | 0,264
+Melhor: BBSE3 — ROE de 84,38% e DY de 12,14%; payout estimado quase todo o lucro. Atenção: P/VP elevado e sensibilidade dos resultados aos juros.
 
-Top candidatos (ordenados por score):
-Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-CGAS3 | CIA GAS DE SAO PAULO - COMGAS | R$ 114.25 | 10.19 | 9.78 | 10.27 | 95.90 | 104.7% | R$ 15.14 bi | 0.654
-RECV3 | PETRORECÔNCAVO S.A. | R$ 10.54 | 6.30 | 0.71 | 15.88 | 11.26 | 100.0% | R$ 3.09 bi | 0.613
-EQPA3 | EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A. | R$ 4.90 | 6.76 | 2.27 | 11.22 | 29.89 | 75.8% | R$ 10.82 bi | 0.568
-CEEB3 | CIA ELETRICIDADE EST. DA BAHIA - COELBA | R$ 45.50 | 7.89 | 1.49 | 12.94 | 17.94 | 102.1% | R$ 11.93 bi | 0.554
-PETR4 | PETROLEO BRASILEIRO S.A. PETROBRAS | R$ 42.14 | 4.47 | 1.38 | 7.99 | 27.73 | 35.7% | R$ 575.78 bi | 0.538
+## TELECOMUNICAÇÕES — 4 analisados / 3 elegíveis
+Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | Score
+VIVT3 | TELEFÔNICA BRASIL S.A | R$ 35,00 | 16,58 | 1,66 | 7,48 | 10,05 | 124,0% | 0,706
+TELB3 | TELEC BRASILEIRAS S.A. TELEBRAS | R$ 11,09 | 8,26 | 1,36 | 0,00 | 8,14 | 0,0% | 0,493
+BRST3 | BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. | R$ 2,68 | 19,84 | 0,75 | 1,51 | 3,77 | 30,0% | 0,211
+Melhor: VIVT3 — único do setor com DY relevante e ROE acima de 10%, com P/VP contido. Atenção: P/L de 16,58, payout estimado acima de 100% e pressão competitiva.
 
-Melhor ativo: CGAS3 - CIA GAS DE SAO PAULO - COMGAS
-Justificativa: P/L 10.19; P/VP 9.78; DY 10.27%; ROE 95.90%; payout estimado 104.7%; LPA R$ 11.5746.
-Riscos/observações: P/VP muito elevado e payout estimado acima de 100% do lucro corrente; ROE excepcional depende da manutenção dos resultados.
+===============================================================================================================
+CONTEXTO (INVEST.txt)
+===============================================================================================================
+- "Efeito Trabuco": indicação de Luiz Carlos Trabuco para a Fazenda revitalizou o mercado (Ibovespa ~177,4 mil, +0,3% a +0,48%; dólar ~R$ 5,51), com expectativa de corte da Selic; contrapartida é o desafio fiscal (dívida bruta em 83,7% do PIB, R$ 168 bi em estímulos e risco de R$ 50 bi na reforma tributária).
+- Energia: petróleo caminha para a maior queda mensal desde junho, com impasse na Opep+ e tensão geopolítica; leilão de reserva de capacidade e baterias entra na agenda do setor elétrico.
+- Bancos/Seguros: setores financeiros reagiram bem à indicação (ITUB4 +1,03%, BBDC4 +0,06%, BBAS3 +0,30%); Porto Saúde recebeu US$ 80 mi da IFC e chegou a R$ 12,7 bi de valuation.
+- Telecomunicações: Claro chegou a 70,2% das ações em circulação da Desktop — reforça o tema de consolidação citado nas notícias.
+- Renda das ações no panorama do dia: PETR4 -1,35% e VALE3 -0,07%, entre outros movimentos citados no resumo.
 
-## SANEAMENTO
-Total analisado: 4 | Elegíveis no ranking: 3
-
-Top candidatos (ordenados por score):
-Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-SBSP3 | CIA SANEAMENTO BASICO EST SAO PAULO | R$ 29.95 | 11.96 | 2.74 | 12.73 | 17.80 | 152.3% | R$ 105.62 bi | 0.865
-CSMG3 | CIA SANEAMENTO DE MINAS GERAIS-COPASA MG | R$ 62.90 | 16.08 | 2.93 | 3.61 | 14.60 | 58.0% | R$ 23.85 bi | 0.442
-SAPR3 | CIA SANEAMENTO DO PARANA - SANEPAR | R$ 8.01 | 21.71 | 0.98 | 1.52 | 3.76 | 33.0% | R$ 12.10 bi | 0.150
-
-Melhor ativo: SBSP3 - CIA SANEAMENTO BASICO EST SAO PAULO
-Justificativa: P/L 11.96; P/VP 2.74; DY 12.73%; ROE 17.80%; payout estimado 152.3%; LPA R$ 2.2762.
-Riscos/observações: Payout estimado acima de 100% do lucro corrente; exigências de capex e regulação tarifária.
-
-## SEGUROS
-Total analisado: 5 | Elegíveis no ranking: 4
-
-Top candidatos (ordenados por score):
-Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-BBSE3 | BB SEGURIDADE PARTICIPAÇÕES S.A. | R$ 37.34 | 7.99 | 6.77 | 12.14 | 84.38 | 97.0% | R$ 72.49 bi | 0.787
-WIZC3 | WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. | R$ 6.36 | 4.96 | 1.33 | 9.90 | 26.78 | 49.1% | R$ 1.02 bi | 0.557
-PSSA3 | PORTO SEGURO S.A. | R$ 43.65 | 8.38 | 2.11 | 6.46 | 22.84 | 54.1% | R$ 27.95 bi | 0.264
-CXSE3 | CAIXA SEGURIDADE PARTICIPAÇÕES S.A. | R$ 20.52 | 14.53 | 4.93 | 6.32 | 32.79 | 91.8% | R$ 61.56 bi | 0.107
-
-Melhor ativo: BBSE3 - BB SEGURIDADE PARTICIPAÇÕES S.A.
-Justificativa: P/L 7.99; P/VP 6.77; DY 12.14%; ROE 84.38%; payout estimado 97.0%; LPA R$ 4.6738.
-Riscos/observações: P/VP elevado e payout estimado próximo do lucro; ROE alto sensível ao cenário de juros.
-
-## TELECOMUNICAÇÕES
-Total analisado: 4 | Elegíveis no ranking: 3
-
-Top candidatos (ordenados por score):
-Ticker | Nome | Preço | P/L | P/VP | DY% | ROE% | Payout% | MCap | Score
-VIVT3 | TELEFÔNICA BRASIL S.A | R$ 35.00 | 16.58 | 1.66 | 7.48 | 10.05 | 124.0% | R$ 111.85 bi | 0.706
-TELB3 | TELEC BRASILEIRAS S.A. TELEBRAS | R$ 11.09 | 8.26 | 1.36 | 0.00 | 8.14 | 0.0% | R$ 1.13 bi | 0.493
-BRST3 | BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. | R$ 2.68 | 19.84 | 0.75 | 1.51 | 3.77 | 30.0% | R$ 1.17 bi | 0.211
-
-Melhor ativo: VIVT3 - TELEFÔNICA BRASIL S.A
-Justificativa: P/L 16.58; P/VP 1.66; DY 7.48%; ROE 10.05%; payout estimado 124.0%; LPA R$ 2.0528.
-Riscos/observações: P/L mais caro que os pares e payout estimado acima de 100%; ROE modesto e pressão competitiva.
-
-================================================================================================================
-CONTEXTO DE MERCADO (INVEST.txt)
-================================================================================================================
-- Segunda-feira pré-abertura (30/11, até 11:25 UTC): sem cotação da B3 no dia; planilha mantém os preços do pregão de 27/11/2026. Ibovespa 176.573,35 pts (-0,13% no dia, +6,13% na semana).
-- "Efeito Trabuco": nome confirmado para a Fazenda em janeiro/2027 reduziu prêmio fiscal; dólar a R$ 5,5146 (-7,07% na semana), DI jan/28 a 13,70% e Copom de 09/12 precificado em manutenção a 13,75%. Bradesco BBI elevou o Brasil para overweight; Citi pede execução fiscal antes de ganhos duradouros.
-- Petrobras: extraordinário de R$ 1,21035949/ação (R$ 15,6 bi; data com 07/12, pagamento 23/12), antecipação a descontar da remuneração de 2026; proposta de R$ 24 bi com a ANP e plano de US$ 122 bi em capex limitam dividendos futuros — atenção ao ranking de Energia (PETR4, 5º colocado).
-- Opep+ deve manter metas de produção no 1º tri/2027 e o petróleo caminha para a maior queda mensal desde junho, risco para o setor de Energia; BBDC4 capturou parte da alta semanal ligada a Trabuco, enquanto CMIG4/PSSA3 seguem como alternativas de renda e baixa volatilidade relativa.
-- Dados macro: superávit primário de R$ 52,268 bi em outubro acima da mediana; Focus e Caged de 30/11 ainda sem divulgação confirmada às 11:25 UTC; IIE-Br do FGV sobe a 119,6 e ICE recua a 86,7. Juros reais em títulos IPCA+ longos perto de 6,9%.
-
-================================================================================================================
 OBSERVAÇÕES FINAIS
-================================================================================================================
 - Relatório informativo, não recomendação de investimento.
-- Payout estimado (DY x P/L) é aproximação; validar proventos, endividamento, qualidade do lucro, liquidez e mudanças regulatórias antes de decidir.
-- Scores refletem apenas os dados da planilha e são relativos a cada setor; os critérios de elegibilidade e as exclusões de ativos com OPA vigente foram reaplicados nesta rodada (os tickers excluídos já não constavam da planilha vigente).
+- O ranking é sensível aos pesos: com ponderação igual por posição (rank), PETR4 aparece à frente em Energia e WIZC3 em Seguros; o resultado acima adota a ponderação declarada, que privilegia ROE e Dividend Yield.
+- Payout estimado é aproximação; validar proventos, endividamento, liquidez, qualidade do lucro e mudanças regulatórias antes de decidir.
+- Scores refletem apenas os dados da planilha e são relativos a cada setor.
