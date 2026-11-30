@@ -1,8 +1,8 @@
 BESST.txt - RELATÓRIO COMPARATIVO: MELHORES ATIVOS POR SETOR
 
-Data de geração: 30/11/2026 (reprocessamento integral dos arquivos vigentes)
-Fontes carregadas: INVEST.txt (consolidação de notícias de 28/11/2026), b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotações de 27/11/2026; fundamentos da base Fundamentus de 19/10/2026) e EXCLUIDOS.txt (confirmação de 30/11/2026).
-Arquivos localizados e lidos novamente nesta execução. A planilha vigente já não contém KEPL3/KEPL3F, SANB11/SANB3/SANB4 (e séries F), DESK3/DESK3F nem FIQE3/FIQE3F; as mesmas exclusões foram reaplicadas a partir do EXCLUIDOS.txt. Assim, FIQE3 deixou de competir em Telecomunicações e SANB11 deixou de competir em Bancos.
+Data de geração: 30/11/2026 (reprocessamento integral dos arquivos vigentes; consolidação até 11:25 UTC / 08:25 BRT, pré-abertura)
+Fontes carregadas: INVEST.txt (consolidação de notícias de 30/11/2026), b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; cotações de 27/11/2026; fundamentos da base Fundamentus de 19/10/2026) e EXCLUIDOS.txt (confirmação de 30/11/2026).
+Arquivos localizados e lidos novamente nesta execução: 1.930 linhas de ativos na planilha, com fundamentos e cotações preservados conforme a aba Resumo (revalidação em 30/11/2026 às 11:25 UTC). A planilha vigente já não contém KEPL3/KEPL3F, SANB11/SANB3/SANB4 (e séries F), DESK3/DESK3F nem FIQE3/FIQE3F; as mesmas exclusões foram reaplicadas a partir do EXCLUIDOS.txt. Assim, FIQE3 deixou de competir em Telecomunicações e SANB11 deixou de competir em Bancos.
 
 METODOLOGIA
 - Universo: ações/units B3 (Tipo = stock), excluídas séries "F", ativos sem Setor/Subsetor preenchido, métricas ausentes e tickers listados em EXCLUIDOS.txt.
@@ -97,14 +97,15 @@ Riscos/observações: P/L mais caro que os pares e payout estimado acima de 100%
 ================================================================================================================
 CONTEXTO DE MERCADO (INVEST.txt)
 ================================================================================================================
-- Sábado sem pregão: cotações de 27/11/2026; Ibovespa 176.573,35 pts, semana +6,13%.
-- "Efeito Trabuco": confirmação de Luiz Carlos Trabuco na Fazenda reduziu prêmios de risco; dólar a R$ 5,5146 (-7,07% na semana) e DIs em queda, com Copom de 09/12 precificado em manutenção a 13,75%.
-- Petrobras aprovou R$ 15,6 bi em dividendos extraordinários (data com 07/12), antecipação a descontar da AGO de 2027; riscos sobre capex do plano 2027-2031.
-- Tarifas adicionais dos EUA sobre açúcar e aeronaves e PCE americano em alta são riscos externos para energia, agro e exportadoras.
+- Segunda-feira pré-abertura (30/11, até 11:25 UTC): sem cotação da B3 no dia; planilha mantém os preços do pregão de 27/11/2026. Ibovespa 176.573,35 pts (-0,13% no dia, +6,13% na semana).
+- "Efeito Trabuco": nome confirmado para a Fazenda em janeiro/2027 reduziu prêmio fiscal; dólar a R$ 5,5146 (-7,07% na semana), DI jan/28 a 13,70% e Copom de 09/12 precificado em manutenção a 13,75%. Bradesco BBI elevou o Brasil para overweight; Citi pede execução fiscal antes de ganhos duradouros.
+- Petrobras: extraordinário de R$ 1,21035949/ação (R$ 15,6 bi; data com 07/12, pagamento 23/12), antecipação a descontar da remuneração de 2026; proposta de R$ 24 bi com a ANP e plano de US$ 122 bi em capex limitam dividendos futuros — atenção ao ranking de Energia (PETR4, 5º colocado).
+- Opep+ deve manter metas de produção no 1º tri/2027 e o petróleo caminha para a maior queda mensal desde junho, risco para o setor de Energia; BBDC4 capturou parte da alta semanal ligada a Trabuco, enquanto CMIG4/PSSA3 seguem como alternativas de renda e baixa volatilidade relativa.
+- Dados macro: superávit primário de R$ 52,268 bi em outubro acima da mediana; Focus e Caged de 30/11 ainda sem divulgação confirmada às 11:25 UTC; IIE-Br do FGV sobe a 119,6 e ICE recua a 86,7. Juros reais em títulos IPCA+ longos perto de 6,9%.
 
 ================================================================================================================
 OBSERVAÇÕES FINAIS
 ================================================================================================================
 - Relatório informativo, não recomendação de investimento.
 - Payout estimado (DY x P/L) é aproximação; validar proventos, endividamento, qualidade do lucro, liquidez e mudanças regulatórias antes de decidir.
-- Scores refletem apenas os dados da planilha e são relativos a cada setor; a exclusão de ativos com OPA vigente reduziu o universo de Bancos e Telecomunicações nesta rodada.
+- Scores refletem apenas os dados da planilha e são relativos a cada setor; os critérios de elegibilidade e as exclusões de ativos com OPA vigente foram reaplicados nesta rodada (os tickers excluídos já não constavam da planilha vigente).
