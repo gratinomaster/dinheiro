@@ -1,4 +1,22 @@
-Dólar comercial (venda) - referência fechamento 27/11/2026 (sábado 28/11/2026 sem pregão)
-USDBRL=X: R$ 5,5156
-Variação no dia: -3,97% | Semana: -7,07%
-Fonte: B3/Yahoo Finance; confirmado em notícias (UOL, CNN Brasil, InfoMoney, Exame) em 28/11/2026
+Dólar comercial — atualização 30/11/2026, 11h20 (horário de Brasília) / 14h20 UTC.
+Pregão em andamento: cotação intradiária, ainda não é fechamento.
+
+USDBRL=X (Yahoo Finance, captura às 14h20 UTC): R$ 5,5384.
+Referência oficial mais recente disponível: PTAX de venda de 27/11/2026,
+R$ 5,5430 (compra R$ 5,5424; boletim das 13h21), conforme API do Banco
+Central. Até o horário da consulta, a API do BCB ainda não trazia a PTAX
+de 30/11.
+
+Fechamento anterior (27/11, dólar à vista venda): R$ 5,5156,
+-3,97% no dia e -7,07% na semana (maior queda semanal desde 2008).
+
+Movimento de hoje: abertura em alta, com máxima inicial perto de R$ 5,561
+às 9h e recuo posterior. Às 9h10, o à vista era cotado a R$ 5,551 na venda
+(InfoMoney / ISTOÉ / UOL); às 9h40, a R$ 5,5379 (Times Brasil, TradingView).
+Ptax de fim de mês em formação e leilões de linha do BC (até US$ 2 bi)
+aumentam a volatilidade; DXY em torno de 104,25.
+
+Fontes: Yahoo Finance (cotação intradiária), API PTAX do Banco Central do
+Brasil, InfoMoney, UOL, Folha, CNN Brasil, Times Brasil e ISTOÉ Dinheiro
+(publicações em 30/11/2026). Valores informativos; não são cotação de
+fechamento nem recomendação de operação.
