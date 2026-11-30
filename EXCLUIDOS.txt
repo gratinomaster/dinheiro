@@ -1,25 +1,69 @@
 Empresas excluídas da planilha b3_completo_fundamentos.xlsx
-Data da confirmação: 29/11/2026
+Data da confirmação: 30/11/2026
 Critérios: OPA vigente/em andamento, recuperação judicial/em andamento, recuperação extrajudicial/em andamento ou falência decretada.
-Total de empresas: 1
-Total de ativos/tickers removidos: 2
+Total de empresas: 4
+Total de ativos/tickers considerados excluídos: 12 (10 removidos nesta rodada; KEPL3 e KEPL3F já ausentes da planilha)
 
 1) Tickers removidos: KEPL3, KEPL3F
 Empresa: KEPLER WEBER S.A.
 Motivo: OPA vigente/em andamento.
-Situação jurídica: Oferta Pública Voluntária Parcial para aquisição de até 61.276.658 ações ordinárias, registrada em 27/11/2026 sob o nº CVM/SRE/OPA/VOL/2026/003, pelo rito de registro automático da Resolução CVM nº 215, com preço de R$ 7,50 por ação e validade até o leilão previsto para 17/12/2026; exclusão aplicada a todos os tickers da companhia conforme o critério adotado.
-Fonte oficial: CVM/RAD - Fato Relevante e edital oficial da Oferta Pública de Aquisição.
+Situação jurídica: Oferta Pública Voluntária Parcial para aquisição de até 61.276.658 ações ordinárias, registrada em 27/11/2026 sob o nº CVM/SRE/AUT/OPA/VOL/2026/003, pelo rito de registro automático da Resolução CVM nº 215, com preço de R$ 7,50 por ação e validade até o leilão previsto para 17/12/2026; exclusão aplicada a todos os tickers da companhia conforme o critério adotado.
+Fonte oficial: CVM/SRE e CVM/RAD - Fato Relevante e instrumento definitivo da Oferta Pública de Aquisição.
 Links:
+https://web.cvm.gov.br/sre-publico-cvm/#/opa/28847?ambiente=CVM
+https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28847
+https://web.cvm.gov.br/sre-publico-cvm/rest/download/372e61bd-3d54-490e-9f82-d1e18943a276
 https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594630
-https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/f831442c-6ba8-4641-97c4-2caa30efefdf
-Data da confirmação: 29/11/2026
+Data da confirmação: 30/11/2026
 
-Não foram excluídas AMERICANAS S.A. (recuperação judicial encerrada em 19/10/2026) nem LIGHT S.A. (recuperação judicial encerrada em 09/09/2026), conforme documentos oficiais no CVM/RAD:
+2) Tickers removidos: SANB11, SANB4, SANB3, SANB11F, SANB4F, SANB3F
+Empresa: BCO SANTANDER (BRASIL) S.A.
+Motivo: OPA vigente/em andamento.
+Situação jurídica: requerimento CVM/SRE 28006, protocolo 3049/2026 e processo SRE/3059/2026; situação "Em análise de exigências" em 30/11/2026, com histórico "Em andamento" em 16/11/2026 e minuta preliminar atualizada em 16/11/2026; sem registro, encerramento ou cancelamento confirmados até a data da confirmação.
+Fonte oficial: CVM/SRE e CVM/RAD - consulta pública da OPA, histórico de status e minuta da oferta.
+Links:
+https://web.cvm.gov.br/sre-publico-cvm/#/opa/28006?ambiente=CVM
+https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28006
+https://web.cvm.gov.br/sre-publico-cvm/rest/download/b95e36ea-f347-4354-9602-88611db26439
+Data da confirmação: 30/11/2026
+
+3) Tickers removidos: DESK3, DESK3F
+Empresa: DESKTOP S.A
+Motivo: OPA vigente/em andamento.
+Situação jurídica: requerimento CVM/SRE 28208, protocolo 3237/2026 e processo SRE/3264/2026; situação "Em cumprimento de exigências" em 30/11/2026, com histórico "Em andamento" em 03/11/2026 e minuta publicada em 07/10/2026; B3 também classifica a oferta como "Em análise".
+Fonte oficial: CVM/SRE, B3 e CVM/RAD - consulta pública da OPA, histórico de status e minuta da oferta.
+Links:
+https://web.cvm.gov.br/sre-publico-cvm/#/opa/28208?ambiente=CVM
+https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28208
+https://web.cvm.gov.br/sre-publico-cvm/rest/download/f716b1f0-f491-46e7-b52c-be1c5dd009f1
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+Data da confirmação: 30/11/2026
+
+4) Tickers removidos: FIQE3, FIQE3F
+Empresa: UNIFIQUE TELECOMUNICAÇÕES S.A.
+Motivo: OPA vigente/em andamento.
+Situação jurídica: requerimento CVM/SRE 28207, protocolo 3236/2026 e processo SRE/3251/2026; situação "Análise Inicial" em 27/11/2026, após histórico com "Oferta Suspensa" em 19/10/2026; minuta atualizada em 26/11/2026; B3 também classifica a oferta como "Em análise".
+Fonte oficial: CVM/SRE, B3 e CVM/RAD - consulta pública da OPA, histórico de status e minuta da oferta.
+Links:
+https://web.cvm.gov.br/sre-publico-cvm/#/opa/28207?ambiente=CVM
+https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28207
+https://web.cvm.gov.br/sre-publico-cvm/rest/download/778bcd2b-e8ac-4abb-9dcb-9a4e571440c6
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+Data da confirmação: 30/11/2026
+
+Não foram excluídas AMERICANAS S.A. (recuperação judicial encerrada em 19/10/2026) nem LIGHT S.A. (recuperação judicial encerrada em 09/09/2026), conforme documentos oficiais no CVM/RAD; o cadastro da CVM permanece desatualizado para essas companhias:
 https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
 https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
 
-Não foi excluída BRASKEM S.A.: o leilão da OPA ocorreu em 16/10/2026 e o período de Aquisições Supervenientes terminou em 16/11/2026, conforme CVM/RAD:
+Não foi excluída BRASKEM S.A.: o leilão da OPA ocorreu em 16/10/2026 e o período de Aquisições Supervenientes terminou em 16/11/2026, conforme CVM/RAD e CVM/SRE:
 https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578099&numSequencia=1102805&numVersao=1
+https://web.cvm.gov.br/sre-publico-cvm/#/opa/26724?ambiente=CVM
+
+Não foi excluída FRASLE MOBILITY S.A. (FRAS3, FRAS3F): a companhia não é alvo da OPA da Randoncorp; suas ações foram oferecidas como contraprestação aos acionistas da companhia ofertada, conforme fato relevante de 23/10/2026 no CVM/RAD:
+https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1579948&numSequencia=1104654&numVersao=1
+
+Não foram excluídas BRAVA ENERGIA S.A., EMAE, ATOM EDUCAÇÃO E EDITORA S.A. e HELBOR EMPREENDIMENTOS S/A: as OPAs consultadas estão encerradas ou canceladas, conforme CVM/SRE:
+https://web.cvm.gov.br/sre-publico-cvm/#/consulta-opa?ambiente=CVM
 
 Não foi excluída NORDON INDUSTRIAS METALURGICAS S.A. (NORD3, NORD3F): o cadastro da CVM indica SIT_EMISSOR = PARALISADA, situação que não corresponde aos quatro critérios adotados.
 
@@ -30,8 +74,10 @@ Não foi excluído MNDL3 de MUNDIAL S.A. - PRODUTOS DE CONSUMO (CNPJ 88.610.191/
 https://www.mundial.com/images/Biftl1sMkn0w.pdf
 https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
 
-Demais OPAs consultadas na B3 e na CVM estavam encerradas, revogadas/indeferidas ou em análise sem registro vigente em 29/11/2026:
+Não foi excluída RAIZEN ENERGIA S.A. com base em pedido de recuperação extrajudicial de companhia do grupo mencionado em documento de COSAN S.A.; não foi excluída COSAN S.A., nem PDG REALTY S.A. (recuperação judicial encerrada), nem RENOVA S.A. (recuperação judicial encerrada), nem FERTILIZANTES HERINGER S.A. (pedido de mediação, sem recuperação judicial/extrajudicial concedida confirmada).
+
+Demais OPAs consultadas na B3 e na CVM estavam encerradas, revogadas/indeferidas ou em análise sem registro vigente em 30/11/2026:
 https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
-https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/princopas.asp
+https://web.cvm.gov.br/sre-publico-cvm/#/consulta-opa?ambiente=CVM
 
 Nenhuma exclusão por falência decretada foi confirmada nesta rodada.
