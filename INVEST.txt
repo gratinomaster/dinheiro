@@ -1,265 +1,258 @@
-================================================================================
-INVEST.txt — RESUMO CONSOLIDADO DE NOTÍCIAS
-Fontes consultadas (30/11/2026): Times Brasil | CNBC, CNN Brasil Money,
-        Valor Econômico, InvestNews, Bloomberg Línea, Estadão, InfoMoney,
-        FGV IBRE, Ministério do Trabalho e Emprego e Banco Central
-Data da consolidação: 30/11/2026 (segunda-feira, atualização 11:25 UTC /
-        08:25 BRT)
-Legenda das fontes: [TB] Times Brasil | CNBC · [CNN] CNN Brasil Money ·
-        [VALOR] Valor Econômico · [IN] InvestNews · [BL] Bloomberg Línea
-        [EST] Estadão · [IM] InfoMoney · [FGV] FGV IBRE · [MTE] Ministério
-        do Trabalho e Emprego · [BCB] Banco Central
-Observação: consolidação feita antes da abertura da B3. As cotações abaixo
-        são do último pregão, sexta-feira 27/11/2026; as notícias vão até
-        30/11/2026, 11:25 UTC. Focus, dados fiscais e Caged ainda devem ser
-        revalidados quando publicados/Atualizados nas fontes oficiais.
-================================================================================
+INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
+=======================================
+Consolidado em 30 de novembro de 2026 (manhã/tarde)
+Fontes lidas: Times Brasil | CNBC, CNN Brasil Money, Valor Econômico, InvestNews e Bloomberg Línea
+(as manchetes abaixo refletem o que estava no ar nas homepages/editorias no momento da coleta)
 
---------------------------------------------------------------------------------
-1. DESTAQUES DO DIA
---------------------------------------------------------------------------------
-- TESTE DE FÔLEGO: o "Trabuco Trade" entra no primeiro pregão após a
-  confirmação do nome. A semana passada terminou com Ibovespa +6,13%,
-  dólar -7,07% a R$ 5,51 e juros futuros em forte queda, mas investidores
-  agora cobram sinais concretos de ajuste fiscal. O Bradesco BBI elevou
-  o Brasil para overweight com alvo de MSCI Brazil de US$ 1.920; o Citi
-  reconhece a credibilidade do banqueiro, mas diz que ganhos duradouros
-  dependem de execução fiscal. [TB][CNN][VALOR][BL][EST]
-- TRABUCO/CUSTO DE CAPITAL: em coluna publicada no domingo (29), Trabuco
-  escreveu que "o ponto crucial é o custo do capital, que inibe
-  investimentos, inovação e o espírito empreendedor" e que enfrentar a
-  taxa de juros elevada é central para resolver os demais detratores da
-  competitividade. A leitura é de viés pró-mercado, mas sem ajuste já
-  entregue. [IM][EST][CNN]
-- FOCUS: a leitura do BCB estava programada para 08:25 e a API de
-  Expectativas consultada às 11:25 UTC ainda exibia apenas dados da
-  pesquisa encerrada em 19/11, divulgada em 23/11. Como referência
-  anterior: IPCA 2026 5,15%, Selic 2026 13,75%, dólar 2026 R$ 5,55 e PIB
-  2026 1,70%; para 2027, IPCA 5,12%, Selic 13,00%, dólar R$ 5,50 e PIB
-  1,00%. Não há nova mediana de 30/11 confirmada nas fontes consultadas.
-  [BCB][IM][EST]
-- DADOS FISCAIS: o Governo Central registrou superávit primário de R$
-  52,268 bilhões em outubro, acima da mediana de R$ 50 bilhões esperada
-  pelo mercado, segundo o Estadão. O Tesouro também divulga dívida
-  bruta, dívida líquida e balanço orçamentário; os números ajudam a
-  dimensionar a capacidade de controle de despesas e endividamento.
-  [EST]
-- CAGED: o dado oficial de outubro sai às 14:30, em coletiva do ministro
-  Luiz Marinho. As estimativas divergem: InfoMoney cita 100 mil vagas e
-  a Times Brasil/Análise Econômica projeta 64,8 mil, o pior outubro da
-  série do novo Caged. Em setembro foram criados 121.305 postos formais.
-  Até 11:25 UTC não havia resultado oficial de outubro. [IM][TB][MTE]
-- JUROS: o Valor relatou que o mercado tirou a alta da Selic do radar e
-  passou a discutir possíveis cortes em janeiro ou março. A curva havia
-  apagado quase totalmente a chance de alta no curto prazo; a taxa
-  terminal de 2027 caiu de 15,45% na segunda (23) para 13,56% na sexta.
-  O Copom de 09/12 segue precificado em manutenção a 13,75%. [VALOR][IN]
-- INCERTEZA/CONFIANÇA: o IIE-Br do FGV IBRE subiu 10,6 pontos em
-  novembro, para 119,6, e a média móvel trimestral avançou 2,6 pontos,
-  para 113,1. O ICE recuou 1,9 ponto, para 86,7, o quinto mês seguido
-  de queda; o componente de Expectativas caiu 3,6 pontos, para 84,0, o
-  menor desde junho/2020. A pesquisa foi encerrada antes do anúncio de
-  Trabuco, portanto não captou o alívio de fim de mês. [FGV]
-- PETRÓLEO/OPEP+: a Opep+ deve manter as metas de produção no primeiro
-  trimestre de 2027, segundo a Times Brasil, e o petróleo caminhava para
-  a maior queda mensal desde junho após o impasse no cartel. A CNN
-  observou que uma nova tensão no Oriente Médio freia parte da queda.
-  É risco relevante para PETR4. [TB][CNN]
-- BLACK FRIDAY/VAREJO: a CNN citou pesquisa com alta de faturamento e
-  R$ 5,45 bilhões na Black Friday; o Valor foi mais cauteloso e escreveu
-  que uma Black Friday fraca coloca o Natal sob pressão no varejo.
-  [CNN][VALOR]
-- M&A/IPOS: a Times Brasil informou que empresas e mercado financeiro se
-  preparam para retomar os IPOs com Trabuco na Fazenda; o Valor mostrou
-  que juros elevados e dívida pressionam empresas a vender negócios, com
-  alavancagem de M&A no maior nível desde 2014. A InvestNews destacou a
-  oferta da Mubadala por até 45% da Kepler Weber. [TB][VALOR][IN]
-- EXTERNO: as bolsas da Ásia se recuperaram com Nvidia, o Banco do Japão
-  sinalizou possível alta de juros em dezembro, a atividade industrial
-  chinesa caiu pelo segundo mês seguido e os conservadores venceram as
-  eleições na Espanha. [TB][VALOR][BL]
 
---------------------------------------------------------------------------------
-2. MERCADOS E COTAÇÕES
---------------------------------------------------------------------------------
-- Pregão de 27/11/2026 (sexta). Não há cotação da B3 em 30/11 até 11:25
-  UTC. Os preços gravados na planilha b3_completo_fundamentos.xlsx seguem
-  sendo os do último pregão disponível.
-- Ibovespa: 176.573,35 pontos, -0,13% no dia; quinta (26) +6,07%;
-  semana +6,13%; mês +5,15%. [TB][VALOR][BL]
-- Dólar comercial: R$ 5,5146 (venda R$ 5,5156), -4,00% no dia e -7,07%
-  na semana. Painéis de Times Brasil e Bloomberg exibiam referências de
-  R$ 5,54 e R$ 5,5499 no fim de semana, sem negociação local. [VALOR][TB][BL]
-- Juros futuros (27/11): DI jan/28 13,70%; jan/29 13,705%; jan/30
-  13,785%; jan/31 13,93%; jan/37 14,175%. [TB][IN]
-- Ações na cotação da planilha (27/11): PETR4 R$ 42,14 (-2,43%); VALE3
-  R$ 57,19 (-2,62%); ITUB4 R$ 42,73 (+0,40%); BBDC4 R$ 16,07 (+1,52%);
-  BBAS3 R$ 16,90 (+2,18%); CMIG4 R$ 11,32 (+0,27%); PSSA3 R$ 43,65
-  (+1,37%); MGLU3 R$ 10,59 (+9,74%); SANB11 R$ 27,66 (+0,11%); SBSP3
-  R$ 29,95 (-1,32%); CPFE3 R$ 45,26 (-0,96%); BBSE3 R$ 37,34 (-0,59%);
-  VIVT3 R$ 35,00 (-2,91%); B3SA3 R$ 17,23 (+6,62%); EMBJ3 R$ 101,93
-  (-3,88%).
-- Índices externos de 27/11: S&P 500 7.297,49 (+1,60%); Dow Jones
-  50.774,94 (+1,18%); Nasdaq 24.129,50 (+2,31%); DAX 25.441,24 (+0,90%);
-  Nikkei 58.711,12 (+2,11%). [TB][BL]
-- Bitcoin: referências de US$ 59.611 a US$ 59.663 no fim de semana,
-  com variações próximas de zero a -1,35%. [TB][BL]
-- Agenda externa de 30/11: CPI da Alemanha às 10h, PMI de Chicago às
-  11h45, discursos de Christine Lagarde às 11h30 e 13h30. [EST][IM]
+SÍNTESE EXECUTIVA
+-----------------
+1. O tema dominante nos cinco veículos é a indicação de Luiz Carlos Trabuco (presidente do
+   conselho do Bradesco) para o Ministério da Fazenda. O mercado reagiu bem: dólar recuou,
+   Ibovespa subiu e voltou a se falar em corte da Selic. Ao mesmo tempo, cresce a lista de
+   desafios fiscais — dívida bruta em 83,7% do PIB, R$ 168 bi em estímulos fora das despesas
+   primárias e risco de R$ 50 bi de receita com a reforma tributária.
+2. Os dados de atividade e inflação pioram: projeções apontam a primeira queda do PIB no 3º
+   trimestre desde 2021, o Focus revisou inflação para cima e crescimento para baixo, e a nova
+   POF pode elevar o IPCA de 2027. O fim da escala 6x1 é visto como risco adicional (até +0,5
+   ponto no IPCA e PIB menor, segundo o Daycoval).
+3. Inteligência artificial segue como o grande vetor de volatilidade: o IPO recorde da
+   Anthropic (US$ 107,3 bi) animou Wall Street, mas logo veio a queda em meio a dúvidas sobre
+   retornos, alertas de bolha por financiamento circular e pressão regulatória sobre chips
+   Nvidia/Gigabyte com destino à China.
+4. O ambiente de juros altos e endividamento estimula M&A e reestruturações: alavancagem de
+   empresas-alvo de aquisições é a maior desde 2014; Mubadala faz OPA pela Kepler Weber; Claro
+   chega a 70,2% da Desktop; Casas Bahia e uma onda de recuperações judiciais ganham destaque.
+5. No exterior, a vitória conservadora na Espanha (com Vox) e a renuncia de Pedro Sánchez
+   movem a agenda europeia; o petróleo caminha para a maior queda mensal desde junho, com
+   impasse na Opep+ e tensão no Oriente Médio; e a COP31 termina sem acordo político em Antália.
 
---------------------------------------------------------------------------------
-3. FISCAL, JUROS, INFLAÇÃO E CÂMBIO
---------------------------------------------------------------------------------
-- O choque de credibilidade com Trabuco reduziu prêmio fiscal, mas as
-  medições de confiança do FGV mostram que o cenário de novembro era de
-  mais incerteza antes da nomeação. [FGV][VALOR]
-- O IIE-Br subiu pelo segundo mês após queda em outubro; o FGV IBRE
-  atribuiu a alta à intensificação das discussões fiscais e à maior
-  dispersão das projeções de câmbio e inflação. [FGV]
-- O ICE recuou pelo quinto mês consecutivo, com queda de 3,6 pontos no
-  componente de Expectativas, para 84,0. O FGV IBRE citou crédito mais
-  restrito, pressão sobre o orçamento das famílias e piora das
-  expectativas para juros, câmbio e inflação. [FGV]
-- O Daycoval calcula que o fim da escala 6x1 pode somar 0,5 ponto ao
-  IPCA de 2027 e reduzir o PIB; o banco trata o efeito como risco, fora
-  do cenário-base, e vê Selic até 0,5 ponto mais alta. [BL]
-- O Valor noticiou projeção de primeira queda do PIB no 3º trimestre
-  desde 2021; a Times Brasil citava estagnação da atividade no período.
-  [VALOR][TB]
-- A alíquota da CBS pode ser revista com a definição final do Imposto
-  Seletivo; STF e STJ começaram a desenhar o sistema de julgamentos do
-  IBS/CBS. [VALOR]
-- O real liderou os emergentes na semana passada, mas a Bloomberg Línea
-  alerta que o dólar forte enfrenta desafio de menor liquidez e mudança
-  de carteiras em dezembro. [BL]
-- Sem nova mediana do Focus até a consolidação, mantêm-se como referência
-  os números divulgados em 23/11: IPCA/Selic/dólar/PIB acima. [BCB]
 
---------------------------------------------------------------------------------
-4. POLÍTICA E REGULAÇÃO
---------------------------------------------------------------------------------
-- Trabuco assume a Fazenda em janeiro de 2027. A CNN listou como
-  desafios conteção de gastos obrigatórios, transição tributária,
-  endividamento e estatais; o Valor destacou a necessidade de apoio
-  político para reforma fiscal. [CNN][VALOR]
-- A Times Brasil informou que Trabuco terá de enfrentar R$ 168 bilhões
-  em estímulos fiscais fora das despesas primárias. [TB]
-- O UBS avalia que Trabuco dependerá de Lula nas decisões impopulares
-  para não repetir o caso Levy; o Citi diz que a nomeação melhora o
-  humor, sem mudança imediata dos fundamentos. [BL]
-- Lula deve anunciar Camilo Santana na Casa Civil e Geraldo Alckmin em
-  um novo Ministério da Segurança Pública, segundo Valor, InfoMoney e
-  Bloomberg Línea. [VALOR][IM][BL]
-- A Febraban elogiou a escolha e espera que Trabuco dê o tom da próxima
-  gestão; o mercado cobra autonomia e ajustes para a continuação do
-  efeito Trabuco. [CNN]
-- A COP31 terminou sem acordo político amplo; o Valor destacou que
-  avanços práticos seguem fora das salas de negociação. [VALOR]
-- A redução da quarentena em estatais foi recebida com preocupação pelo
-  setor, na leitura da CNN. [CNN]
+PANORAMA DE MERCADO (cotações vistas nos portais)
+-------------------------------------------------
+Ibovespa: ~177,4 mil pontos (+0,3% a +0,48%, dependendo do horário da cotação)
+Dólar comercial: ~R$ 5,51 (-0,1% a -0,8%); Valor: compra 5,5074 / venda 5,5085
+Euro comercial: ~R$ 6,00 (-0,5%); Euro turismo: 6,10/6,28
+Nasdaq: ~24,3 mil (+0,75%); S&P 500 (Times/CNBC): 7.297 (+1,6%); Dow: 50.774 (+1,18%)
+Bitcoin: ~US$ 59,3 mil (-0,1% a -0,2%)
+Petróleo: rumo à maior queda mensal desde junho (Opep+); Brent/WTI oscilando com risco geopolítico
+Ações brasileiras: PETR4 -1,35%; VALE3 -0,07%; ITUB4 +1,03%; BBDC4 +0,06%; BBAS3 +0,30%; NU +0,77%
 
---------------------------------------------------------------------------------
-5. EMPRESAS E SETORES
---------------------------------------------------------------------------------
-- Petrobras: a InvestNews detalhou proposta para liberar R$ 24 bilhões
-  e encerrar disputa de mais de 15 anos com a ANP, com cerca de R$ 16
-  bilhões ao poder público e R$ 8 bilhões ao consórcio formado por
-  Petrobras, Shell e Petrogal. A mesma fonte alerta que o plano de US$
-  122 bilhões em investimentos reduz espaço para dividendos futuros.
-  [IN]
-- Petrobras: o extraordinário de R$ 1,21035949 por ação (R$ 15,6
-  bilhões) mantém data com em 07/12, ex em 08/12 e pagamento em 23/12;
-  é antecipação a ser descontada da remuneração de 2026 na AGO/2027.
-  [VALOR][IN]
-- BBDC4: a ligação de Trabuco com o Bradesco ajudou o papel na semana,
-  mas a cotação já capturou parte do movimento e o tema de conflito de
-  interesse exige acompanhamento. [CNN][VALOR][BL]
-- CMIG4/PSSA3: seguem como alternativas de renda e baixa volatilidade
-  relativa dentro da carteira; não houve fato novo relevante hoje.
-  [IN][VALOR]
-- Bradesco BBI elevou ações brasileiras para overweight com potencial
-  de ~30% para o MSCI Brazil; o Citi recomenda cautela até medidas
-  concretas. [BL][EST]
-- Mubadala: oferta por até 45% da Kepler Weber e ampliação da presença
-  no Brasil via Burger King e silos. Axia Energia e Alupar reorganizam
-  ativos de transmissão. [IN]
-- Varejo: os dados de Black Friday divergem entre alta de faturamento
-  e pressão sobre o Natal, deixando o setor com leitura mista. [CNN][VALOR]
-- Embraer segue exposta à tarifa americana de 10% sobre aeronaves
-  acabadas e à disputa comercial Brasil-EUA. [IN][BL]
 
---------------------------------------------------------------------------------
-6. MUNDO E GEOPOLÍTICA
---------------------------------------------------------------------------------
-- Fed/EUA: o mercado monitora dados de emprego e inflação e discute a
-  possibilidade de alta em dezembro; os índices americanos fecharam a
-  sexta em alta, com tecnologia liderando. [TB][VALOR]
-- China: atividade industrial caiu pelo segundo mês seguido, reforçando
-  temores de deflação; a Times Brasil citou recuperação das bolsas
-  asiáticas com Nvidia. [BL][TB]
-- Opep+/petróleo: produção e geopolítica seguem no centro da queda
-  mensal do Brent e da pressão sobre exportadoras brasileiras. [TB][CNN]
-- Japão: presidente do Banco do Japão sinalizou possível alta de juros
-  em dezembro. [TB][VALOR]
-- Espanha: conservadores venceram eleição e devem governar com apoio do
-  Vox; a CNN também destacou pressão de Trump sobre Filipinas e risco
-  para o agro brasileiro. [TB][BL][CNN]
+TEMAS QUE APARECEM EM VÁRIOS SITES (consolidação)
+-------------------------------------------------
 
---------------------------------------------------------------------------------
-7. COMMODITIES, ENERGIA E AGRO
---------------------------------------------------------------------------------
-- Petróleo: maior queda mensal desde junho após impasse na Opep+; nova
-  tensão no Oriente Médio limita parte do movimento. [TB][CNN]
-- Minério de ferro fraquejou na China na sexta e pressionou VALE3.
-  [TB][CNN]
-- Ouro e prata subiram na sexta com dólar mais fraco no Brasil;
-  commodities agrícolas seguem influenciadas por tarifas e câmbio.
-  [TB][IN]
-- A soja no Mato Grosso escapou do pior do El Niño com chuvas de
-  novembro, segundo a InvestNews; o Valor mostrou frete alto no Centro-
-  Oeste e comercialização recorde de etanol hidratado em outubro.
-  [IN][VALOR]
-- Leilões de reserva de capacidade devem inserir o Brasil na tendência
-  de baterias(BESS), com investimentos bilionários potenciais. [VALOR]
+A) Trabuco na Fazenda — o grande denominador comum
+- Times Brasil: "Empresas e mercado financeiro se preparam para retomada de IPOs com Trabuco na
+  Fazenda"; desafios incluem reforma tributária podendo pressionar inflação, frear investimentos
+  e colocar R$ 50 bi em receita em risco; R$ 168 bi em estímulos fiscais fora das despesas
+  primárias; setores veem indicação com otimismo, mas cobram ajuste fiscal e juros menores;
+  economista da Bravonte defende priorizar Reforma da Previdência; Trabuco assume em janeiro e
+  terá o novo tarifaço de Trump entre os primeiros desafios.
+- CNN Money: Lucinda Pinto detalha ajuste fiscal, endividamento e estatais; Maílson da Nóbrega
+  lista três reformas essenciais; Febraban elogia as credenciais e espera o "tom" da nova gestão;
+  coluna de Victor Irazá ("Antes de cair na real, mercado quase compra ajuste fiscal").
+- Valor: "Trabuco faz mercado tirar alta de juro do radar" (Alex Ribeiro); "As lições de um
+  banqueiro na Fazenda" (Bruno Carazza); Intraday fala em pragmatismo "à la Lula 1" (Reach
+  Capital); Lula recorre ao pragmatismo com acenos ao mercado e à base; PT resiste a abrir
+  espaço no Esplanada para o Centrão; Alckmin deve ir para Segurança e Camilo para Casa Civil.
+- InvestNews: rotação de ações na bolsa com o "efeito Trabuco"; o que ele pensa sobre ajuste
+  fiscal; dúvida sobre venda de ações do Bradesco ao assumir o cargo.
+- Bloomberg Línea: nomeação alimenta expectativa da Faria Lima; Bradesco BBI eleva ações
+  brasileiras e vê espaço para alta de 30%; Citi diz que ele traz credibilidade, mas reforma
+  depende de apoio político; UBS alerta que dependerá de Lula para decisões impopulares ("não
+  repetir Levy"); Andréa Damico: "totalmente diferente de Joaquim Levy"; equipe de Lula busca
+  novo impulso fiscal antes da posse de um Senado mais rigoroso.
 
---------------------------------------------------------------------------------
-8. INVESTIMENTOS, CRIPTO E FINANÇAS PESSOAIS
---------------------------------------------------------------------------------
-- O consenso das fontes segue o mesmo: o "efeito Trabuco" melhora o
-  curto prazo, mas exige execução fiscal, equipe técnica e tramitação
-  no Congresso. Nome é catalisador, não ajuste entregue. [TB][IN][VALOR]
-- A recomendação em hoje.txt mantém a carteira de 28/11 e condiciona a
-  primeira tranche à abertura, câmbio, volume e aos dados do dia.
-- Renda fixa: juros futuros recuaram, mas o Copom de 09/12 ainda é
-  precificado em manutenção; títulos IPCA+ longos seguem com juros reais
-  próximos de 6,9%. [IN][TB]
-- A InvestNews volta a sugerir reserva de emergência mais próxima de 12
-  meses do que de seis no cenário de juro alto e endividamento recorde.
-  [IN]
-- ETFs podem ultrapassar 400 produtos no Brasil em 2027; a B3 deve
-  incorporar BDRs ao Ibovespa em maio. [IN][BL]
+B) Contas públicas, juros e inflação
+- Dívida bruta do governo geral sobe a 83,7% do PIB em outubro (BC) — Times, CNN e Valor.
+- Setor público tem superávit primário de R$ 49,057 bi em outubro; estatais registram déficit
+  de R$ 404 mi (Times/CNN).
+- Boletim Focus prevê maior desaceleração da economia e inflação mais alta (Times); projeções
+  apontam 1ª queda do PIB no 3º trimestre desde 2021 (Valor).
+- Nova POF (2024-2025) pode levar revisão para cima do IPCA em 2027; transportes ampliam
+  liderança como componente de maior peso do IPCA a partir de 2027 (Valor); IPCA-15 de
+  novembro ficou abaixo do esperado, mas acumula 4,64% em 12 meses (Bloomberg).
+- Fim da escala 6x1 pode somar 0,5 ponto ao IPCA de 2027, encarecer a hora trabalhada em 1,9%,
+  reduzir o PIB e levar a Selic até 0,5 ponto mais alta — cálculo Daycoval (Bloomberg).
+- Temor de mudança na meta de inflação assombra o mercado (CNN); diretor do BC Nilton David diz
+  que juros funcionam e o tempo de aperto importa (Bloomberg).
+- Exterior: presidente do Banco do Japão sinaliza alta de juros em dezembro (Times/Valor);
+  ata do Fed mostra que quase todos os diretores preveem mais altas nos EUA (Bloomberg);
+  inflação crescente é teste para a credibilidade do Fed (Bloomberg).
 
---------------------------------------------------------------------------------
-9. FONTES, DATAS E METODOLOGIA
---------------------------------------------------------------------------------
-- Notícias: Times Brasil | CNBC (timesbrasil.com.br), CNN Brasil Money
-  (cnnbrasil.com.br/money), Valor Econômico (valor.globo.com), InvestNews
-  (investnews.com.br), Bloomberg Línea (bloomberglinea.com.br), Estadão,
-  InfoMoney, FGV IBRE, MTE e BCB, consultados em 30/11/2026 até 11:25 UTC.
-- Dados oficiais: MTE confirmou Caged de outubro para 14:30; a API de
-  Expectativas do BCB ainda não trazia mediana de 30/11 às 11:25 UTC.
-  Não foram inventados resultados para Focus ou Caged.
-- Cotações: último dado disponível no Yahoo Finance, correspondente ao
-  pregão de 27/11/2026. Como 30/11 é dia útil, mas a consolidação ocorreu
-  antes da abertura, a planilha foi mantida com os preços de 27/11 e
-  apenas seus metadados/observações foram atualizados.
-- Fundamentos (P/L, P/VP, DY, ROE, LPA) e proventos seguem preservados
-  da base do Fundamentus de 19/10/2026; abas, fórmulas e histórico da
-  planilha b3_completo_fundamentos.xlsx foram preservados.
-- A versão anterior deste arquivo (28/11/2026) está no histórico do Git;
-  este é o resumo vigente.
-- Este resumo é informativo. Confirme dados, horários e números antes de
-  qualquer decisão de investimento.
-================================================================================
-FIM DO RESUMO — INVEST.txt
-================================================================================
+C) Inteligência artificial — euforia, dúvida e regulação
+- Anthropic levanta US$ 107,3 bilhões e supera a SpaceX como maior IPO da história; demanda de
+  varejo foi maior que a da SpaceX; mas a ação despenca no segundo dia e analistas da mesma casa
+  divergem (comprar ou vender a descoberto); após o IPO recorde, a empresa adia treinamento de
+  nova geração de modelos por preocupações com segurança (Times/Bloomberg). Dá para investir no
+  Brasil via BDRs na B3.
+- Bolha de IA: análise do Valor diz que financiamento circular amplia riscos; CEO da Sakana AI
+  afirma que modelos fundacionais estão entre os ativos que mais rápido se depreciam (Times);
+  JPMorgan alerta que impacto da IA no emprego ainda pode surpreender (Times/CNBC).
+- Chips e geopolítica: Gigabyte investiga desvio de servidores com chips Nvidia para a China;
+  chips Blackwell aparecem em data center chinês ligado a Alice Huang; Jensen Huang enfrenta
+  pressão no Congresso dos EUA (Valor/Bloomberg/Times).
+- Ondas de alta e queda: ações de IA saltam 20% no 1º semestre, recuam com incerteza sobre
+  retornos e depois se recuperam com Nvidia; Oxford Economics list IA, inflação e juros como
+  definidores da economia global em 2027 (Bloomberg).
+- Outras frentes: Samsung prepara primeiro robô humanoide para a CES em janeiro; AWS amplia
+  infraestrutura na América Latina (quase US$ 15 bi); Netflix revê estratégia de games;
+  Disney corta milhares de empregos e mira economia de US$ 3 bi até 2029; IA facilita
+  candidaturas, mas dificulta contratações (Valor).
+
+D) M&A, private equity e reestruturações
+- Alavancagem de empresas-alvo de aquisições no ano é a maior desde 2014; juros elevados e
+  dívida pressionam empresas a vender negócios (Valor, mais lida).
+- Mubadala lança OPA por até 45% da Kepler Weber (InvestNews/Pipeline/Valor); empresa processa
+  70% mais aço e vê demanda por armazenagem em alta (Bloomberg).
+- Claro obtém compromisso de adesão de 70,2% das ações em circulação da Desktop (Times).
+- Porto Saúde recebe US$ 80 milhões da IFC (Banco Mundial) e é avaliada em R$ 12,7 bi
+  (Valor/InvestNews); Jeeves alcança US$ 300 mi em capacidade de financiamento com Neuberger
+  Berman (Times); IG4 avalia comprar crédito de € 300 mi do GIC na Espanha (Bloomberg).
+- Caso Master/Banco Master: PF prende Augusto Lima, ex-sócio, por suposta violação de restrição
+  do STF (Bloomberg); mensagens revelam bastidores de festa de Vorcaro com políticos (Times);
+  efeito de eventual acordo com BRB na Caixa é incerto (Valor).
+- Recuperações judiciais: Casas Bahia ainda deve a milhares de demitidos (InvestNews); CNN
+  Money mostra onda de recuperações atingindo grandes marcas e debate recuperação extrajudicial.
+
+E) Varejo, consumo e saúde
+- Black Friday fraca coloca o Natal sob pressão no varejo (Valor); FIIs de shoppings têm bom
+  desempenho ofuscado pelos juros altos (Valor); e-commerce pressiona varejo com grandes
+  estruturas físicas (CNN).
+- Althaia obtém aprovação da Anvisa para a 1ª caneta brasileira contra obesidade e planeja
+  R$ 300 mi para fabricar no Brasil (Times/InvestNews). Efeitos colaterais de mercado: canetas
+  emagrecedoras engordam o cargo em Viracopos, impulsionam vendas de carnes, ovos e cigarros no
+  supermercado e desafiam a indústria de trigo; EMS e sucessão de Carlos Sanchez entram na
+  disputa (InvestNews).
+- JBS e MBRF apostam em porções menores e churrasco para um Natal atípico (InvestNews); MBRF
+  leva o Chester ao McDonald's; sucessão na Cutrale chega à 4ª geração.
+- Bens de luxo: vender moda de luxo na China ficou mais difícil (InvestNews); elite de SP entra
+  na fase pós-Ozempic e faz da farmácia de luxo vitrine de bem-estar (Bloomberg); Amancio Ortega
+  compra prédio em Lisboa (Bloomberg).
+
+F) Reforma tributária e legislação
+- Alíquota da CBS pode ser revista em maio com a definição final do Imposto Seletivo (Valor);
+  "imposto do pecado" pode ser o mais inteligente da reforma, segundo Thiago Godoy (CNN).
+- STF e STJ começam a desenhar sistema para julgamentos do IBS e CBS (Valor).
+- PGFN pode abrir novos editais de transação, com estimativa de R$ 7 bi (Valor).
+- Regra prática: empresas podem ter desconto de 60% em IBS/CBS, mas nem sempre pagam menos;
+  780 mil estão errando a informação da CBS na nota fiscal; ITCMD muda em 2027 e seis estados
+  ainda não atualizaram alíquotas; reforma exige revisão de contratos, preços e fornecedores
+  ainda em 2026 (InvestNews/Valor).
+
+G) Energia, infraestrutura e agro
+- Leilão de reserva de capacidade deve inserir o Brasil na tendência das baterias (BESS), com
+  perspectiva de investimentos bilionários; usinas reversíveis e reforço da rede de transmissão
+  entram no plano (Valor).
+- Brasil tenta equilibrar o sistema elétrico sem cortar geração solar e eólica; distribuidoras
+  usam planos de investimento para absorver custos de eventos climáticos severos (Valor).
+- Comerc Energia vende participações em três complexos eólicos por R$ 622,4 mi (Times);
+  Itália constrói usina solar com 205 mil painéis na Sicília (Times).
+- Agro: governo e produtores acusam Macron de desinformação ao chamar carne brasileira de
+  "dopada"; nova tarifa dos EUA ameaça o açúcar; Citi prevê forte queda no café com mais oferta
+  do Brasil e Vietnã; lucro da JBS cai por cotas da China; M Dias Branco amplia vendas, mas
+  receita cai 2% (Bloomberg).
+- Etanol hidratado bate recorde de comercialização em outubro; frete sobe na maioria das rotas
+  do Centro-Oeste; 3tentos usa barter e alienação fiduciária para reduzir risco (Globo Rural/
+  Bloomberg).
+
+H) Mundo e política
+- Espanha: Pedro Sánchez renuncia à liderança do Partido Socialista após derrota eleitoral;
+  conservadores de Feijóo devem governar em aliança com o Vox, impulsionando a extrema direita
+  europeia antes dos ciclos na França e Itália (Times/Valor/Bloomberg/InvestNews-WSJ).
+- Petróleo caminha para maior queda mensal desde junho após impasse na Opep+ (Times/CNBC);
+  nova tensão no Oriente Médio freia a queda (CNN); Opep+ deve manter metas de produção no 1º
+  trimestre de 2027 (Times).
+- COP31: sem acordo político em Antália, conferência aposta na prática; impasse obstrui
+  financiamento; André Corrêa do Lago diz que "países ricos estão olhando para si mesmos" (Valor).
+- Outras manchetes: Kim Jong-un visitará China antes de possível diálogo com Trump (Valor);
+  atividade industrial chinesa cai pelo 2º mês e reforça temores de deflação (Bloomberg);
+  SpaceX nega uso de Starlink pelo Irã; tribunal da ONU rejeita pedido argentino sobre petróleo
+  nas Malvinas; Ford vê potencial na Venezuela; terremoto 7,4 nas Aleutas, alerta de tsunami
+  suspenso (Times).
+- Comércio: tensão entre Brasil e vizinhos marca cúpula do Mercosul e divergências emperram
+  acordos (CNN/Valor); tarifas de Trump ameaçam Embraer, que tem 80% do mercado de aeronaves
+  regionais nos EUA (Bloomberg); pressão sobre Filipinas expõe disputa com o agro brasileiro (CNN).
+
+
+POR VEÍCULO — PRINCIPAIS MANCHETES
+----------------------------------
+
+TIMES BRASIL | CNBC (https://timesbrasil.com.br/)
+- Empresas e mercado se preparam para retomada de IPOs com Trabuco na Fazenda
+- Petróleo caminha para maior queda mensal desde junho após impasse na Opep+
+- Dívida bruta sobe a 83,7% do PIB; superávit primário de R$ 49,057 bi em outubro
+- Boletim Focus prevê maior desaceleração e inflação mais alta
+- Claro obtém 70,2% das ações da Desktop; Comerc Energia vende eólicas por R$ 622,4 mi
+- Althaia aprovação da Anvisa para 1ª caneta brasileira contra obesidade
+- Anthropic adia treinamento de nova IA após IPO recorde; Sakana AI: modelos se depreciam rápido
+- Jeeves alcança US$ 300 mi em financiamento com Neuberger Berman (exclusivo)
+- Stablecoins avançam em pagamentos internacionais e reforçam demanda por dólar
+- Exclusivos: JPMorgan alerta impacto da IA no emprego; Hugging Face, Nova Apple e SK Hynix
+
+CNN BRASIL MONEY (https://www.cnnbrasil.com.br/money/)
+- Ajuste fiscal, endividamento e estatais: os desafios de Trabuco na Fazenda
+- "Trabuco reúne as credenciais para um trabalho exitoso", diz Febraban
+- Ibovespa sobe com expectativa por PIB e dados dos EUA
+- Dívida bruta a 83,7% do PIB; estatais com déficit de R$ 404 mi em outubro
+- Tensão entre Brasil e vizinhos sobre comércio marca cúpula do Mercosul
+- Temor sobre mudança na meta de inflação assombra o mercado
+- Nova onda de tensão no Oriente Médio freia queda do petróleo
+- Da mesa à moradia: o que mudou no orçamento das famílias
+- Por que os EUA não querem data centers em outros países; GTA VI encarece os games
+- Blogs: pressão de Trump sobre Filipinas; investimentos em degradação 30x bioeconomia;
+  bitcoin perto da "cruz da queda"; leilões de baterias e conta bilionária
+
+VALOR ECONÔMICO (https://valor.globo.com/)
+- Juros elevados e dívida pressionam empresas a vender negócios (alavancagem máxima desde 2014)
+- Black Friday fraca coloca Natal sob pressão; juros altos ofuscam FIIs de shoppings
+- Alíquota da CBS pode ser revista em maio; nova POF pode elevar IPCA 2027
+- Projeções apontam 1ª queda do PIB no 3º trimestre desde 2021
+- Porto Saúde recebe US$ 80 mi da IFC e é avaliada em R$ 12,7 bi
+- Mubadala surpreende com OPA por até 45% da Kepler Weber
+- Lula recorre ao pragmatismo; PT resiste a abrir espaço ao Centrão
+- Gigabyte investiga desvio de servidores Nvidia para China; BC do Japão perto de alta de juros
+- Especial COP31: sem acordo em Antália, prática segue em curso; impasse obstrui financiamento
+- Especial Energia: equilibrar sistema elétrico, usinas reversíveis, baterias e redes
+- Caso Master: efeito de acordo com BRB na Caixa é incerto
+- Colunas: Alex Ribeiro, Bruno Carazza, Roberto Troster
+
+INVESTNEWS (https://investnews.com.br/)
+- Althaia tem plano de R$ 300 mi para fabricar caneta obesidade no Brasil (destaque)
+- Rotação de ações na bolsa com o "efeito Trabuco"; o que ele pensa do ajuste fiscal
+- Stablecoins perdem quase US$ 20 bi no ano — e o bitcoin sente
+- Porto Seguro anuncia US$ 80 mi da IFC; Mubadala oferta até 45% da Kepler Weber
+- Casas Bahia em recuperação judicial ainda deve a demitidos
+- Hilton de Copacabana busca R$ 100 mi para reforma; sucessão na Cutrale; Mubadala no Brasil
+- ETFs podem passar de 400 produtos em 2027; ETF de terras raras (RARA11)
+- Fundos incentivados rendem menos de 50% do CDI; crianças investem R$ 3,5 bi
+- Reforma tributária 2027: CBS, desconto de 60%, CBS na nota, ITCMD nos estados
+- Fim da escala 6x1 e custo da folha; pane no controle aéreo dos EUA; 13º salário 2026
+
+BLOOMBERG LÍNEA (https://www.bloomberglinea.com.br/)
+- Nomeação de Trabuco alimenta expectativa da Faria Lima; Bradesco BBI vê alta de 30%
+- Equipe de Lula busca novo impulso fiscal antes de Senado mais rigoroso
+- Fim da escala 6x1: +0,5 ponto no IPCA e PIB menor (Daycoval)
+- PF prende Augusto Lima, ex-sócio do Banco Master; dólar forte enfrenta dezembro difícil
+- Ações globais ampliam alta após melhor semana desde 2023; títulos emergentes são refúgio
+- Citi quer ser ponte entre América Latina e Ásia em pagamentos (Brasil = ~40% de US$ 5,7 bi)
+- Anthropic: IPO recorde, demanda de varejo, BDRs na B3 e divergência entre analistas
+- Samsung vai mostrar 1º robô humanoide na CES; AWS amplia presença na LatAm
+- JBS prepara transição sem mudança de estratégia; TotalPass dobra investimentos em 2027
+- Governo e produtores respondem a Macron; Açúcar na mira de tarifa dos EUA; Citi vê café caindo
+- Conservadores e Vox na Espanha; atividade industrial da China recua; Ford olha Venezuela
+
+
+LEITURA RÁPIDA DO QUE FICA PARA OS PRÓXIMOS DIAS
+------------------------------------------------
+- Posse de Trabuco em janeiro e o pacote fiscal que a equipe de Lula quer enviar ao Congresso.
+- Reação do câmbio e dos juros a dados de inflação/PIB e à nova POF (IPCA 2027).
+- Desdobramentos do IPO da Anthropic e da volatilidade das ações ligadas à IA.
+- OPA da Mubadala pela Kepler Weber e a retomada de IPOs no Brasil.
+- Aplicação prática da reforma tributária (CBS/IBS/Imposto Seletivo) em contratos e notas fiscais.
+- Leilão de reserva de capacidade e entrada das baterias no sistema elétrico.
+- Negociação política na Espanha e tarifas dos EUA sobre produtos brasileiros.
+
+Nota: este é um resumo jornalístico consolidado das páginas consultadas, sem recomendações de
+investimento. Para números definitivos e atualizações, consulte as fontes originais.
