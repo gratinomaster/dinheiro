@@ -1,137 +1,78 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
-Data da análise: 30/11/2026 (segunda-feira, 14:35 UTC / 11:35 BRT)
+Data da análise: 01/12/2026 (terça-feira, 01:15 UTC / 30/11 22:15 BRT)
 ================================================================
 Fontes: INVEST.txt, CASAS.txt, BESST.txt, dolar.txt e
-b3_completo_fundamentos.xlsx. Cotações internas: pregão de
-27/11/2026 (não há cotação da B3 em 30/11 na planilha).
+b3_completo_fundamentos.xlsx. Cotações da planilha atualizadas
+via Yahoo Finance (chart API) em 01/12/2026 01:15 UTC; referência
+de mercado: fechamento B3 de 30/11/2026 quando aplicável.
 Fundamentos/proventos: base Fundamentus de 19/10/2026.
-Notícias consolidadas até 30/11/2026, 14:35 UTC.
+Notícias consolidadas até 01/12/2026, 01:15 UTC.
 
 ----------------------------------------------------------------
 1. RESPOSTA DIRETA: O QUE COMPRAR
 ----------------------------------------------------------------
-Para perfil conservador, a compra recomendada é:
+Para perfil conservador, a compra recomendada continua sendo:
 
   70% em renda fixa
     40% Tesouro Selic ou CDB com liquidez diária
-    30% Tesouro IPCA+ longo (juro real perto de 6,9%)
+    30% Tesouro IPCA+ longo (juro real ainda atrativo; Focus/Selic 2026: 13,75%)
 
-  30% em ações defensivas da planilha
-    CMIG4  15%   R$ 11,32   âncora / energia regulada
-    ISAE4   8%   R$ 26,77   transmissão / payout coberto
-    PSSA3   7%   R$ 43,65   seguros / ROE alto, payout coberto
+  30% em ações defensivas / qualidade (planilha + liquidez)
+    CMIG4  12%   âncora defensiva / energia regulada
+    ISAE4   9%   transmissão / payout coberto
+    PSSA3   9%   seguros / ROE alto, payout coberto
 
   Se a escolha for uma única ação: CMIG4.
-  Não comprar PETR4 pelo dividendo de dezembro neste perfil.
+  Não usar PETR4 como "trade de dividendo" para perfil conservador.
 
-  Números da planilha (preços de 27/11; fundamentos de 19/10):
+  Cotações atualizadas na planilha (Yahoo chart API, 01/12/2026 01:15 UTC):
+  Ativo  Peso  Preço(R$)  Var% dia  Vol(dia)  P/L   P/VP  DY%   ROE%   Payout est.
+  CMIG4  12%   11,47      +6,40%    35,54 mi  6,99  1,25  9,26  15,75  ~64,7%
+  ISAE4   9%   27,21      +5,34%     7,85 mi  6,65  0,93  7,66  12,71  ~50,9%
+  PSSA3   9%   45,50      +6,04%     5,81 mi  8,38  2,11  6,46  22,84  ~54,1%
 
-  Ativo  Peso  Preço    P/L   P/VP  DY base  DY efet.*  ROE    Payout**  Volume
-  CMIG4  15%   11,32   6,99  1,25   9,26%     9,02%    15,75%  64,7%    17,5 mi
-  ISAE4   8%   26,77   6,65  0,93   7,66%     7,62%    12,71%  50,9%    88,5 mi
-  PSSA3   7%   43,65   8,38  2,11   6,46%     6,87%    22,84%  54,1%     8,3 mi
-
-  * DY efetivo = proventos de 12m / preço de 27/11.
-  ** Payout = proventos de 12m / LPA da base de 19/10.
-  LPA/proventos 12m: CMIG4 R$ 1,578 / R$ 1,0211;
-  ISAE4 R$ 4,01 / R$ 2,04; PSSA3 R$ 5,5392 / R$ 2,9995.
-  Valores de mercado: CMIG4 R$ 32,4 bi; ISAE4 R$ 18,8 bi;
-  PSSA3 R$ 28,0 bi. Arredondar para lotes inteiros; a sobra
-  vai para o Tesouro Selic.
+  Observação: P/L, P/VP, DY, ROE e payout são da base de fundamentos
+  (19/10/2026) já carregada na planilha; preços/variação/volume foram
+  atualizados pela consulta de mercado. Arredondar para lotes inteiros;
+  sobra vai para Tesouro Selic.
 
 ----------------------------------------------------------------
-2. JUSTIFICATIVA
+2. POR QUE ESSA ALOCAÇÃO
 ----------------------------------------------------------------
-- Cenário (notícias de 30/11): Trabuco na Fazenda derrubou o
-  prêmio fiscal no curto prazo — dólar caiu ~7% na semana e o
-  mercado tirou alta da Selic do radar. Mas a dívida bruta está
-  em 83,7% do PIB, há R$ 168 bi de estímulos fora das despesas
-  primárias e risco de R$ 50 bi de receita na reforma tributária.
-  Focus piorou inflação/crescimento, a POF pode elevar o IPCA
-  de 2027 e o Copom de 09/12 segue precificado em manutenção a
-  13,75%. Com incerteza fiscal e juro real de ~6,9% no IPCA+,
-  renda fixa oferece melhor relação risco-retorno para quem é
-  conservador do que perseguir ações após o rali da semana.
-
-- CMIG4 (15% — primeira escolha): utility regulada, receita
-  previsível e payout de 64,7% coberto pelo lucro. P/L de 6,99,
-  P/VP de 1,25 e DY efetivo de ~9,02% com liquidez de 17,5 mi
-  de ações/dia. É beneficiária da queda do custo de capital
-  defendida por BBI/Itaú BBA, sem depender de petróleo ou câmbio.
-
-- ISAE4 (8%): transmissão de energia com P/VP de 0,93, payout
-  de apenas 50,9%, DY efetivo de ~7,62% e a maior liquidez do
-  trio (88,5 mi de ações/dia). Aparece na carteira de dividendos
-  de dezembro da Ágora (20%, alvo R$ 29), uma das poucas carteiras
-  de dezembro já verificadas em CASAS.txt.
-
-- PSSA3 (7%): seguros têm remuneração de caixa favorecida por
-  juros altos e aparecem com frequência nas carteiras das casas.
-  ROE de 22,84%, payout de 54,1% e DY efetivo de ~6,87%; a IFC
-  aportou US$ 80 mi na Porto Saúde (notícia de 30/11). Peso
-  menor por causa da liquidez mais baixa (8,3 mi de ações/dia).
-
-- Por que não PETR4: em 30/11 o J.P. Morgan rebaixou PETR4/PETR3
-  para neutra (alvo R$ 50) por capex de US$ 122 bi, Logum/Braskem
-  e menor folga de caixa. O petróleo caminha para a maior queda
-  mensal desde junho e a Opep+ deve manter a produção no 1º tri/
-  2027. O extraordinário de R$ 1,21035949/ação (data com 07/12,
-  ex 08/12, pagamento 23/12) é antecipação a descontar da
-  remuneração de 2026: não é ganho "grátis" nem tese para perfil
-  conservador.
-
-- Por que não os outros destaques: SBSP3 tem payout estimado de
-  152% e exigências de capex; BBSE3 tem payout de 97%, P/VP de
-  6,77 e risco político na controladora; CXSE3 tem payout de
-  92% e P/VP de 4,93; BBDC4 já subiu forte e carrega o tema de
-  conflito com o novo ministro. Small caps, MGLU3 (P/L 63) e
-  VALE3 (payout de 240%) ficam fora.
+- Cenário (30/11-01/12): Ibovespa fechou a 178.348 (+1,01%) e teve
+  melhor mês desde janeiro (+6,21%), mas o dólar voltou a subir no dia
+  (+0,97%, R$ 5,57) com Ptax de fim de mês, leilões de linha do BC e
+  exterior mais forte. O "efeito Trabuco" reduziu prêmio de risco no
+  curto prazo, porém o mercado agora exige medidas concretas: dívida
+  bruta em 83,7% do PIB, Caged fraco em outubro, Focus elevou inflação
+  e dólar para 2026, e Selic projetada em 13,75% para 2026.
+- Conservador primeiro: com juro real ainda alto e riscos fiscais/
+  externos (Fed, payroll, Opep+), renda fixa deve carregar a maior
+  parte do risco-retorno. Bolsa só em fatia menor e líquida.
+- CMIG4: utilidade regulada, valuation moderado e dividendos com
+  payout coberto; menos sensível a commodity/câmbio.
+- ISAE4: transmissão com contrato/regulação, P/VP abaixo de 1 na base
+  fundamental e payout baixo (~51%), o que dá margem de segurança.
+- PSSA3: seguro/financeiro defensivo, ROE alto e payout coberto; mantém
+  peso controlado por liquidez menor que blue chips.
+- O que evitar no perfil conservador agora: alavancar risco em tese de
+  evento (dividendo extraordinário PETR4), small caps ilíquidas, e
+  empresas com payout esticado/endividamento/capex pesado sem margem.
 
 ----------------------------------------------------------------
-3. EXECUÇÃO
+3. GATILHOS DE REVISÃO
 ----------------------------------------------------------------
-- Entrar em três tranches: 40% / 30% / 30%, com ordens limitadas.
-- Não usar ordem a mercado na abertura de 30/11: é o primeiro
-  pregão após Trabuco e o Ibovespa vinha de +6,13% na semana.
-- Revalidar antes da primeira ordem: Focus, Caged de 14:30,
-  PTAX e o dólar (intradiário às 14:20 UTC: R$ 5,5384).
-  Abaixo de R$ 5,60, executar a primeira tranche; entre R$ 5,60
-  e R$ 5,80, metade; acima de R$ 5,80, adiar ações domésticas.
-- Manter reserva de emergência separada; sem alavancagem.
-- Revisar a parcela de ações após o Copom de 09/12 e os dados
-  do 4T26. Esta é uma recomendação de alocação, não de trading.
+- Alta: sinal claro de ajuste fiscal crível, inflação/Focus melhorando,
+  manutenção/queda de juros longos e execução operacional das empresas.
+- Baixa: ruído fiscal, dólar persistente acima de R$ 5,70, corte de
+  guidance/dividendos, piora de crédito/atividade ou choque externo.
+- Próximos dados: almoço Febraban (01/12), PIB BR (03/12), payroll EUA
+  (05/12), decisão do Fed na próxima semana.
 
 ----------------------------------------------------------------
-4. RISCOS
+4. DISCLAIMER
 ----------------------------------------------------------------
-- Fiscal/político: nomeação é choque de credibilidade, não ajuste
-  entregue. A reforma depende do Congresso e de decisões
-  impopulares; a PEC pode ficar para 2027 ou ser desidratada.
-- Juros/inflação: se a curva voltar a subir, utilities e seguros
-  perdem apelo; POF e fim da escala 6x1 podem elevar o IPCA 2027.
-- Câmbio: o real valorizou ~7% em uma semana e PTAX de fim de
-  mês + leilões de linha do BC aumentam a volatilidade.
-- Dados defasados: não há cotação de 30/11 na planilha;
-  fundamentos e proventos são de 19/10/2026.
-- CMIG4: controlador estatal, hidrologia e propostas de tributação
-  de dividendos/JCP.
-- ISAE4: regulação tarifária, exigências de capex e recomendação
-  neutra da Blue3 para o papel (alvo abaixo da cotação).
-- PSSA3: liquidez menor, inadimplência rural/crédito e payout
-  coberto hoje, mas não garantido.
-- Renda fixa: IPCA+ longo tem marcação a mercado; o IPCA+ curto
-  e o pós-fixado são mais estáveis, porém com risco de inflação
-  e de mudança de política monetária.
-
-----------------------------------------------------------------
-5. FONTES E AVISO
-----------------------------------------------------------------
-- b3_completo_fundamentos.xlsx (Cotacoes_Atuais_B3; 27/11/2026;
-  fundamentos 19/10/2026); INVEST.txt; CASAS.txt; BESST.txt;
-  dolar.txt. A versão moderada anterior está no histórico do Git.
-- Análise informativa, não recomendação personalizada de
-  investimento. Não considera patrimônio, prazo, impostos ou
-  objetivos individuais. Decisão e execução são de responsabilidade
-  do investidor.
-================================================================
+Conteúdo informativo e educacional, não é recomendação personalizada
+de investimento. Rentabilidade passada não garante resultado futuro.
+Faça suitability, diversifique e consulte profissional certificado.
