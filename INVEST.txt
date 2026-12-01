@@ -1,73 +1,88 @@
 INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
 =======================================
-Consolidado em 01 de dezembro de 2026 (00:00-01:20 UTC / 30/11 21:00-22:20 BRT)
+Consolidado em 01 de dezembro de 2026 (até 18:50 UTC / 15:50 BRT)
 Fontes consultadas: Agência Brasil, G1, InfoMoney, Estadão/E-Investidor, UOL/Economia,
-B3 Bora Investir (Focus/BC), Reuters via veículos brasileiros. Consolidação baseada em
-manchetes e matérias publicadas em 30/11/2026 e início de 01/12/2026.
+Valor Econômico, Exame, O Globo, Folha, Forbes Brasil, B3 Bora Investir, Reuters via
+veículos brasileiros e Yahoo Finance. Consolidação baseada em matérias de 01/12/2026,
+com referência ao fechamento de 30/11/2026.
 
 
 SÍNTESE EXECUTIVA
 -----------------
-1. Mercado no fechamento de 30/11: Ibovespa subiu 1,01% a 178.348,24 pontos (máxima
-   intradia 178.847,75), melhor mês desde janeiro (+6,21% em novembro; +10,7% no ano).
-   Dólar comercial fechou em alta de 0,97%/1,00% a R$ 5,5682-R$ 5,5702, acumulando +2,28%
-   no mês, com volatilidade pela formação da Ptax de fim de mês e dois leilões de linha do
-   BC (venda de US$ 1,5 bi de oferta de US$ 2 bi). Volume da B3: R$ 42,6 bi.
-2. "Efeito Trabuco" segue no radar: após a forte alta de 27/11, o mercado passou a realizar
-   lucros e a cobrar sinais concretos de autonomia e ajuste fiscal. Lula reforçou que ajustes
-   não prejudicarão os mais pobres; Trabuco participa em 01/12 do almoço anual da Febraban
-   com Dario Durigan e Gabriel Galípolo. Governo prepara segunda etapa do ajuste fiscal,
-   focada em despesas obrigatórias, com impacto potencial citado na ordem de R$ 50 bi.
-3. Dados domésticos mistos/negativos: dívida bruta/PIB atingiu 83,7% em outubro (BC), maior
-   patamar em cinco anos. Caged de outubro teve a menor criação de vagas para o mês no atual
-   governo. Boletim Focus elevou projeções de inflação e dólar para 2026 (dólar 2026: R$ 5,60;
-   Selic 2026 mantida em 13,75%). PIB do 3º tri sai na quarta-feira (03/12).
-4. Exterior: bolsas dos EUA fecharam em alta (Dow +0,09%, S&P 500 +0,64%, Nasdaq +1,45%),
-   com recuperação de ações ligadas a IA. Europa mista (STOXX 600 +0,01%). Petróleo recuou
-   (Brent fev -0,44% a US$ 90,44; WTI jan -0,82% a US$ 82,40), com perdas próximas de 20%
-   no mês por incertezas da Opep+ e demanda global. Payroll dos EUA na sexta-feira (05/12)
-   e decisão do Fed na próxima semana (expectativa de alta de 0,25 p.p.) são gatilhos.
-5. Destaques corporativos/setoriais: Embraer +4,99% no dia, recuperando parte das perdas após
-   anúncio de sobretaxa de 10% dos EUA a aviões brasileiros. Fluxo estrangeiro na B3 seguiu
-   negativo em novembro até 26/11 (-R$ 10,2 bi). Bancos e ciclo doméstico sustentaram o índice.
+1. Pregão de 01/12 em queda: por volta das 15h35 (BRT), o Ibovespa recuava cerca de 1,9%,
+   aos ~174.950 pontos, após abrir estável e tocar 178.968,67 na máxima. O dólar comercial
+   operava perto de R$ 5,58 (+0,13%) e os juros futuros subiam. A realização de lucros após
+   o rali de novembro (+6,21%) se somou ao petróleo em forte alta e ao avanço dos
+   rendimentos dos Treasuries.
+2. Primeira fala de Trabuco na Febraban: o futuro ministro da Fazenda prometeu dar
+   continuidade aos esforços de Haddad e Durigan, com três compromissos — cumprir as metas
+   fiscais, conter o crescimento das despesas e estabilizar a dívida pública. Defendeu
+   harmonia entre as políticas fiscal e monetária e diálogo permanente com Galípolo, mas
+   não apresentou medidas concretas. Banqueiros receberam o discurso com otimismo; o
+   mercado cobra a segunda etapa do ajuste (despesas obrigatórias), que pode ir ao
+   Congresso ainda neste ano (PEC/PLP), dependendo da avaliação de Trabuco.
+3. Petróleo dispara com risco geopolítico: Brent ~US$ 91,9 (+4,5%) e WTI ~US$ 86,2 (+4,6%)
+   (Yahoo Finance), com relatos de minas em navios no Estreito de Ormuz e escalada de
+   ataques no Oriente Médio. A alta pressiona a inflação global e favorece ações de
+   petróleo, mas eleva custos para a economia.
+4. Exterior: bolsas dos EUA em alta (S&P 500 +0,83%, Nasdaq +1,18%, Dow +0,42%), mesmo com
+   o Treasury de 10 anos perto de 5,06% (+13,5 pbs). Saíram nesta terça o JOLTS e o ISM
+   industrial; o payroll de novembro fica para sexta-feira (04/12) e o Fed decide em 09/12.
+   O mercado precifica alta de 0,25 p.p. pelo Fed (faixa 4,00%-4,25%).
+5. Brasil/agenda: o Caged de outubro veio muito abaixo do esperado e acendeu temor de
+   recessão; a dívida bruta atingiu 83,7% do PIB (BC); o Focus elevou inflação e dólar para
+   2026 (dólar R$ 5,60; Selic 13,75%). O PIB do 3º trimestre sai na quarta-feira (02/12),
+   com expectativa de leve retração. O Copom reúne-se em 08-09/12.
+6. Corporativo: Vale Day — produção de minério estimada em 335 Mt em 2026 e custo caixa c1
+   de US$ 23,5/t (US$ 22-23,5/t em 2027). Localiza (-7,8%) e Movida (-7,3%) caíram com
+   dados da Fipe sobre depreciação de veículos. Bancos mistos: BB subia, enquanto Bradesco,
+   Itaú e BTG recuavam.
 
 
-FECHAMENTO DE MERCADO — 30/11/2026
-----------------------------------
-Ibovespa: 178.348,24 pts (+1,01%) | Máx: 178.847,75 | Volume: R$ 42,6 bi
-Mês: +6,21% (melhor desde jan/2026) | Ano: +10,7%
+FECHAMENTO DE 30/11/2026 (referência)
+-------------------------------------
+Ibovespa: 178.348,24 pts (+1,01%) | Máx: 178.847,75 | Mín: 176.621,48
+Mês: +6,21% (melhor desde jan/2026) | Ano: +10,69%
 Dólar comercial: R$ 5,5682/R$ 5,5702 (+0,97%/+1,00%) | Mín: R$ 5,502 | Máx: R$ 5,593
 Mês: +2,28% | Ano: +1,45% | Ptax de fim de mês em formação
-Brent (fev): US$ 90,44 (-0,44%) | WTI (jan): US$ 82,40 (-0,82%)
 
-Ações em destaque (Agência Brasil/G1/InfoMoney): Embraer +4,99%; bancos/ciclo doméstico
-suportaram o índice; fluxo estrangeiro negativo em novembro até 26/11 (-R$ 10,2 bi).
+
+INTRADIA 01/12/2026 (Yahoo Finance; sujeito a alteração até o fechamento)
+------------------------------------------------------------------------
+Ibovespa: ~174.950 pts (~-1,9%) | Máx. do dia: 178.968,67 | Última leitura: 18:34 UTC
+Dólar (USDBRL): ~R$ 5,576 (+0,13%) | Última leitura: 18:49 UTC
+Brent: ~US$ 91,9 (+4,5%) | WTI: ~US$ 86,2 (+4,6%)
+S&P 500: +0,83% | Nasdaq: +1,18% | Dow Jones: +0,42% | Treasury 10 anos: ~5,06%
 
 
 AGENDA E RISCOS (PRÓXIMOS DIAS)
 -------------------------------
-- 01/12 (ter): almoço anual Febraban com Trabuco, Durigan e Galípolo; PMI industrial Zona
-  do Euro; mercado monitora sinais de autonomia fiscal da nova equipe.
-- 03/12 (qua): PIB do Brasil (3º trimestre).
-- 05/12 (sex): relatório de emprego (payroll) dos EUA; relevante para expectativa de juros
-  do Fed.
-- Próxima semana: decisão do Federal Reserve (mercado precifica +0,25 p.p., faixa 4,00%-4,25%).
-- Fiscal: segunda etapa do ajuste (despesas obrigatórias), MP das bets, MP imposto seletivo,
-  PEC do IPI, LDO/LOA 2027, alíquota CBS, Desenrola 3.0 e regulação de big techs no Congresso.
-- Externo: Opep+ e demanda por petróleo; tensões geopolíticas; valuations/retorno de IA em
-  Wall Street; risco de volatilidade sazonal por menor liquidez em dezembro.
+- 02/12 (qua): PIB do Brasil (3º trimestre), com expectativa de leve retração; IPC-Fipe
+  e fluxo cambial semanal.
+- 04/12 (sex): payroll de novembro nos EUA (principal dado da semana).
+- 08-09/12: reunião do Copom (Selic).
+- 09/12: decisão do Federal Reserve (mercado precifica +0,25 p.p., faixa 4,00%-4,25%).
+- Fiscal: segunda etapa do ajuste (despesas obrigatórias), MP das bets, MP do imposto
+  seletivo, PEC do IPI, LDO/LOA 2027, alíquota da CBS, Desenrola 3.0 e regulação de
+  big techs; recesso parlamentar previsto para começar em 23/12.
+- Externo: escalada no Oriente Médio e Estreito de Ormuz (petróleo), Treasuries em alta,
+  Fed/payroll e volatilidade sazonal de dezembro.
 
 
-FONTES (30/11/2026-01/12/2026)
-------------------------------
-- Agência Brasil: "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro"
-  https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro
-- G1: "Dólar sobe e fecha a R$ 5,56..." / dívida bruta 83,7% / Caged outubro
-  https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml
-  https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml
-- B3 Bora Investir: Focus elevou inflação e dólar para 2026
-  https://borainvestir.b3.com.br/noticias/focus-mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026/
-- InfoMoney/Estadão/UOL: cobertura de mercado, Trabuco, Ptax e fluxo externo (30/11/2026).
+FONTES (01/12/2026)
+-------------------
+- Exame: "Em 1ª fala, Trabuco promete continuidade de Haddad e equilíbrio fiscal"
+  https://exame.com/economia/em-1a-fala-trabuco-promete-continuidade-de-haddad-e-equilibrio-fiscal-nao-vamos-comecar-do-zero/
+- O Globo: íntegra do primeiro discurso de Luiz Carlos Trabuco
+  https://oglobo.globo.com/economia/noticia/2026/12/01/leia-na-integra-o-primeiro-discurso-de-luiz-trabuco-apos-aceitar-ministerio-da-fazenda.ghtml
+- Valor Econômico: "Trabuco recebe crédito de confiança..." e "Ibovespa cai à espera de novas sinalizações"
+  https://valor.globo.com/financas/noticia/2026/12/01/trabuco-recebe-credito-de-confianca-com-otimismo-dos-banqueiros-em-tradicional-almoco-da-febraban.ghtml
+  https://valor.globo.com/financas/noticia/2026/12/01/ibovespa-abre-estavel-a-espera-de-novas-sinalizacoes-da-equipe-economica-bb-sobe-mais-de-3percent.ghtml
+- G1: "Dólar e Ibovespa operam em queda, de olho em dados econômicos e evento com Durigan e Trabuco"
+  https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml
+- InfoMoney/UOL/Reuters: cobertura intradiária, Trabuco, Vale Day e petróleo (01/12/2026).
+- RIA/LBC/Hindustan Times: alta do petróleo e tensões no Oriente Médio/Ormuz (01/12/2026).
+- Yahoo Finance: índices, câmbio e commodities (01/12/2026, 18:34-18:49 UTC).
 
-Observação: resumo informativo, não recomendação de investimento. Dados de mercado são de
-fechamento/fontes públicas; confirmar em fontes oficiais antes de operar.
+Observação: resumo informativo, não recomendação de investimento. Dados de mercado são
+intradiários e podem mudar até o fechamento; confirmar em fontes oficiais antes de operar.
