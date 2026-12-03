@@ -1,24 +1,24 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
-Data da análise: 01/12/2026 (terça-feira, 18:50 UTC / 15:50 BRT)
+Data da análise: 03/12/2026 (quinta-feira, 17:55 UTC / 14:55 BRT)
 ================================================================
 Fontes: INVEST.txt, CASAS.txt, BESST.txt e
-b3_completo_fundamentos.xlsx. Cotações da planilha atualizadas
-via Yahoo Finance (quote/chart API) em 01/12/2026 18:48 UTC
-(pregão em andamento); referência de mercado: fechamento B3 de
-30/11/2026. Fundamentos/proventos: base Fundamentus de 19/10/2026.
-Notícias consolidadas até 01/12/2026, 18:50 UTC.
+b3_completo_fundamentos.xlsx. Cotações intradiárias de 03/12/2026
+(OpLab/B3, 14:43 BRT; pregão em andamento) e referência de
+fechamento de 02/12/2026. Fundamentos/proventos: base Fundamentus
+de 19/10/2026 preservada na planilha. Notícias consolidadas até
+03/12/2026, 17:55 UTC.
 
 ----------------------------------------------------------------
 1. RESPOSTA DIRETA: O QUE COMPRAR
 ----------------------------------------------------------------
-Para perfil conservador, a compra recomendada continua sendo:
+Para perfil conservador, a alocação recomendada permanece:
 
   70% em renda fixa
     40% Tesouro Selic ou CDB com liquidez diária
-    30% Tesouro IPCA+ longo (juro real ainda atrativo; Focus/Selic 2026: 13,75%)
+    30% Tesouro IPCA+ longo (Selic em 13,75%; juro real ainda atrativo)
 
-  30% em ações defensivas / qualidade (planilha + liquidez)
+  30% em ações defensivas / qualidade
     CMIG4  12%   âncora defensiva / energia regulada
     ISAE4   9%   transmissão / payout coberto
     PSSA3   9%   seguros / ROE alto, payout coberto
@@ -26,54 +26,63 @@ Para perfil conservador, a compra recomendada continua sendo:
   Se a escolha for uma única ação: CMIG4.
   Não usar PETR4 como "trade de dividendo" para perfil conservador.
 
-  Cotações atualizadas na planilha (Yahoo, 01/12/2026 18:48 UTC):
-  Ativo  Peso  Preço(R$)  Var% dia  Vol(dia)  P/L   P/VP  DY%   ROE%   Payout est.
-  CMIG4  12%   11,31      -1,39%    4,19 mi   6,99  1,25  9,26  15,75  ~64,7%
-  ISAE4   9%   26,44      -2,83%    1,52 mi   6,65  0,93  7,66  12,71  ~50,9%
-  PSSA3   9%   44,45      -2,31%    2,03 mi   8,38  2,11  6,46  22,84  ~54,1%
+  Cotações intradiárias de 03/12/2026 (OpLab, 14:43 BRT):
+  Ativo  Peso  Preço(R$)  Var% dia  P/L*   P/VP*  DY%*   ROE%*  Payout est.*
+  CMIG4  12%   11,17      -0,53%    6,99   1,25   9,26   15,75  ~64,7%
+  ISAE4   9%   26,54      -0,26%    6,65   0,93   7,66   12,71  ~50,9%
+  PSSA3   9%   43,12      -1,78%    8,38   2,11   6,46   22,84  ~54,1%
 
-  Observação: P/L, P/VP, DY, ROE e payout são da base de fundamentos
-  (19/10/2026) já carregada na planilha; preços/variação/volume são
-  intradiários de 01/12/2026 e podem mudar até o fechamento. Arredondar
-  para lotes inteiros; sobra vai para Tesouro Selic. Em dia de queda e
-  volatilidade, fracionar a entrada reduz o risco de timing.
+  *P/L, P/VP, DY, ROE e payout são da base de fundamentos da
+  planilha (19/10/2026). Os preços e a variação são intradiários de
+  03/12/2026 e podem mudar até o fechamento. Recalculando o DY com
+  os preços atuais, CMIG4 fica próximo de 10%-12%; ISAE4 e PSSA3
+  seguem com DY moderado. Arredondar para lotes inteiros; a sobra
+  vai para Tesouro Selic. Em dia de queda e volatilidade, fracionar
+  a entrada reduz o risco de timing.
 
 ----------------------------------------------------------------
 2. POR QUE ESSA ALOCAÇÃO
 ----------------------------------------------------------------
-- Cenário (01/12): após um novembro forte (+6,21%), o Ibovespa recuou
-  cerca de 1,9% no primeiro pregão de dezembro, para ~174.950 pontos,
-  pressionado por petróleo em alta (+4,5%), Treasuries perto de 5,06%
-  e pela primeira fala de Trabuco sem medidas fiscais concretas. O
-  dólar operava perto de R$ 5,58 (+0,13%).
-- Fiscal: Trabuco prometeu cumprir metas, conter despesas e estabilizar
-  a dívida, mas o mercado cobra a segunda etapa do ajuste. Dívida bruta
-  em 83,7% do PIB, Caged fraco (temor de recessão), Focus com Selic 2026
-  em 13,75% e dólar em R$ 5,60. O PIB do 3º tri sai em 02/12.
-- Conservador primeiro: com juro real ainda alto e riscos fiscais/externos
-  (petróleo/Ormuz, Fed, payroll em 04/12), a renda fixa deve carregar a
-  maior parte do risco-retorno. Bolsa só em fatia menor, líquida e defensiva.
-- CMIG4: utilidade regulada, valuation moderado e dividendos com payout
-  coberto; menos sensível a commodity/câmbio.
-- ISAE4: transmissão com contrato/regulação, P/VP abaixo de 1 na base
-  fundamental e payout baixo (~51%), o que dá margem de segurança.
-- PSSA3: seguro/financeiro defensivo, ROE alto e payout coberto; mantém
-  peso controlado por liquidez menor que as blue chips.
-- O que evitar no perfil conservador agora: PETR4 como tese de dividendo
-  em dia de petróleo disparado, small caps ilíquidas, empresas com payout
-  esticado/endividamento/capex pesado e papéis muito sensíveis a juros.
+- Cenário (03/12): o Ibovespa abriu praticamente estável, mas operava
+  em leve queda no fim da manhã (~172.387 pts, -0,14%), depois de
+  fechar 02/12 em 172.625,31 pts (-1,15%). O dólar voltou acima de
+  R$ 5,60 (R$ 5,6049, +0,28%) e os juros futuros seguem pressionados.
+  O ambiente é de aversão a risco antes do payroll e do Fed.
+- Atividade fraca: o PIB do 3º trimestre caiu 0,4% (primeira queda em
+  cinco anos) e a produção industrial de outubro recuou 0,2%, contra
+  expectativa de alta de 0,5%. Isso reduz o apetite por ações cíclicas
+  e reforça a preferência por renda fixa e por empresas de receita
+  previsível.
+- Fiscal: o mercado aguarda o pacote de R$ 70-80 bilhões e a PEC do
+  ajuste, com reunião hoje entre Lula, Trabuco e o Congresso. Sem
+  medidas concretas e críveis, o prêmio de risco tende a continuar
+  alto, o que favorece cautela e diversificação.
+- CMIG4: utilidade regulada, valuation moderado (P/L ~7 e P/VP ~1,2
+  na base da planilha) e dividendos com payout coberto; menos
+  sensível a commodity e câmbio. É a âncora defensiva da carteira.
+- ISAE4: transmissão com receita contratada/regulada, P/VP abaixo de
+  1 na base fundamental e payout próximo de 51%, o que dá margem de
+  segurança. Exposição a JCP em 07/12.
+- PSSA3: seguro/financeiro defensivo, ROE alto (~23%) e payout
+  coberto; peso controlado por liquidez menor que as blue chips.
+- O que evitar no perfil conservador agora: PETR4 como tese de
+  dividendo em dia de petróleo em queda e volatilidade geopolítica;
+  bancos e varejo mais sensíveis ao ciclo (MGLU3 caiu ~11% hoje);
+  small caps ilíquidas; empresas com payout esticado, endividamento
+  elevado ou capex pesado; e papéis muito sensíveis a juros.
 
 ----------------------------------------------------------------
 3. GATILHOS DE REVISÃO
 ----------------------------------------------------------------
-- Alta: sinal claro de ajuste fiscal crível (segunda etapa avançando no
-  Congresso), inflação/Focus melhorando, queda dos juros longos e
+- Alta: anúncio de pacote fiscal crível (R$ 70-80 bi) com aprovação
+  rápida da PEC, melhora de inflação/Focus, queda dos juros longos e
   execução operacional das empresas.
-- Baixa: ruído fiscal, dólar persistente acima de R$ 5,70, petróleo acima
-  de US$ 95 por muito tempo, corte de guidance/dividendos, piora de
-  crédito/atividade ou choque externo.
-- Próximos dados: PIB BR (02/12), payroll EUA (04/12), Copom (08-09/12)
-  e decisão do Fed (09/12).
+- Baixa: pacote aquém do esperado ou sem medidas estruturais, dólar
+  persistente acima de R$ 5,70, petróleo acima de US$ 95 por muito
+  tempo, corte de guidance/dividendos, piora de crédito/atividade ou
+  choque externo.
+- Próximos dados: payroll EUA (04/12), Copom (08-09/12) e decisão do
+  Fed (08-09/12). Sem negociação na B3 em 24 e 31/12.
 
 ----------------------------------------------------------------
 4. DISCLAIMER

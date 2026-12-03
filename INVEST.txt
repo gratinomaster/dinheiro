@@ -1,88 +1,113 @@
 INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
 =======================================
-Consolidado em 01 de dezembro de 2026 (até 18:50 UTC / 15:50 BRT)
-Fontes consultadas: Agência Brasil, G1, InfoMoney, Estadão/E-Investidor, UOL/Economia,
-Valor Econômico, Exame, O Globo, Folha, Forbes Brasil, B3 Bora Investir, Reuters via
-veículos brasileiros e Yahoo Finance. Consolidação baseada em matérias de 01/12/2026,
-com referência ao fechamento de 30/11/2026.
+Consolidado em 3 de dezembro de 2026 (até 17:55 UTC / 14:55 BRT)
+Fontes consultadas: Agência Brasil, G1, UOL/Economia, Estadão/E-Investidor, Valor
+Econômico, InfoMoney, Exame, Metrópoles, CBN, Folha, Reuters via veículos brasileiros,
+Yahoo Finance e OpLab. Consolidação baseada em matérias de 02 e 03/12/2026, com
+referência ao fechamento de 02/12/2026.
 
 
 SÍNTESE EXECUTIVA
 -----------------
-1. Pregão de 01/12 em queda: por volta das 15h35 (BRT), o Ibovespa recuava cerca de 1,9%,
-   aos ~174.950 pontos, após abrir estável e tocar 178.968,67 na máxima. O dólar comercial
-   operava perto de R$ 5,58 (+0,13%) e os juros futuros subiam. A realização de lucros após
-   o rali de novembro (+6,21%) se somou ao petróleo em forte alta e ao avanço dos
-   rendimentos dos Treasuries.
-2. Primeira fala de Trabuco na Febraban: o futuro ministro da Fazenda prometeu dar
-   continuidade aos esforços de Haddad e Durigan, com três compromissos — cumprir as metas
-   fiscais, conter o crescimento das despesas e estabilizar a dívida pública. Defendeu
-   harmonia entre as políticas fiscal e monetária e diálogo permanente com Galípolo, mas
-   não apresentou medidas concretas. Banqueiros receberam o discurso com otimismo; o
-   mercado cobra a segunda etapa do ajuste (despesas obrigatórias), que pode ir ao
-   Congresso ainda neste ano (PEC/PLP), dependendo da avaliação de Trabuco.
-3. Petróleo dispara com risco geopolítico: Brent ~US$ 91,9 (+4,5%) e WTI ~US$ 86,2 (+4,6%)
-   (Yahoo Finance), com relatos de minas em navios no Estreito de Ormuz e escalada de
-   ataques no Oriente Médio. A alta pressiona a inflação global e favorece ações de
-   petróleo, mas eleva custos para a economia.
-4. Exterior: bolsas dos EUA em alta (S&P 500 +0,83%, Nasdaq +1,18%, Dow +0,42%), mesmo com
-   o Treasury de 10 anos perto de 5,06% (+13,5 pbs). Saíram nesta terça o JOLTS e o ISM
-   industrial; o payroll de novembro fica para sexta-feira (04/12) e o Fed decide em 09/12.
-   O mercado precifica alta de 0,25 p.p. pelo Fed (faixa 4,00%-4,25%).
-5. Brasil/agenda: o Caged de outubro veio muito abaixo do esperado e acendeu temor de
-   recessão; a dívida bruta atingiu 83,7% do PIB (BC); o Focus elevou inflação e dólar para
-   2026 (dólar R$ 5,60; Selic 13,75%). O PIB do 3º trimestre sai na quarta-feira (02/12),
-   com expectativa de leve retração. O Copom reúne-se em 08-09/12.
-6. Corporativo: Vale Day — produção de minério estimada em 335 Mt em 2026 e custo caixa c1
-   de US$ 23,5/t (US$ 22-23,5/t em 2027). Localiza (-7,8%) e Movida (-7,3%) caíram com
-   dados da Fipe sobre depreciação de veículos. Bancos mistos: BB subia, enquanto Bradesco,
-   Itaú e BTG recuavam.
+1. Ibovespa em baixa nesta quinta (03/12): após fechar 02/12 em 172.625,31 pontos
+   (-1,15%), o índice abriu praticamente estável (172.622,25; -0,01%) e, às 11h20,
+   caía 0,14%, aos 172.387,13 pontos, com mínima em 171.677,66 (-0,55%) e máxima em
+   172.710,47 (+0,05%). Pesam o exterior negativo, a produção industrial fraca de
+   outubro e a cautela com a nova etapa do ajuste fiscal. Bancos e varejo sensíveis ao
+   ciclo recuam; Vale sobe com o minério de ferro.
+2. Dólar volta a superar R$ 5,60: abriu em alta de cerca de 0,51% (R$ 5,616) e, por
+   volta das 11h (BRT), era negociado a R$ 5,6049 (+0,28%), com máxima de R$ 5,6273 e
+   mínima de R$ 5,5675. O movimento acompanha o fortalecimento externo da moeda e a
+   transição no Ministério da Fazenda. A PTAX de venda de 02/12 ficou em R$ 5,5912
+   (+0,41%).
+3. Atividade fraca: o PIB do 3º trimestre recuou 0,4% na comparação com o 2º trimestre,
+   primeira queda em cinco anos, com alta de 1,1% na comparação anual e de 2% em quatro
+   trimestres; o IBGE revisou 2025 de +2,3% para +2,5%. Nesta quinta, a produção
+   industrial de outubro caiu 0,2% frente a setembro, contra expectativa de +0,5%. O
+   quadro reforça a desaceleração e abre debate sobre o início do corte da Selic em
+   2027; para o Copom de 08-09/12, a expectativa é de manutenção em 13,75% ao ano.
+4. Fiscal no centro: o presidente Lula reúne nesta quinta o futuro ministro da Fazenda,
+   Luiz Carlos Trabuco, e os presidentes da Câmara e do Senado para tentar fechar um
+   pacote fiscal estimado entre R$ 70 bilhões e R$ 80 bilhões. O ministro Dario Durigan
+   quer aprovar a PEC ainda este ano; o relator defende limitar emendas e precatórios.
+   O Congresso também promulga nesta quinta a PEC da Segurança Pública.
+5. Exterior: os futuros de Nova York operam em queda (cerca de -1,1% a -1,2%), com
+   Treasuries elevados antes do payroll de novembro (04/12) e da decisão do Fed
+   (08-09/12), para a qual o mercado precifica alta de 0,25 p.p. Os pedidos de
+   auxílio-desemprego nos EUA vieram em 181 mil na semana até 28/11, abaixo da projeção
+   de 193 mil, sinalizando mercado de trabalho ainda aquecido. Petróleo recua cerca de
+   2% nos futuros (Brent ~US$ 93,7 no início do dia, -1,64%); minério de ferro em Dalian
+   sobe 0,52% (675 iuanes); ouro avança 2,60% (US$ 3.775/onça); bitcoin futuro cai
+   12,1% (US$ 52.057), em meio a alertas de gigantes de tecnologia sobre riscos de IA.
+6. Corporativo e proventos: a Ultrapar paga nesta quinta dividendo de R$ 1,00 por ação
+   ordinária; Equatorial (R$ 0,23/ação de JCP), Fleury e Banestes têm data de corte hoje.
+   A Telefônica Brasil pagará R$ 200 milhões em JSCP em 15/12. A Iguatemi estima
+   remuneração aos acionistas de R$ 250 milhões a R$ 300 milhões em 2027. A CSN negocia
+   antecipar até R$ 8 bilhões com a venda da divisão de cimentos; a Raízen revisa o
+   modelo de operação das plantas de E2G; a Engie arrematou produto no leilão de
+   armazenamento de energia. A B3 não terá sessão em 24 e 31/12 e retoma em 04/01/2027.
 
 
-FECHAMENTO DE 30/11/2026 (referência)
+FECHAMENTO DE 02/12/2026 (referência)
 -------------------------------------
-Ibovespa: 178.348,24 pts (+1,01%) | Máx: 178.847,75 | Mín: 176.621,48
-Mês: +6,21% (melhor desde jan/2026) | Ano: +10,69%
-Dólar comercial: R$ 5,5682/R$ 5,5702 (+0,97%/+1,00%) | Mín: R$ 5,502 | Máx: R$ 5,593
-Mês: +2,28% | Ano: +1,45% | Ptax de fim de mês em formação
+Ibovespa: 172.625,31 pts (-1,15%), na mínima do dia | Máxima: 174.985 pts
+Volume financeiro: R$ 27,76 bilhões
+Dólar comercial (à vista): R$ 5,5873 (+0,01%)
+PTAX de venda: R$ 5,5912 (+0,41%) | PTAX de compra: R$ 5,5906
+PIB do 3º trimestre/2026: -0,4% no trimestre; +1,1% no ano; +2,0% em 12 meses
 
 
-INTRADIA 01/12/2026 (Yahoo Finance; sujeito a alteração até o fechamento)
-------------------------------------------------------------------------
-Ibovespa: ~174.950 pts (~-1,9%) | Máx. do dia: 178.968,67 | Última leitura: 18:34 UTC
-Dólar (USDBRL): ~R$ 5,576 (+0,13%) | Última leitura: 18:49 UTC
-Brent: ~US$ 91,9 (+4,5%) | WTI: ~US$ 86,2 (+4,6%)
-S&P 500: +0,83% | Nasdaq: +1,18% | Dow Jones: +0,42% | Treasury 10 anos: ~5,06%
+INTRADIA 03/12/2026
+-------------------
+Ibovespa: 172.387,13 pts (-0,14%) às 11h20 BRT | Mín: 171.677,66 | Máx: 172.710,47
+Dólar (USDBRL): R$ 5,6049 (+0,28%) às 14:00 UTC | Máx: R$ 5,6273 | Mín: R$ 5,5675
+Brent: ~US$ 93,7 (-1,64% no início do dia) | Futuros de petróleo: ~-2%
+Minério de ferro (Dalian): +0,52%, a 675 iuanes | Ouro: +2,60% (US$ 3.775/onça)
+Futuros em NY: Dow ~-1,13%, S&P 500 ~-1,17%, Nasdaq ~-1,22%
+Cotações de ações (OpLab/B3, 14:43 BRT; intradiárias, sujeitas a alteração):
+  PETR4 R$ 41,10 (-1,70%) | VALE3 R$ 57,47 (+0,38%) | ITUB4 R$ 40,64 (-1,69%)
+  BBDC4 R$ 14,55 (-2,48%) | BBAS3 R$ 15,87 (-2,76%) | B3SA3 R$ 16,01 (-1,84%)
+  CMIG4 R$ 11,17 (-0,53%) | ISAE4 R$ 26,54 (-0,26%) | PSSA3 R$ 43,12 (-1,78%)
+  SBSP3 R$ 28,73 (-1,85%) | MGLU3 R$ 9,52 (-11,03%)
 
 
 AGENDA E RISCOS (PRÓXIMOS DIAS)
 -------------------------------
-- 02/12 (qua): PIB do Brasil (3º trimestre), com expectativa de leve retração; IPC-Fipe
-  e fluxo cambial semanal.
-- 04/12 (sex): payroll de novembro nos EUA (principal dado da semana).
-- 08-09/12: reunião do Copom (Selic).
-- 09/12: decisão do Federal Reserve (mercado precifica +0,25 p.p., faixa 4,00%-4,25%).
-- Fiscal: segunda etapa do ajuste (despesas obrigatórias), MP das bets, MP do imposto
-  seletivo, PEC do IPI, LDO/LOA 2027, alíquota da CBS, Desenrola 3.0 e regulação de
-  big techs; recesso parlamentar previsto para começar em 23/12.
-- Externo: escalada no Oriente Médio e Estreito de Ormuz (petróleo), Treasuries em alta,
-  Fed/payroll e volatilidade sazonal de dezembro.
+- 04/12 (sex): payroll de novembro nos EUA, principal dado da semana.
+- 08-09/12: reunião do Copom (expectativa de Selic mantida em 13,75%).
+- 08-09/12: decisão do Federal Reserve (mercado precifica +0,25 p.p.).
+- Fiscal: reunião de hoje na Fazenda/Congresso sobre pacote de R$ 70-80 bi; tramitação
+  da PEC do ajuste e possibilidade de votação ainda este ano; PEC da Segurança Pública;
+  agenda de emendas e precatórios; recesso parlamentar previsto para começar em 23/12.
+- Externo: payroll e Fed, Treasuries elevados, petróleo/Oriente Médio, bitcoin e
+  volatilidade sazonal de dezembro.
+- Proventos: ISAE4 (JCP em 07/12), PETR4 (dividendo com data-ex em 07/12), entre outros.
+- Calendário B3: sem negociação em 24 e 31/12; funcionamento normal de 28 a 30/12;
+  retomada em 04/01/2027.
 
 
-FONTES (01/12/2026)
--------------------
-- Exame: "Em 1ª fala, Trabuco promete continuidade de Haddad e equilíbrio fiscal"
-  https://exame.com/economia/em-1a-fala-trabuco-promete-continuidade-de-haddad-e-equilibrio-fiscal-nao-vamos-comecar-do-zero/
-- O Globo: íntegra do primeiro discurso de Luiz Carlos Trabuco
-  https://oglobo.globo.com/economia/noticia/2026/12/01/leia-na-integra-o-primeiro-discurso-de-luiz-trabuco-apos-aceitar-ministerio-da-fazenda.ghtml
-- Valor Econômico: "Trabuco recebe crédito de confiança..." e "Ibovespa cai à espera de novas sinalizações"
-  https://valor.globo.com/financas/noticia/2026/12/01/trabuco-recebe-credito-de-confianca-com-otimismo-dos-banqueiros-em-tradicional-almoco-da-febraban.ghtml
-  https://valor.globo.com/financas/noticia/2026/12/01/ibovespa-abre-estavel-a-espera-de-novas-sinalizacoes-da-equipe-economica-bb-sobe-mais-de-3percent.ghtml
-- G1: "Dólar e Ibovespa operam em queda, de olho em dados econômicos e evento com Durigan e Trabuco"
-  https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml
-- InfoMoney/UOL/Reuters: cobertura intradiária, Trabuco, Vale Day e petróleo (01/12/2026).
-- RIA/LBC/Hindustan Times: alta do petróleo e tensões no Oriente Médio/Ormuz (01/12/2026).
-- Yahoo Finance: índices, câmbio e commodities (01/12/2026, 18:34-18:49 UTC).
+FONTES (02 e 03/12/2026)
+------------------------
+- UOL/Economia: "Dólar fecha estável; Bolsa recua influenciada pela queda do PIB" (02/12)
+  https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/02/fechamento-dolar-bolsa-ibovespa-2-de-dezembro-2026.ghtm
+- Finance News: "Ibovespa fecha em -1,15%; dólar a R$ 5,58" (02/12)
+  https://financenews.com.br/2026/12/ibovespa-fecha-em-115-dolar-a-r-558/
+- Metrópoles: "Ibovespa abre em baixa após PIB cair e com PEC do ajuste fiscal no radar" (03/12)
+  https://www.metropoles.com/brasil/ibovespa-abre-em-baixa-apos-pib-cair-e-com-pec-do-ajuste-fiscal-no-radar
+- UOL/Estadão: "Exterior negativo, indústria fraca e cautela fiscal jogam Ibovespa para baixo" (03/12)
+  https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/03/exterior-negativo-industria-fraca-e-cautela-fiscal-jogam-ibovespa-para-baixo.htm
+- InfoMoney: "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar" (03/12)
+  https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/
+- Finance News: "Confira a abertura do Ibovespa futuro nesta quinta, dólar e notícias corporativas" (03/12)
+  https://financenews.com.br/2026/12/confira-a-abertura-do-ibovespa-futuro-nesta-quinta-dolar-e-noticias-corporativas/
+- Agência Brasil/CBN: PIB do 3º trimestre recua 0,4% (02/12)
+  https://cbn.globo.com/economia/noticia/2026/12/02/pib-brasileiro-recua-04percent-no-terceiro-trimestre-e-registra-primeira-queda-em-cinco-anos.ghtml
+- Calculadora.com.br/Meu Dinheiro: cotações e indicadores de 02/12/2026
+  https://www.calculadora.com.br/acoes/
+- OpLab: cotações intradiárias da B3 de 03/12/2026 (14:43 BRT)
+  https://opcoes.oplab.com.br/mercado/acoes/opcoes/CMIG4
+- Trading Economics: Ibovespa e fechamento de 02/12/2026
+  https://tradingeconomics.com/brazil/stock-market
 
 Observação: resumo informativo, não recomendação de investimento. Dados de mercado são
 intradiários e podem mudar até o fechamento; confirmar em fontes oficiais antes de operar.
