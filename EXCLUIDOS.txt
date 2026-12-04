@@ -1,82 +1,95 @@
 Relatório de verificação e exclusões - b3_completo_fundamentos.xlsx
-Data da confirmação: 01/12/2026
-Critérios adotados: excluir somente ativos de empresas com OPA vigente/em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada.
-Resultado desta rodada: NENHUMA NOVA EXCLUSÃO. A planilha foi mantida integralmente.
+Data da confirmação: 04/12/2026
+Critérios adotados: excluir somente ativos de empresas com OPA vigente/em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada, confirmadas por fonte oficial.
+Resultado desta rodada: NENHUMA EXCLUSÃO. A planilha foi mantida integralmente (nenhuma linha removida).
 
 Empresas excluídas nesta rodada: nenhuma.
 Tickers removidos nesta rodada: nenhum.
-Situações confirmadas como encerradas, revogadas, indeferidas, canceladas ou relativas a pessoas jurídicas distintas foram mantidas, conforme critério adotado.
 
-Histórico da rodada anterior (30/11/2026; não representa exclusão nova em 01/12/2026):
-- KEPLER WEBER S.A. (KEPL3, KEPL3F): OPA vigente; ativos já ausentes da planilha.
-- BCO SANTANDER (BRASIL) S.A. (SANB11, SANB4, SANB3, SANB11F, SANB4F, SANB3F): OPA em análise de exigências; ativos já ausentes.
-- DESKTOP S.A. (DESK3, DESK3F): OPA em cumprimento de exigências; ativos já ausentes.
-- UNIFIQUE TELECOMUNICAÇÕES S.A. (FIQE3, FIQE3F): OPA em análise; ativos já ausentes.
-Esses ativos permanecem ausentes em 01/12/2026.
-
-Ativos presentes na planilha que foram verificados e mantidos:
+Verificações oficiais (empresas presentes na planilha, situação NÃO enquadrada nos critérios de exclusão):
 
 1) AMERICANAS S.A. (AMER3, AMER3F)
-Motivo da manutenção: recuperação judicial encerrada.
-Situação: o Fato Relevante oficial informa que, em 19/10/2026, a 4ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial do Grupo Americanas no processo nº 0803087-20.2023.8.19.0001, declarando cumpridas as obrigações previstas no plano com vencimento em até dois anos após a homologação. O documento menciona que a sentença permanece sujeita a recursos, mas não há recuperação judicial em andamento. O cadastro CVM permanece desatualizado.
+Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+Situação: Fato Relevante oficial informa que, em 19/10/2026, a 4ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial do Grupo Americanas (processo nº 0803087-20.2023.8.19.0001), declarando cumpridas as obrigações previstas no plano com vencimento em até dois anos após a homologação. Não há recuperação judicial em andamento.
 Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
 Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
-Data da confirmação: 01/12/2026.
+Data da confirmação: 04/12/2026.
 
 2) LIGHT S.A. (LIGT3, LIGT3F)
-Motivo da manutenção: recuperação judicial encerrada.
-Situação: o Fato Relevante oficial informa que, em 09/09/2026, a 3ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial da companhia no processo nº 0843430-58.2023.8.19.0001, declarando cumpridas todas as obrigações previstas no plano verificadas durante o período de fiscalização. O cadastro CVM permanece desatualizado.
+Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+Situação: Fato Relevante oficial informa que, em 09/09/2026, a 3ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial (processo nº 0843430-58.2023.8.19.0001), declarando cumpridas as obrigações previstas no plano verificadas durante o período de fiscalização.
 Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
 Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
-Data da confirmação: 01/12/2026.
+Data da confirmação: 04/12/2026.
 
-3) B100 S.A. (B1003)
-Motivo da manutenção: OPA encerrada/concluída.
-Situação: a CVM/SRE mantém o requerimento 24592 (CVM/SRE/OPA/UNI/2026/005, processo SRE/0412/2026) com status "Registro Concedido", mas o leilão ocorreu em 13/07/2026 e o "Resultado da OPA", divulgado em 16/07/2026, informa que foi concluída a liquidação física da oferta, com 137.670 ações ordinárias alienadas e liquidação financeira até 20/07/2026. Não há OPA vigente em 01/12/2026.
-Fontes oficiais: CVM/SRE, consulta pública e documento "Resultado da OPA".
-Links:
-https://web.cvm.gov.br/sre-publico-cvm/#/opa/24592?ambiente=CVM
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/24592
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/documentosPublicados/24592
-https://web.cvm.gov.br/sre-publico-cvm/rest/download/17c7c2f3-03cd-44bd-a7f3-cde236398414
-Data da confirmação: 01/12/2026.
+3) PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3, PDGR3F)
+Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+Situação: Fato Relevante/RI oficial informa que, em 14/10/2021, o Juízo da 1ª Vara de Falências e Recuperações Judiciais da Comarca da Capital de São Paulo proferiu sentença de encerramento da recuperação judicial do Grupo PDG (processo nº 1016422-34.2017.8.26.0100), nos termos do art. 63 da Lei 11.101/2005. Créditos concursais remanescentes seguem sujeitos ao plano, mas não há RJ em andamento.
+Fonte oficial: RI PDG (Fato Relevante) / canal Recuperação Judicial.
+Links: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ%3D%3D&linguagem=pt
+https://ri.pdg.com.br/show.aspx?idCanal=ZqHBJlLV/FSqZkNd3GD8SQ==&linguagem=pt
+Data da confirmação: 04/12/2026.
 
-4) RIO PARANAPANEMA ENERGIA S.A. (GEPA3, GEPA3F, GEPA4, GEPA4F)
-Motivo da manutenção: pessoa jurídica distinta da companhia em recuperação judicial.
-Situação: a companhia em recuperação judicial é PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL, CNPJ 60.398.369/0004-79; RIO PARANAPANEMA ENERGIA S.A. possui CNPJ 02.998.301/0001-81.
-Fonte oficial: CVM - cadastro de companhias abertas.
+4) RENOVA ENERGIA S.A. (RNEW3, RNEW4, RNEW3F, RNEW4F)
+Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+Situação: Fato Relevante/ITRs oficiais informam sentença de encerramento em 12/02/2025 (2ª Vara de Falências e Recuperações Judiciais de SP, processo nº 1103257-54.2019.8.26.0100), trânsito em julgado certificado em 15/08/2025 e arquivamento em 19/05/2026. Não há RJ em andamento.
+Fonte oficial: CVM/RI Renova (Fato Relevante e ITR 30/06/2026, nota 1.2).
+Links: https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b73c5d7f-aeb2-9635-fa5f-f278992a2de3?origin=2
+https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b642d075-2974-f221-6bd6-3881d6f0e5ad?origin=2
+Data da confirmação: 04/12/2026.
+
+5) VIVER INCORPORADORA E CONSTRUTORA S.A (VIVR3, VIVR3F)
+Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente; processo de recuperação judicial histórico encerrado (2016-2021).
+Situação: cadastro CVM indica situação ATIVO e situação emissor "FASE OPERACIONAL" (CNPJ 67.571.414/0001-41). Não foi localizada fonte oficial de RJ/RE/falência decretada vigente em 2026.
+Fonte oficial: CVM - cadastro de companhias abertas (cad_cia_aberta.csv).
 Link: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-Data da confirmação: 01/12/2026.
+Data da confirmação: 04/12/2026.
 
-5) MUNDIAL S.A. - PRODUTOS DE CONSUMO (MNDL3)
-Motivo da manutenção: pessoa jurídica distinta da massa falida.
-Situação: MUNDIAL S.A. - PRODUTOS DE CONSUMO possui CNPJ 88.610.191/0001-54; a massa falida "MUNDIAL ARTEFATOS DE COURO S/A" possui CNPJ 33.042.961/0001-18.
-Fontes oficiais: CVM - cadastro de companhias abertas e documento institucional da companhia.
-Links:
+6) AZUL S.A. (AZUL3) / caso correlato de reestruturação
+Motivo da manutenção: Chapter 11 (EUA) concluído; não caracteriza recuperação judicial brasileira em andamento.
+Situação: Fato relevante/SEC informa conclusão do processo de Chapter 11 e saída ("emergence") em 20/02/2026. Cadastro CVM da Azul S.A. indica ATIVO/FASE OPERACIONAL (CNPJ 09.305.994/0001-29). Não há confirmação de RJ/RE/falência brasileira vigente nem OPA vigente.
+Fonte oficial: SEC/RI Azul (6-K/Fato Relevante) e CVM cadastro.
+Links: https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
 https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-https://www.mundial.com/images/Biftl1sMkn0w.pdf
-Data da confirmação: 01/12/2026.
+Data da confirmação: 04/12/2026.
 
-6) CEDO3, CEDO4, CEDO3F, CEDO4F e BMEB3/BMEB4/BMIN3/BMIN4 com respectivos F tickers
-Motivo da manutenção: não foram encontradas situações vigentes de OPA, recuperação judicial/em andamento, recuperação extrajudicial/em andamento ou falência decretada em fontes oficiais consultadas até 01/12/2026.
-Data da confirmação: 01/12/2026.
-
-OPAs vigentes/em andamento identificadas em 01/12/2026 e ausentes da planilha:
-- KEPLER WEBER S.A. - CVM/SRE 28847 - https://web.cvm.gov.br/sre-publico-cvm/#/opa/28847?ambiente=CVM
-- BANCO SANTANDER (BRASIL) S.A. - CVM/SRE 28006 - https://web.cvm.gov.br/sre-publico-cvm/#/opa/28006?ambiente=CVM
-- DESKTOP S.A. - CVM/SRE 28208 - https://web.cvm.gov.br/sre-publico-cvm/#/opa/28208?ambiente=CVM
-- UNIFIQUE TELECOMUNICAÇÕES S.A. - CVM/SRE 28207 - https://web.cvm.gov.br/sre-publico-cvm/#/opa/28207?ambiente=CVM
-As demais OPAs consultadas estavam encerradas, concluídas, registradas com oferta realizada, revogadas/indeferidas ou canceladas, inclusive REAG, NEOENERGIA, RANDONCORP e B100; RAND3, NEOE3, REAG3 e B1003 foram tratados conforme cada situação documental.
-
-Fontes oficiais consultadas:
+7) TÊXTIL RENAUXVIEW S.A. (TXRX4, TXRX4F)
+Motivo da manutenção: sem confirmação oficial de OPA vigente em 2026; pedido/edital histórico de OPA para cancelamento de registro (2023) não confirmado como vigente.
+Situação: OPA de cancelamento (processo CVM RJ/2023-00235) teve decisões e edital em 2023; página B3 de OPAs registra item como revogado/encerrado no histórico. Cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 82.982.075/0001-80). Sem confirmação oficial de OPA vigente, RJ/RE/falência.
+Fonte oficial: CVM (decisão Colegiado) e B3 (OPAs) e CVM cadastro.
+Links: https://conteudo.cvm.gov.br/decisoes/2023/20230714_R1/20230714_D2894.html
 https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
-https://web.cvm.gov.br/sre-publico-cvm/#/consulta-opa?ambiente=CVM
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/detalhado
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28847
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28006
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28208
-https://web.cvm.gov.br/sre-publico-cvm/rest/sitePublico/pesquisar/historicoStatus/28207
 https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+Data da confirmação: 04/12/2026.
 
-Nenhuma exclusão por falência decretada foi confirmada nesta rodada.
+8) SANSUY S.A. INDÚSTRIA  DE PLASTICOS (SNSY3, SNSY5)
+Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+Situação: RI/Comunicado da companhia informa que em 03/12/2020 foi proferida sentença de encerramento da recuperação judicial pelo Juízo da 3ª Vara Judicial de Embu das Artes/SP. Cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 14.807.945/0001-24).
+Fonte oficial: RI Sansuy (comunicado de encerramento da RJ) e CVM cadastro.
+Links: https://sansuy.com.br/investidores/investidores
+https://sansuy.com.br/wp-content/uploads/2020/12/Encerramento-da-Recuperacao-Judicial.pdf
+https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+Data da confirmação: 04/12/2026.
+
+9) CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D (CEED3F)
+Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente.
+Situação: cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 08.467.115/0001-00); empresa listada/ativa em B3. Nenhuma fonte oficial consultada confirmou RJ/RE/falência/OPA vigente.
+Fonte oficial: CVM cadastro e B3 empresa listada.
+Links: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/20648/CEED/overview?language=pt-br
+Data da confirmação: 04/12/2026.
+
+Demais empresas/tickers da planilha: não foram localizadas confirmações oficiais de OPA vigente/em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada nesta rodada. Em caso de dúvida/ausência de confirmação oficial, o ativo foi mantido (critério conservador).
+
+Fontes oficiais consultadas nesta rodada:
+- CVM/RAD (documentos IPE/Fatos Relevantes): https://www.rad.cvm.gov.br/ENETCONSULTA/
+- CVM cadastro de companhias abertas: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+- CVM - Ofertas Públicas (OPA): https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/ofertas-publicas/saiba-mais-sobre-ofertas-publicas e https://sistemas.cvm.gov.br/?opa
+- B3 - OPAs/Leilões: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+- B3 empresas listadas: https://sistemaswebb3-listados.b3.com.br/
+- SEC EDGAR (Azul Chapter 11): https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
+- RI PDG (RJ encerrada): https://ri.pdg.com.br/
+- RI Renova Energia: https://ri.renovaenergia.com.br/
+- RI Sansuy: https://sansuy.com.br/investidores/investidores
+
 Nenhuma alteração foi feita em b3_completo_fundamentos.xlsx nesta rodada.
