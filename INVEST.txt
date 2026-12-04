@@ -1,130 +1,194 @@
+================================================================================
 INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
-=======================================
-Consolidado em 4 de dezembro de 2026 (pré-abertura, ~06:45 BRT / 09:45 UTC)
-Fontes consultadas: Agência Brasil, G1, UOL/Economia, Estadão/E-Investidor, Valor
-Econômico, InfoMoney, Exame, Money Times, Bom Dia Mercado (BDM), ADVFN, Reuters via
-veículos brasileiros, Yahoo Finance e OpLab. Consolidação baseada em matérias de 03 e
-04/12/2026, com referência ao fechamento de 03/12/2026.
+Data da leitura: 04/12/2026
+Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico,
+        InvestNews e Bloomberg Línea Brasil
+================================================================================
 
+1. CENÁRIO FISCAL E POLÍTICA ECONÔMICA (destaque do dia)
+--------------------------------------------------------------------------------
+- O governo prepara um novo pacote de ajuste fiscal de cerca de R$ 70 bilhões
+  (até R$ 80 bilhões, segundo o Times Brasil), combinando cortes de gastos
+  (até R$ 50 bi) e aumento de receitas (cerca de R$ 20 bi). O envio ao
+  Congresso, inicialmente previsto para esta semana, foi adiado para segunda-feira.
+- O pacote é tratado como o primeiro teste do "efeito Trabuco": Luiz Carlos
+  Trabuco Cappi, ex-CEO do Bradesco, foi indicado por Lula para o Ministério da
+  Fazenda. O anúncio já havia destravado o mercado (dólar caiu e Ibovespa subiu),
+  mas analistas alertam que a batalha real será fiscal, não de comunicação.
+- Valor: "PEC fiscal vira teste de força para Trabuco no governo Lula 4".
+  Governo também adia envio do pacote para segunda, segundo fontes.
+- Times Brasil: sem ajuste, dívida pública pode chegar a 90% do PIB em quatro
+  anos; Lula teria barrado cortes em áreas sociais, o que desagrada ao mercado.
+- Trabuco afirmou que deixará todos os conselhos de administração (incluindo o
+  do Bradesco) para eliminar risco de conflito de interesses na Fazenda.
+- Congresso promulgou PEC e Lula oficializou a criação do Ministério da
+  Segurança Pública.
+- InvestNews: com Trabuco na Fazenda, banqueiros voltam a falar até em retorno
+  do grau de investimento ao Brasil.
 
-SÍNTESE EXECUTIVA
------------------
-1. Ibovespa fecha em queda pela terceira sessão seguida (03/12): o índice encerrou em
-   170.703,08 pontos (-1,11%), após máxima de 173.116,72 e mínima de 169.997,65 pontos.
-   O volume financeiro somou cerca de R$ 26,4 bilhões (Agência Brasil/InfoMoney; o BDM
-   registra R$ 18,6 bilhões). No mês, o Ibovespa acumula -4,29%; no ano, +5,94%
-   (UOL/Estadão). O recuo foi puxado por bancos, Petrobras e varejo, com Vale (+0,87%)
-   na contramão, beneficiada pelo minério de ferro.
-2. Dólar dispara e fecha a R$ 5,6864 (03/12): alta de +1,77%, quarta sessão consecutiva
-   de valorização e máxima do dia (Valor/G1/Agência Brasil). A PTAX de venda ficou em
-   R$ 5,6065 (+0,27%). Na pré-abertura de 04/12, o dólar internacional (Yahoo,
-   USDBRL=X) era negociado por volta de R$ 5,6664 às 07:30 UTC; o mercado à vista
-   doméstico ainda não havia aberto.
-3. Fiscal no centro: a expectativa de um pacote de ajuste de até R$ 80 bilhões perdeu
-   força depois que o presidente Lula retirou da discussão os limites para o crescimento
-   dos gastos com saúde e educação (Estadão/BDM). O governo ainda tenta fechar a PEC,
-   com anúncio possível até segunda-feira (07/12). Os prêmios de risco subiram, os DIs
-   longos ganharam até 40 pontos-base e o Tesouro Direto teve negociação suspensa
-   temporariamente.
-4. Atividade fraca: o PIB do 3º trimestre recuou 0,4% na comparação trimestral, a
-   primeira queda em mais de cinco anos (+1,1% na comparação anual), e a produção
-   industrial de outubro caiu 0,2% frente a setembro, contra expectativa de +0,5%
-   (IBGE). O quadro reforça a desaceleração, mas a inflação e o risco fiscal dificultam
-   um corte rápido da Selic; para o Copom de 08-09/12, a expectativa é de manutenção em
-   13,75% ao ano.
-5. Exterior: o payroll de novembro nos EUA, às 10h30 (Brasília), é o grande destaque
-   desta sexta. O consenso aponta criação de cerca de 90 mil vagas (faixa de 25 mil a
-   210 mil), desemprego em 4,1% e salário médio por hora em +0,3% no mês e +3,0% no
-   ano. O Fed decide em 08-09/12, com alta de 25 pontos-base praticamente precificada e
-   mais de 70% de chance de novo aperto em janeiro (CME FedWatch/BDM). Os futuros de
-   Nova York operam em queda: Nasdaq cerca de -2,1%, S&P 500 -1,0% e Dow Jones -0,3%
-   no início da manhã (Estadão, 04h17 BRT; Yahoo, 06h28 BRT). O DXY ronda 105,2, o Treasury de 10 anos está em
-   torno de 5,08%, o Brent recua para cerca de US$ 91 e o VIX sobe para ~21.
-6. Corporativo e proventos: nesta sexta (04/12), o Banco BMG paga JCP de R$ 0,10 por
-   ação (BMGB4). Em 07/12, a ISA Energia paga JCP de R$ 0,189 (ISAE4) e a Petrobras tem
-   data-ex de dividendo de R$ 1,2104 por ação (PETR4), com pagamento em 23/12; a Cambuci
-   paga R$ 0,10 (CAMB3) em 07/12. A Vale (VALE3) reafirmou que não trabalha com IPO da
-   Vale Base Metals, projeta até 1 milhão de toneladas de cobre em 2040 e produção de
-   325-340 milhões de toneladas de minério de ferro em 2027. A Cemig (CMIG4) manteve a
-   classificação "A List" no CDP, e a ISA Energia informou que a SPX passou a deter
-   7,86% das ações preferenciais (ISAE4).
+2. CASO MASTER / FGC / BANCOS
+--------------------------------------------------------------------------------
+- FGC afastou seu diretor-presidente, Daniel Lima, após reportagem sobre troca
+  de mensagens com o ex-banqueiro Vorcaro (caso Banco Master). O conselho abriu
+  investigação interna. O afastamento pode prejudicar as negociações para a
+  federalização do BRB.
+- Banco Central decretou liquidação extrajudicial de duas instituições do
+  conglomerado BMP (grupo BMP e Conta Pronta), que operava nos setores
+  imobiliário e de saúde. O controlador da BMP foi indiciado por suposto elo
+  com organização criminosa; a empresa já havia sido alvo de operação da PF e
+  de ataque hacker.
+- PF tem prazo de dez dias para refazer relatórios sobre o caso Master.
+- Fachin disse que pode retomar ainda neste ano (dia 17) a análise sobre
+  ministros do STF citados no caso Master.
+- CNN Money: "Mercado afasta temor de alta de juros e debate corte mais cedo
+  após Trabuco".
 
+3. MERCADOS E ATIVOS
+--------------------------------------------------------------------------------
+- Ibovespa: cerca de 171.450 pontos (+0,44%).
+- Dólar comercial: em torno de R$ 5,67 (-0,21% no dia, com oscilações).
+- Bitcoin: perto de US$ 50 mil, com forte queda (cerca de -5,9%), após perdas
+  recordes de investidores.
+- Nvidia despencou quase 9%, em meio a incertezas regulatórias, temores sobre
+  investimentos em IA e a audiência do CEO Jensen Huang no Congresso dos EUA.
+- S&P 500 e Nasdaq recuaram com a queda da Nvidia e preocupações sobre a
+  estagnação da receita da OpenAI. Bloomberg Línea registra Nasdaq -1,93%.
+- Anthropic: IPO recorde de US$ 107,3 bilhões, superando a SpaceX como o maior
+  da história; ação passou a integrar o Nasdaq-100. Desempenho em bolsa, porém,
+  tem sido volátil (forte queda no segundo dia de negociação).
+- SpaceX concluiu emissão de títulos de US$ 32 bilhões, com rendimento acima
+  de 8%.
+- Tesouro Direto: à espera do pacote fiscal, taxas subiram e os prefixados
+  superam 14% ao ano.
+- Gestores veem oportunidades na bolsa para 2027; Bradesco BBI elevou ações
+  brasileiras com Trabuco na Fazenda (potencial de alta de 30%), enquanto
+  Morgan Stanley rebaixou ações do Brasil e projeta queda do Ibovespa em 2027.
+- Ações recomendadas para dezembro: corretoras reduzem exposição a empresas
+  ligadas ao câmbio (como Petrobras) e ampliam setores defensivos.
+- B3 vai incorporar ações de empresas brasileiras listadas no exterior ao
+  Ibovespa.
+- Wall Street planeja funcionar 23 horas por dia; juros de 10 anos dos EUA
+  superaram 5%.
 
-FECHAMENTO DE 03/12/2026 (referência)
--------------------------------------
-Ibovespa: 170.703,08 pts (-1,11%) | Máxima: 173.116,72 | Mínima: 169.997,65
-Volume financeiro: cerca de R$ 26,4 bilhões | No mês: -4,29% | No ano: +5,94%
-Dólar comercial (venda): R$ 5,6864 (+1,77%) | PTAX de venda: R$ 5,6065 (+0,27%)
-NY: Dow 51.156,87 (-0,20%) | S&P 500 7.405,98 (+0,06%) | Nasdaq 24.773,02 (+0,34%)
-Petróleo: WTI (jan) US$ 84,36 (-3,02%) | Brent (fev) US$ 92,94 (-2,51%)
-Blue chips (fechamento): PETR4 R$ 41,39 (-1,00%) | VALE3 R$ 57,75 (+0,87%)
-  ITUB4 R$ 40,65 (-1,67%) | BBDC4 R$ 14,55 (-2,48%) | BBAS3 R$ 15,63 (-4,23%)
-  B3SA3 R$ 15,92 (-2,39%) | SBSP3 R$ 28,72 (-1,88%) | CMIG4 R$ 11,14 (-0,80%)
-  ISAE4 R$ 26,69 (+0,30%) | PSSA3 R$ 42,72 (-2,69%) | MGLU3 R$ 9,92 (-7,29%)
+4. ECONOMIA BRASILEIRA E INDICADORES
+--------------------------------------------------------------------------------
+- PIB brasileiro contraiu 0,4% no 3º trimestre, com queda de serviços e
+  investimentos (pior que a expectativa de -0,3%); agro e indústria cresceram.
+- IBGE: pobreza caiu ao menor nível desde 2012, mas ainda atinge cerca de 1/4
+  da população.
+- OCDE reduziu a previsão de crescimento do Brasil para 1,6% em 2027.
+- Crimes cibernéticos: perda direta de R$ 45 bilhões (Valor) e custo potencial
+  de R$ 57,8 bilhões por ano ao PIB (CNN Money); revisão de cibersegurança
+  impõe custo multibilionário aos bancos.
+- Escala 5x2: governo publica novas portarias com as regras. Fim da escala 6x1
+  pode somar 0,5 ponto ao IPCA de 2027 e reduzir o PIB, calcula o Daycoval.
+- Reforma tributária: apenas 17% dos escritórios estão preparados para a
+  tributária, diz pesquisa; CBS já é obrigatória na nota e 780 mil empresas
+  cometem erros; ITCMD muda em 2027 e seis estados ainda não atualizaram
+  alíquotas.
+- IR sobre dividendos: entenda como saber se você vai pagar em 2027.
+- Pix: número de processos de mecanismo de devolução mais que dobrou em 2026.
 
+5. EMPRESAS E NEGÓCIOS
+--------------------------------------------------------------------------------
+- Vale: espera que metais básicos cheguem a 45% da geração de caixa no médio e
+  longo prazo; Bradespar vê China e IA sustentando preços dos metais.
+- Petrobras pode rever seu plano de investimentos diante do cenário volátil,
+  apenas seis meses após divulgá-lo.
+- JBS/MBRF: Joesley Batista prevê oportunidade rara no Sudeste Asiático com
+  planos bilionários na Indonésia; JBS prepara transição sem mudar estratégia;
+  lucro caiu afetado por cotas da China.
+- Embraer: trava queda de braço com acionistas por bônus de executivos; tem 80%
+  do mercado de aeronaves regionais nos EUA e é ameaçada por novas tarifas.
+- Grupo Porto quer desfazer sociedade com a Oncoclínicas via arbitragem.
+- Patria prepara entrada de sócio chinês no negócio de atacarejo; também
+  adquiriu ativos da UnitedHealth no Chile e na Colômbia (US$ 1 bilhão).
+- Iguatemi muda estratégia de crescimento e inclui até hotéis nos planos.
+- Elo pode pagar até R$ 16 milhões ao ano por naming rights do Mané Garrincha.
+- Leilão de baterias para armazenamento de energia contrata mais 24 projetos e
+  prevê R$ 14,91 bilhões em investimentos; especialistas dizem que a aposta
+  ainda fica aquém do necessário para absorver o excesso de energia.
+- Ipiranga conquista terminais logísticos na Ferrovia Norte-Sul.
+- Paranapanema: discreta troca de controle na antiga gigante do cobre.
+- Argentina terá uma das maiores minas de cobre do mundo após investimento de
+  US$ 8,7 bilhões (projeto da BHP).
 
-PRÉ-ABERTURA DE 04/12/2026 (06:40 BRT / 09:40 UTC)
--------------------------------------------------
-Dólar internacional/USDBRL (Yahoo): ~R$ 5,6664 às 07:30 UTC; mercado à vista fechado.
-Futuros de NY (Yahoo, 09:28 UTC): S&P 500 ~7.344 (-0,96%) | Nasdaq-100 ~27.064 (-2,14%)
-  Dow Jones ~51.111 (-0,25%)
-DXY ~105,23 (+0,18%) | Treasury 10 anos ~5,076% (fechamento de 03/12) | VIX ~21,15
-Brent ~US$ 91,05 (-2,0%) | WTI ~US$ 82,87 (-1,8%) | Ouro ~US$ 3.658/onça
-Ibovespa futuro (INDZ26): fechamento de 03/12 em 171.506 pts (-1,17%); sem referência
-oficial de abertura até este horário.
+6. TECNOLOGIA, IA E CRIPTO
+--------------------------------------------------------------------------------
+- Nvidia: novas pressões após audiência de Jensen Huang no Congresso; Nobel de
+  Economia vê risco à influência global dos EUA com suspeitas de contrabando de
+  chips da Nvidia. Chips Blackwell apareceram em data center chinês ligado a
+  Alice Huang.
+- OpenAI: notícia de estagnação da receita reacende temores sobre o setor de IA.
+- Anthropic: após IPO recorde, integra o Nasdaq-100; analistas divergem entre
+  compra e venda a descoberto.
+- Criptografia pós-quântica: transição pode levar até 10 anos e desafia setores
+  estratégicos; criptomoedas desabam após apelo dos EUA por criptografia
+  avançada; Bitcoin e outras criptos correm para reforçar segurança contra a
+  ameaça quântica.
+- ByteDance enfrenta obstáculos para instalar data center no Brasil após
+  restrições dos EUA; EUA dificultam data center no Ceará.
+- Câmara aprovou PL para regular a concorrência de big techs (texto ainda vai
+  ao Senado).
+- Meta: agente de IA "Muse" chega ao Brasil; empresa deve fechar acordo para
+  alugar chips de IA de joint venture do Google com a Blackstone.
+- Samsung prepara apresentação de seu 1º robô humanoide na CES, em janeiro.
+- CMN proíbe derivativos ligados a eventos, levantando debate sobre a
+  criptoeconomia no Brasil.
 
+7. INTERNACIONAL E GEOPOLÍTICA
+--------------------------------------------------------------------------------
+- Lula, em cúpula do Mercosul, disse que o Brasil pode fazer acordos fora do
+  bloco (em indireta à Argentina) e ameaçou aumentar o controle alfandegário;
+  também se reuniu com o novo presidente paraguaio e tratou de Itaipu.
+- Trump disse gostar de Lula, mas voltou a questionar a justiça das eleições
+  brasileiras.
+- Oriente Médio: força de paz apoiada pelos EUA entrará em Gaza em até 60 dias,
+  segundo comandante; nova onda de tensão freia a queda do petróleo.
+- Petróleo dispara com ameaças de ataques no Oriente Médio, apesar de alertas
+  sobre excesso de oferta.
+- Ata do Fed mostra que quase todos os diretores preveem mais altas de juros
+  nos EUA.
+- Mercado de trabalho dos EUA perdeu 6 mil vagas em novembro; desemprego caiu
+  a 4%.
 
-AGENDA E RISCOS (04/12 e próximos dias)
----------------------------------------
-- 04/12 (sex) 10h30: payroll de novembro nos EUA (consenso ~+90 mil vagas; desemprego
-  4,1%; salário +0,3% m/m e +3,0% a/a). 12h00: confiança do consumidor de Michigan
-  (prévia de dezembro; consenso 53,0). 15h00: balança comercial de novembro no Brasil
-  (projeção de superávit entre US$ 8,6 bi e US$ 8,7 bi). 10h00: Cúpula do Mercosul no
-  Uruguai, com participação de Lula.
-- 08-09/12: reunião do Copom (Selic esperada em 13,75%) e decisão do Fed (alta de 25
-  pontos-base praticamente precificada; mercado vê mais de 70% de chance de novo aperto
-  em janeiro).
-- Fiscal: detalhes da segunda etapa do pacote, tramitação da PEC e possível anúncio até
-  07/12; risco de desidratação e efeito nos juros longos e no câmbio.
-- Externo: payroll e Fed, Treasuries acima de 5%, dólar forte (DXY acima de 105),
-  petróleo/Oriente Médio, notícias de tecnologia/IA (relatos sobre a OpenAI) e
-  volatilidade elevada (VIX ~21).
-- Proventos: BMGB4 (pagamento em 04/12); ISAE4 e PETR4 (data-ex em 07/12).
-- Calendário B3: sem negociação em 24 e 31/12; retomada em 04/01/2027.
+8. AGRO
+--------------------------------------------------------------------------------
+- Nova tarifa dos EUA sobre o açúcar brasileiro ameaça elevar preços
+  internacionais.
+- Citi prevê forte queda no preço do café com aumento da oferta do Brasil e do
+  Vietnã.
+- Preços do whey despencam com o avanço de alternativas proteicas à base de
+  leite (44% abaixo da máxima histórica).
+- Tereos enxuga trading na Europa e transfere atividades ao Brasil.
+- Governo e produtores acusam Macron de desinformação ao chamar a carne
+  brasileira de "dopada".
+- Amaggi adota biodiesel no transporte de soja pela Amazônia para reduzir
+  custos; Kepler Weber processa 70% mais aço e vê demanda por armazenagem em
+  alta.
 
+9. DESTAQUES DE COMPORTAMENTO E ESTILO DE VIDA (contexto de riqueza)
+--------------------------------------------------------------------------------
+- Warren Buffett morre aos 96 anos; fortuna de mais de US$ 150 bilhões ficará
+  com os três filhos. Lições sobre juros compostos, foco e humildade dominam as
+  colunas de investimento.
+- Fundador da Zara (Amancio Ortega) supera Bernard Arnault (LVMH) no ranking de
+  bilionários.
+- Bombardier Global 8000 bate recorde de velocidade civil mais alta desde o
+  Concorde (Mach 0,95).
+- Classe média sobe a 42,8% na América Latina; Noruega lidera ranking de
+  melhores países para se aposentar (Brasil é o 41º).
 
-FONTES (03 e 04/12/2026)
-------------------------
-- Agência Brasil: "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal" (03/12)
-  https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal
-- G1: "Dólar tem 4ª alta seguida e fecha a R$ 5,68, à espera de mais medidas de ajuste" (03/12)
-  https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml
-- UOL/Estadão: "Fechamento do mercado financeiro" (03/12)
-  https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/03/fechamento-do-mercado-financeiro.htm
-- Estadão/E-Investidor: "Ibovespa hoje (4/12): payroll dos EUA e risco fiscal no radar" (04/12)
-  https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-risco-fiscal-no-governo-lula-e-dados-de-emprego-nos-eua-pressionam-juros/
-- Estadão: "Dow Jones hoje: Nasdaq lidera queda dos futuros de NY após relatos sobre a OpenAI" (04/12)
-  https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-nasdaq-lidera-queda-dos-futuros-de-ny-apos-relatos-sobre-a-openai/
-- InfoMoney: "Payroll, balança comercial, pacote fiscal e outros destaques desta sexta-feira" (04/12)
-  https://www.infomoney.com.br/mercados/payroll-balanca-comercial-pacote-fiscal-agenda-04122026/
-- Exame: "Payroll, PEC dos gastos e balança comercial: o que move o mercado" (04/12)
-  https://exame.com/invest/mercados/ibovespa-hoje-04-12-2026/
-- BDM/Bom Dia Mercado: "Payroll amplia suspense em dia de novo pacote fiscal" (04/12)
-  https://www.bomdiamercado.com.br/morning-call/bdm-payroll-amplia-suspense-em-dia-de-novo-pacote-fiscal/
-- Money Times: "Tempo real: Ibovespa fica à mercê de Wall Street com payroll" (04/12)
-  https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/
-- ADVFN: "Farol econômico: agenda dos indicadores ... sexta-feira (04/12/2026)"
-  https://br.advfn.com/jornal/2026/12/farol-economico-agenda-dos-indicadores-que-movimentam-as-bolsas-nesta-sexta-feira-04-12-2026
-- Valor/Valor Investe: "Vibra, Magalu, Suzano e mais: veja os destaques das empresas" (03/12)
-  https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/03/vibra-vbbr3-magalu-mglu3-suzano-suzb3-e-mais-veja-os-destaques-das-empresas.ghtml
-- Valor: "Não estamos trabalhando em nenhum IPO, diz CEO da Vale" (01/12)
-  https://valor.globo.com/empresas/noticia/2026/12/01/nao-estamos-trabalhando-em-nenhum-ipo-diz-ceo-da-vale.ghtml
-- Fundamentus: fatos relevantes de Cemig e ISA Energia (02 e 03/12)
-  https://www.fundamentus.com.br/fr.php
-- B3/Meus Dividendos: agenda de proventos de dezembro de 2026
-  https://www.meusdividendos.com/
-- Yahoo Finance: cotações de índices, câmbio, commodities e ações (consulta em 04/12/2026, 09:28 UTC)
-- OpLab/B3: referência intradiária de 03/12/2026
-
-Observação: resumo informativo, não recomendação de investimento. Dados de mercado são da
-pré-abertura e podem mudar até o fechamento; confirmar em fontes oficiais antes de operar.
+================================================================================
+SÍNTESE DO DIA
+--------------------------------------------------------------------------------
+O mercado brasileiro vive um compasso de espera pelo pacote fiscal de ~R$ 70
+bilhões e pela PEC que dará o tom do governo Lula 4 sob Trabuco na Fazenda. O
+Ibovespa opera em leve alta e o dólar recua, mas o cenário externo pesa: Nvidia
+e ações de IA caem com a audiência de Jensen Huang e o temor sobre a receita da
+OpenAI, arrastando Nasdaq e Bitcoin (perto de US$ 50 mil). No radar doméstico,
+o caso Master/FGC (afastamento de Daniel Lima) e a liquidação do conglomerado
+BMP pelo BC dominam a pauta financeira. Na economia real, PIB -0,4% no 3º
+trimestre e pobreza no menor nível desde 2012. Reforma tributária, escala 5x2 e
+IR sobre dividendos seguem como temas de impacto direto no bolso do investidor.
+================================================================================
