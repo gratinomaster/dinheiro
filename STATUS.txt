@@ -1,0 +1,19 @@
+STATUS DO REPOSITÓRIO
+Data/hora da verificação: 2026-12-05 23:31:49 UTC
+
+Saudação recebida: "Oi, tudo bem?" — solicitação executada.
+
+Conteúdo verificado (raiz):
+- BESST.txt: ranking setorial de ações (B3), atualização 05/12/2026.
+- CASAS.txt: recomendações consolidadas de 10 casas (04/12/2026).
+- EXCLUIDOS.txt: verificação de OPA/RJ/falência; sem exclusões (04/12/2026).
+- INVEST.txt: resumo consolidado de notícias de mercado (04/12/2026).
+- dolar.txt: fechamento do dólar/PTAX/euro/Ibovespa (04/12/2026).
+- hoje.txt: recomendação objetiva de compra, perfil conservador (04/12/2026).
+- b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (3 abas).
+- .github/workflows/: automações (besst, casas, dolar, removefalencia, tabelarun, updateall, blank).
+
+Ações realizadas nesta execução:
+- Repositório analisado.
+- Nenhum arquivo existente modificado.
+- STATUS.txt criado na raiz.
