@@ -1,19 +1,20 @@
 RELATÓRIO COMPARATIVO FUNDAMENTALISTA — BESST
 =============================================
-Data de geração: 04/12/2026
-Fontes: INVEST.txt (contexto de mercado de 03-04/12/2026) e
+Data de geração: 05/12/2026
+Data-base dos dados: 04/12/2026
+Fontes: INVEST.txt (contexto de mercado de 04/12/2026) e
 b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3; fundamentos e proventos
-com base na planilha Fundamentus incorporada ao arquivo B3).
+com base no Fundamentus incorporado ao arquivo B3).
 
-METODOLOGIA
------------
+METODOLOGIA E CLASSIFICAÇÃO SETORIAL
+------------------------------------
 - Universo: ações e units (Tipo=stock/unit). Foram excluídas duplicidades
   fracionárias com sufixo "F", BDRs, FIIs, ETFs e ativos sem fundamentos.
-- Classificação setorial usada:
+- Classificação usada, a partir das colunas Setor/Subsetor da planilha:
   * Bancos: Setor Finance, subsetores "Bancos" e "Bancos Diversificados" (20 ativos).
   * Energia: subsetor "Energia Elétrica" (27 ativos, incluindo TAEE11/TAEE3) +
-    Setor Energy Minerals com fundamentos, petróleo e gás (6 empresas únicas:
-    PETR4, PETR3, PRIO3, BRAV3, RECV3 e AZTE3) = 33 ativos analisados.
+    Setor Energy Minerals com fundamentos, isto é, petróleo e gás (6 empresas
+    únicas: PETR4, PETR3, PRIO3, BRAV3, RECV3 e AZTE3) = 33 ativos analisados.
   * Saneamento: Setor Utilities/Subsetor "Água e Saneamento" (4 ativos).
   * Seguros: Setor Finance, subsetores "Seguradoras", "Resseguradoras" e
     "Corretoras de Seguros e Resseguros" (5 ativos).
@@ -34,18 +35,18 @@ METODOLOGIA
 Comparativo (principais ativos):
 | Ticker | Empresa                         | P/L   | P/VP | DY %  | ROE % | LPA R$  | Prov.12m R$ |
 |--------|---------------------------------|-------|------|-------|-------|---------|-------------|
-| ITUB4  | Itaú Unibanco Holding           | 10.02 | 2.65 | 7.49  | 22.45 | 4.2188  | 3.1657      |
-| ITUB3  | Itaú Unibanco Holding ON        | 10.94 | 2.79 | 6.85  | 22.45 | 4.2235  | 3.1657      |
-| BBDC4  | Banco Bradesco PN               | 6.64  | 1.21 | 8.67  | 14.13 | 2.1878  | 1.2585      |
-| BBDC3  | Banco Bradesco ON               | 6.13  | 1.10 | 8.51  | 14.13 | 2.1921  | 1.1433      |
-| BBAS3  | Banco do Brasil                 | 5.92  | 0.65 | 4.52  | 7.99  | 2.5508  | 0.6824      |
-| BPAC11 | BTG Pactual (Unit)              | 11.31 | 3.81 | 2.63  | 22.88 | 4.7726  | 1.4201      |
-| ABCB4  | Banco ABC Brasil                | 6.02  | 1.00 | 11.44 | 14.05 | 3.9208  | 2.7000      |
-| BAZA3  | Banco da Amazônia               | 4.25  | 0.57 | 17.24 | 12.14 | 15.3768 | 11.2673     |
-| BMGB4  | Banco BMG                       | 5.34  | 0.88 | 10.46 | 14.47 | 0.9792  | 0.5470      |
-| BMEB3  | Banco Mercantil do Brasil       | 7.22  | 1.90 | 6.60  | 26.21 | 6.7032  | 3.1954      |
-| BRBI11 | BRBI BR Partners (Unit)         | 6.82  | 1.89 | 13.27 | 19.70 | 1.5240  | 1.3800      |
-| PINE3  | Banco Pine                      | 4.55  | 1.52 | 0.00  | 33.43 | 2.3776  | 0.0000      |
+| ITUB4  | Itaú Unibanco Holding           | 10,02 | 2,65 | 7,49  | 22,45 | 4,22    | 3,17        |
+| ITUB3  | Itaú Unibanco Holding ON        | 10,94 | 2,79 | 6,85  | 22,45 | 4,22    | 3,17        |
+| BBDC4  | Banco Bradesco PN               | 6,64  | 1,21 | 8,67  | 14,13 | 2,19    | 1,26        |
+| BBDC3  | Banco Bradesco ON               | 6,13  | 1,10 | 8,51  | 14,13 | 2,19    | 1,14        |
+| BBAS3  | Banco do Brasil                 | 5,92  | 0,65 | 4,52  | 7,99  | 2,55    | 0,68        |
+| BPAC11 | BTG Pactual (Unit)              | 11,31 | 3,81 | 2,63  | 22,88 | 4,77    | 1,42        |
+| ABCB4  | Banco ABC Brasil                | 6,02  | 1,00 | 11,44 | 14,05 | 3,92    | 2,70        |
+| BAZA3  | Banco da Amazônia               | 4,25  | 0,57 | 17,24 | 12,14 | 15,38   | 11,27       |
+| BMGB4  | Banco BMG                       | 5,34  | 0,88 | 10,46 | 14,47 | 0,98    | 0,55        |
+| BMEB3  | Banco Mercantil do Brasil       | 7,22  | 1,90 | 6,60  | 26,21 | 6,70    | 3,20        |
+| BRBI11 | BRBI BR Partners (Unit)         | 6,82  | 1,89 | 13,27 | 19,70 | 1,52    | 1,38        |
+| PINE3  | Banco Pine                      | 4,55  | 1,52 | 0,00  | 33,43 | 2,38    | 0,00        |
 
 Melhor ativo: **ITUB4 (Itaú Unibanco)**
 Justificativa: é o banco de maior escala com a melhor combinação de qualidade e
@@ -56,6 +57,10 @@ blue chips do setor (R$ 3,17). BBDC4 tem DY maior (8,67%), porém ROE bem menor
 ABCB4 exibem DY elevado, mas são menores em liquidez/escala e mais sujeitos a
 oscilações específicas. BMEB3 e PINE3 têm ROE alto, mas baixa liquidez e/ou
 P/VP elevado; PINE3 não distribuiu proventos nos 12m.
+Complementos: BNBR3 tem P/L baixo (3,72) e ROE de 16,40%, porém volume nulo na
+base; BSLI3 tem P/L de 1,36, mas não pagou proventos e também tem volume nulo;
+BRSR3 (P/L 4,52, DY 8,94%) e BEES3 (ROE 17,80%, DY 9,08%) são pequenos e menos
+líquidos; BPAC3 repete a qualidade do BTG, com DY menor que o da unit BPAC11.
 
 2) ENERGIA
 ----------
@@ -64,16 +69,16 @@ gás (Energy Minerals), refletindo a categoria "Energia" de forma ampla.
 Comparativo (seleção representativa):
 | Ticker | Empresa                         | P/L    | P/VP | DY %  | ROE % | LPA R$  | Prov.12m R$ |
 |--------|---------------------------------|--------|------|-------|-------|---------|-------------|
-| PETR4  | Petrobras PN                    | 4.47   | 1.38 | 7.99  | 27.73 | 10.1282 | 3.6186      |
-| PETR3  | Petrobras ON                    | 5.13   | 1.55 | 6.98  | 27.73 | 10.1104 | 3.6186      |
-| CPFE3  | CPFL Energia                    | 8.45   | 2.55 | 8.49  | 26.43 | 5.2038  | 3.7315      |
-| CMIG4  | Cemig PN                        | 6.99   | 1.25 | 9.26  | 15.75 | 1.5780  | 1.0211      |
-| ISAE4  | ISA Energia Brasil              | 6.65   | 0.93 | 7.66  | 12.71 | 4.0070  | 2.0397      |
-| TAEE11 | Taesa (Unit)                    | 8.98   | 2.01 | 7.14  | 20.14 | 4.6886  | 3.0066      |
-| EGIE3  | Engie Brasil                    | 9.64   | 2.54 | 4.27  | 26.37 | 2.7223  | 1.1200      |
-| EQPA3  | Equatorial Pará                 | 6.76   | 2.27 | 11.22 | 29.89 | 0.7214  | 0.5473      |
-| CEEB3  | Coelba                          | 7.89   | 1.49 | 12.94 | 17.94 | 5.6901  | 5.8110      |
-| CLSC3  | Celesc                          | 6.94   | 1.65 | 7.10  | 20.70 | 22.6812 | 11.1780     |
+| PETR4  | Petrobras PN                    | 4,47   | 1,38 | 7,99  | 27,73 | 10,13   | 3,62        |
+| PETR3  | Petrobras ON                    | 5,13   | 1,55 | 6,98  | 27,73 | 10,11   | 3,62        |
+| CPFE3  | CPFL Energia                    | 8,45   | 2,55 | 8,49  | 26,43 | 5,20    | 3,73        |
+| CMIG4  | Cemig PN                        | 6,99   | 1,25 | 9,26  | 15,75 | 1,58    | 1,02        |
+| ISAE4  | ISA Energia Brasil              | 6,65   | 0,93 | 7,66  | 12,71 | 4,01    | 2,04        |
+| TAEE11 | Taesa (Unit)                    | 8,98   | 2,01 | 7,14  | 20,14 | 4,69    | 3,01        |
+| EGIE3  | Engie Brasil                    | 9,64   | 2,54 | 4,27  | 26,37 | 2,72    | 1,12        |
+| EQPA3  | Equatorial Pará                 | 6,76   | 2,27 | 11,22 | 29,89 | 0,72    | 0,55        |
+| CEEB3  | Coelba                          | 7,89   | 1,49 | 12,94 | 17,94 | 5,69    | 5,81        |
+| CLSC3  | Celesc                          | 6,94   | 1,65 | 7,10  | 20,70 | 22,68   | 11,18       |
 
 Melhor ativo (visão ampla): **PETR4 (Petrobras PN)**
 Justificativa: melhor equilíbrio amplo do setor — P/L muito baixo (4,47), ROE
@@ -84,16 +89,19 @@ do petróleo (cenário externo volátil no INVEST.txt). Entre as elétricas, CPF
 alternativas mais equilibradas; EQPA3 e CEEB3 têm DY elevado, mas menor liquidez
 e perfil regional. Se a categoria for restrita a elétricas, CPFE3 seria a escolha
 principal, com CMIG4 como opção defensiva.
+Complementos: EQTL3 (P/L 44,79, ROE 3,67%) e ENEV3 (P/L 54,19, ROE 4,73%) estão
+caras para o retorno atual; AURE3 e RNEW3 apresentam prejuízo; LIGT3 tem ROE alto
+(25,94%), mas não distribuiu proventos nos 12m e tem risco/volatilidade maiores.
 
 3) SANEAMENTO
 -------------
 Comparativo (todos os ativos do subsetor na planilha):
 | Ticker | Empresa                         | P/L    | P/VP | DY %  | ROE % | LPA R$  | Prov.12m R$ |
 |--------|---------------------------------|--------|------|-------|-------|---------|-------------|
-| SBSP3  | Sabesp                          | 11.96  | 2.74 | 12.73 | 17.80 | 2.2762  | 3.4639      |
-| CSMG3  | Copasa                          | 16.08  | 2.93 | 3.61  | 14.60 | 3.4294  | 1.9933      |
-| SAPR3  | Sanepar                         | 21.71  | 0.98 | 1.52  | 3.76  | 0.3095  | 0.1023      |
-| ORVR3  | Orizon                          | 205.97 | 2.75 | 0.00  | 1.04  | 0.0922  | 0.0000      |
+| SBSP3  | Sabesp                          | 11,96  | 2,74 | 12,73 | 17,80 | 2,28    | 3,46        |
+| CSMG3  | Copasa                          | 16,08  | 2,93 | 3,61  | 14,60 | 3,43    | 1,99        |
+| SAPR3  | Sanepar                         | 21,71  | 0,98 | 1,52  | 3,76  | 0,31    | 0,10        |
+| ORVR3  | Orizon                          | 205,97 | 2,75 | 0,00  | 1,04  | 0,09    | n/d         |
 
 Melhor ativo: **SBSP3 (Sabesp)**
 Justificativa: domina o subsetor em retorno ao acionista (DY 12,73% e proventos
@@ -107,11 +115,11 @@ proventos, sendo outlier.
 Comparativo (todos os ativos do subsetor na planilha):
 | Ticker | Empresa                         | P/L    | P/VP | DY %  | ROE % | LPA R$  | Prov.12m R$ |
 |--------|---------------------------------|--------|------|-------|-------|---------|-------------|
-| BBSE3  | BB Seguridade                   | 7.99   | 6.77 | 12.14 | 84.38 | 4.6738  | 4.5333      |
-| PSSA3  | Porto Seguro                    | 8.38   | 2.11 | 6.46  | 22.84 | 5.5392  | 2.9995      |
-| CXSE3  | Caixa Seguridade                | 14.53  | 4.93 | 6.32  | 32.79 | 1.4697  | 1.3500      |
-| WIZC3  | Wiz Co                          | 4.96   | 1.33 | 9.90  | 26.78 | 1.2799  | 0.6287      |
-| IRBR3  | IRB Brasil Re                   | -33.66 | 1.09 | 2.58  | -2.76 | -1.7923 | 1.5552      |
+| BBSE3  | BB Seguridade                   | 7,99   | 6,77 | 12,14 | 84,38 | 4,67    | 4,53        |
+| PSSA3  | Porto Seguro                    | 8,38   | 2,11 | 6,46  | 22,84 | 5,54    | 3,00        |
+| CXSE3  | Caixa Seguridade                | 14,53  | 4,93 | 6,32  | 32,79 | 1,47    | 1,35        |
+| WIZC3  | Wiz Co                          | 4,96   | 1,33 | 9,90  | 26,78 | 1,28    | 0,63        |
+| IRBR3  | IRB Brasil Re                   | -33,66 | 1,09 | 2,58  | -2,76 | -1,79   | 1,56        |
 
 Melhor ativo: **BBSE3 (BB Seguridade)**
 Justificativa: destaque absoluto em rentabilidade e distribuição — ROE de 84,38%,
@@ -127,10 +135,10 @@ elevado; IRBR3 tem prejuízo (P/L negativo) e ROE negativo.
 Comparativo (todos os ativos do subsetor na planilha):
 | Ticker | Empresa                         | P/L     | P/VP | DY %  | ROE % | LPA R$  | Prov.12m R$ |
 |--------|---------------------------------|---------|------|-------|-------|---------|-------------|
-| VIVT3  | Telefônica Brasil (Vivo)        | 16.58   | 1.66 | 7.48  | 10.05 | 2.0528  | 2.5469      |
-| TIMS3  | TIM S.A.                        | 3780.70 | 2.19 | 6.83  | 0.05  | 0.0057  | 1.4714      |
-| BRST3  | Brisanet                        | 19.84   | 0.75 | 1.51  | 3.77  | 0.1371  | 0.0411      |
-| TELB3  | Telebras                        | 8.26    | 1.36 | 0.00  | 8.14  | 1.3489  | 0.0000      |
+| VIVT3  | Telefônica Brasil (Vivo)        | 16,58   | 1,66 | 7,48  | 10,05 | 2,05    | 2,55        |
+| TIMS3  | TIM S.A.                        | 3780,70 | 2,19 | 6,83  | 0,05  | 0,01    | 1,47        |
+| BRST3  | Brisanet                        | 19,84   | 0,75 | 1,51  | 3,77  | 0,14    | 0,04        |
+| TELB3  | Telebras                        | 8,26    | 1,36 | 0,00  | 8,14  | 1,35    | 0,00        |
 
 Melhor ativo: **VIVT3 (Telefônica Brasil/Vivo)**
 Justificativa: melhor perfil fundamental entre os pares — DY mais alto (7,48%),
