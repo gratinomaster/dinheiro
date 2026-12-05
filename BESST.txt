@@ -1,77 +1,140 @@
 BESST — MELHORES ATIVOS POR SETOR (B3)
 ======================================
-Data-base dos fundamentos: 03/12/2026 (pré-abertura 04/12/2026, BRT)
+Data da análise: 05/12/2026
+Data-base dos fundamentos: atualização de 05/12/2026 (sábado, sem pregão).
+Última cotação disponível: fechamento de 04/12/2026.
+Fundamentos (P/L, P/VP, DY, ROE, LPA) e proventos: base Fundamentus preservada
+(19/10/2026), conforme aba "Resumo" da planilha.
 Fontes processadas:
 - INVEST.txt (resumo macro/notícias consolidado em 04/12/2026)
-- b3_completo_fundamentos.xlsx (aba "Cotacoes_Atuais_B3"; 670 ações)
+- b3_completo_fundamentos.xlsx (aba "Cotacoes_Atuais_B3"; 670 ações "stock")
 
 Metodologia (resumo):
-- Universo: ações (Tipo=stock) classificadas por "Subsetor" do XLSX.
-- Categorias pedidas: Bancos, Energia, Saneamento, Seguros, Telecomunicações.
-- Métricas comparadas: P/L, P/VP, Dividend Yield (%) e ROE (%). (Margens líquidas/operacionais não constam na planilha.)
-- Filtro de comparabilidade: P/L e ROE > 0, P/L <= 40, liquidez/porte mínimos (Volume >= 500 mil ou market cap relevante) para evitar distorções de iliquidez/outlier.
-- Critério de seleção ("melhor"): equilíbrio entre retorno ao acionista e qualidade (DY e ROE maiores) com valuation razoável (P/L e P/VP menores), por ranking normalizado dentro do setor.
+- Universo: ações (Tipo=stock) classificadas pelo campo "Subsetor" do XLSX.
+- Categorias e mapeamento:
+  Bancos = Bancos + Bancos Diversificados
+  Energia = Energia Elétrica + Gás
+  Saneamento = Água e Saneamento (inclui SAPR11, unit da Sanepar, cujo
+  Subsetor está vazio na planilha e foi identificado pelo nome)
+  Seguros = Seguradoras + Corretoras de Seguros e Resseguros + Resseguradoras
+  Telecomunicações = Telecomunicações
+- Métricas comparadas: P/L, P/VP, Dividend Yield (%) e ROE (%). Margens
+  líquida/operacional não constam na planilha (n/d), portanto não entraram no
+  ranking.
+- Filtro de comparabilidade: P/L > 0 e <= 40; ROE > 0; liquidez mínima de
+  500 mil ações/dia e market cap >= R$ 5 bi, para reduzir distorções de baixa
+  liquidez, free float e outliers.
+- Critério de seleção ("melhor"): ranking normalizado (percentis) dentro de
+  cada setor, com pesos 30% DY, 30% ROE, 25% P/L e 15% P/VP. Prioriza retorno
+  ao acionista e qualidade, exigindo valuation razoável. Alternativas de menor
+  porte/liquidez são citadas, mas não entram no ranking principal.
 
 1) COMPARATIVO POR SETOR (principais candidatos líquidos)
 ---------------------------------------------------------
 
-BANCOS (Subsetor: Bancos/Bancos Diversificados)
+BANCOS (Subsetor: Bancos / Bancos Diversificados)
 Ticker  Nome                          P/L    P/VP   DY%    ROE%   Vol(mil)   MktCap(R$ bi)
-ABCB4   Banco ABC Brasil               6,02   1,00  11,44  14,05     501        6,4
-BMGB4   Banco BMG                      5,34   0,88  10,46  14,47   4.097        3,2
-BBDC4   Bradesco (PN)                  6,64   1,21   8,67  14,13  50.436      162,5
-ITUB4   Itaú Unibanco (PN)            10,02   2,65   7,49  22,45  26.108      448,0
-BBAS3   Banco do Brasil                5,92   0,65   4,52   7,99  40.404       89,2
-BPAC11  BTG Pactual (Unit)            11,31   3,81   2,63  22,88  13.932      195,6
->> MELHOR DO SETOR: ABCB4 (Banco ABC)
-   Justificativa: melhor combinação entre DY elevado (11,44%), ROE sólido (14,05%) e múltiplos baixos (P/L 6,02; P/VP 1,00). BMGB4 é alternativa muito próxima (mais barato em múltiplos, menor porte). Entre os grandes, Itaú tem maior qualidade (ROE 22,45%) mas valuation/prêmio maior; Bradesco equilibra preço e DY.
+ABCB4   Banco ABC Brasil               6,02   1,00  11,44  14,05      501,4        6,4
+BBDC4   Bradesco (PN)                  6,64   1,21   8,67  14,13   50.435,7      162,5
+BBDC3   Bradesco (ON)                  6,13   1,10   8,51  14,13    9.395,2      149,1
+ITUB4   Itaú Unibanco (PN)            10,02   2,65   7,49  22,45   26.107,5      448,0
+BBAS3   Banco do Brasil                5,92   0,65   4,52   7,99   40.403,7       89,2
+BPAC11  BTG Pactual (Unit)            11,31   3,81   2,63  22,88   13.932,1      195,6
+>> MELHOR DO SETOR: ABCB4 (Banco ABC Brasil)
+   Justificativa: melhor combinação entre DY elevado (11,44%), ROE sólido
+   (14,05%), múltiplos baixos (P/L 6,02; P/VP 1,00) e porte mínimo adequado.
+   Alternativas: BMGB4 (P/L 5,34; P/VP 0,88; DY 10,46%; ROE 14,47%; volume
+   4,1 mi; market cap R$ 3,2 bi) tem múltiplos menores e mais liquidez, mas
+   porte inferior; BRBI11 (P/L 6,82; DY 13,27%; ROE 19,70%) tem DY/ROE altos,
+   porém liquidez de 403,5 mil e market cap não informado. Entre os grandes,
+   ITUB4 tem o maior ROE (22,45%), mas prêmio de valuation; BBDC4/BBDC3
+   equilibram preço e DY.
 
 ENERGIA (Subsetor: Energia Elétrica / Gás)
 Ticker  Nome                          P/L    P/VP   DY%    ROE%   Vol(mil)   MktCap(R$ bi)
-CPFE3   CPFL Energia                   8,45   2,55   8,49  26,43   1.022       49,8
-CMIG4   Cemig (PN)                     6,99   1,25   9,26  15,75  14.772       31,9
-TAEE11  Taesa (Unit)                   8,98   2,01   7,14  20,14   2.047       41,0
-ISAE4   ISA Energia (PN)               6,65   0,93   7,66  12,71  15.372       18,8
-EGIE3   Engie Brasil                   9,64   2,54   4,27  26,37   3.025       36,8
-EQTL3   Equatorial                    44,79   2,32   4,61   3,67  11.585       46,6  (caro/ROE baixo)
+CPFE3   CPFL Energia                   8,45   2,55   8,49  26,43    1.021,6       49,8
+CMIG4   Cemig (PN)                     6,99   1,25   9,26  15,75   14.771,7       31,9
+TAEE11  Taesa (Unit)                   8,98   2,01   7,14  20,14    2.047,1       41,0
+ISAE4   ISA Energia (PN)               6,65   0,93   7,66  12,71   15.372,0       18,8
+EGIE3   Engie Brasil                   9,64   2,54   4,27  26,37    3.024,5       36,8
+CPLE3   Copel                          14,75   1,92   6,91  12,99    9.337,3       46,2
+PASS3   Compass Gás e Energia         14,02   3,67   5,67  19,06    1.342,9       16,9
+EQTL3   Equatorial                    44,79   2,32   4,61   3,67   11.585,2       46,6  (excluída: P/L > 40 e ROE baixo)
 >> MELHOR DO SETOR: CPFE3 (CPFL Energia)
-   Justificativa: melhor equilíbrio do grupo líquido entre qualidade (ROE 26,43%, alto no setor), DY consistente (8,49%) e P/L moderado (8,45). CMIG4 se destaca em DY/valuation (P/L 6,99; DY 9,26%) com boa liquidez; TAEE11 é a referência defensiva de transmissão (DY/ROE sólidos).
+   Justificativa: melhor equilíbrio entre qualidade e retorno — ROE de 26,43%
+   (alto no setor), DY de 8,49% e P/L moderado (8,45). CMIG4 é a alternativa
+   mais barata (P/L 6,99; P/VP 1,25) e com DY ligeiramente maior (9,26%), mas
+   ROE menor (15,75%); TAEE11 é a referência defensiva de transmissão. CEEB3
+   (DY 12,94%; ROE 17,94%) e EQPA3 (DY 11,22%; ROE 29,89%) exibem métricas
+   atrativas, porém têm baixíssima liquidez/free float e foram excluídas.
 
 SANEAMENTO (Subsetor: Água e Saneamento)
 Ticker  Nome                          P/L    P/VP   DY%    ROE%   Vol(mil)   MktCap(R$ bi)
-SBSP3   Sabesp                        11,96   2,74  12,73  17,80  13.219      101,3
-CSMG3   Copasa                        16,08   2,93   3,61  14,60   6.311       24,3
-SAPR11  Sanepar (Unit)                21,04   0,92   1,74   3,76   3.806       11,8
-ORVR3   Orizon                        205,97  2,75   0,00   1,04   1.972       10,6  (outlier)
+SBSP3   Sabesp                        11,96   2,74  12,73  17,80   13.219,4      101,3
+CSMG3   Copasa                        16,08   2,93   3,61  14,60    6.311,4       24,3
+SAPR11  Sanepar (Unit)                21,04   0,92   1,74   3,76    3.805,7       10,6  (Subsetor vazio no XLSX)
+SAPR3   Sanepar (ON)                  21,71   0,98   1,52   3,76      215,0       11,8
+ORVR3   Orizon                       205,97   2,75   0,00   1,04    1.971,6       10,6  (excluída: P/L 205,97 e DY zero)
 >> MELHOR DO SETOR: SBSP3 (Sabesp)
-   Justificativa: liderança clara — maior DY (12,73%), maior ROE (17,80%) e P/L mais baixo entre as comparáveis (11,96), além de maior liquidez/porte. Demais pares têm DY/ROE bem inferiores.
+   Justificativa: liderança clara — maior DY (12,73%), maior ROE (17,80%) e
+   P/L mais baixo entre as comparáveis (11,96), além da maior liquidez e do
+   maior porte. Copasa e Sanepar têm DY/ROE bem inferiores.
 
-SEGUROS (Subsetor: Seguradoras / Corretoras de Seguros)
+SEGUROS (Subsetor: Seguradoras / Corretoras de Seguros e Resseguros / Resseguradoras)
 Ticker  Nome                          P/L    P/VP   DY%    ROE%   Vol(mil)   MktCap(R$ bi)
-BBSE3   BB Seguridade                  7,99   6,77  12,14  84,38   4.824       69,6
-PSSA3   Porto Seguro                   8,38   2,11   6,46  22,84   1.983       27,4
-CXSE3   Caixa Seguridade              14,53   4,93   6,32  32,79   8.699       56,4
-WIZC3   Wiz Co                         4,96   1,33   9,90  26,78   1.227        1,1  (menor porte)
+BBSE3   BB Seguridade                  7,99   6,77  12,14  84,38    4.823,7       69,6
+PSSA3   Porto Seguro                   8,38   2,11   6,46  22,84    1.982,8       27,4
+CXSE3   Caixa Seguridade              14,53   4,93   6,32  32,79    8.698,7       56,4
+WIZC3   Wiz Co                         4,96   1,33   9,90  26,78    1.227,3        1,1  (menor porte)
+IRBR3   IRB Brasil Resseguros        -33,66   1,09   2,58  -2,76      731,4        5,1  (excluída: prejuízo/ROE negativo)
 >> MELHOR DO SETOR: BBSE3 (BB Seguridade)
-   Justificativa: destaque absoluto em rentabilidade e retorno (ROE 84,38%; DY 12,14%) com P/L atrativo (7,99). O P/VP elevado (6,77) reflete o modelo asset-light/alta rentabilidade. PSSA3 é a mais "barata" em P/VP (2,11) com bom ROE; WIZC3 tem múltiplos baixos mas porte/liquidez menores.
+   Justificativa: destaque absoluto em rentabilidade e retorno — ROE de 84,38%
+   e DY de 12,14% com P/L atrativo (7,99). O P/VP elevado (6,77) reflete o
+   modelo asset-light de alta rentabilidade. PSSA3 é a mais barata em P/VP
+   (2,11) com bom ROE; WIZC3 tem múltiplos baixos, mas porte/liquidez menores.
 
 TELECOMUNICAÇÕES (Subsetor: Telecomunicações)
 Ticker  Nome                          P/L    P/VP   DY%    ROE%   Vol(mil)   MktCap(R$ bi)
-VIVT3   Telefônica Brasil (Vivo)      16,58   1,66   7,48  10,05   4.541      111,1
-TIMS3   TIM                            3.780,7 2,19   6,83   0,05   6.260       52,2  (P/L anômalo)
-BRST3   Brisanet                      19,84   0,75   1,51   3,77     248        1,1
-TELB3   Telebras                       8,26   1,36   0,00   8,14       0        1,1  (ilíquida)
+VIVT3   Telefônica Brasil (Vivo)      16,58   1,66   7,48  10,05    4.540,9      111,1
+TIMS3   TIM                        3.780,70   2,19   6,83   0,05    6.260,3       52,2  (excluída: P/L anômalo)
+BRST3   Brisanet                      19,84   0,75   1,51   3,77      247,7        1,1  (baixa liquidez/porte)
+TELB3   Telebras                       8,26   1,36   0,00   8,14        0,4        1,1  (ilíquida; DY zero)
 >> MELHOR DO SETOR: VIVT3 (Telefônica Brasil/Vivo)
-   Justificativa: único grande do setor com métricas consistentes (DY 7,48%, ROE 10,05%, P/VP 1,66) e boa liquidez. TIMS3 tem DY parecido mas P/L/ROE claramente distorcidos nos dados (outlier), o que inviabiliza comparação direta; BRST3/TELB3 têm porte e fundamentos inferiores.
+   Justificativa: único grande do setor com métricas consistentes (DY 7,48%,
+   ROE 10,05%, P/VP 1,66) e boa liquidez. TIMS3 tem P/L e ROE claramente
+   distorcidos nos dados (outlier), o que inviabiliza comparação direta;
+   BRST3 e TELB3 têm porte/liquidez e fundamentos inferiores.
 
 2) RESUMO EXECUTIVO (TOP PICK POR CATEGORIA)
 --------------------------------------------
-- Bancos:            ABCB4 (Banco ABC)         — DY 11,44% | ROE 14,05% | P/L 6,02 | P/VP 1,00
-- Energia:           CPFE3 (CPFL Energia)      — DY  8,49% | ROE 26,43% | P/L 8,45 | P/VP 2,55
-- Saneamento:        SBSP3 (Sabesp)            — DY 12,73% | ROE 17,80% | P/L 11,96| P/VP 2,74
-- Seguros:           BBSE3 (BB Seguridade)     — DY 12,14% | ROE 84,38% | P/L 7,99 | P/VP 6,77
-- Telecomunicações:  VIVT3 (Telefônica/Vivo)   — DY  7,48% | ROE 10,05% | P/L 16,58| P/VP 1,66
+- Bancos:            ABCB4 (Banco ABC)         — DY 11,44% | ROE 14,05% | P/L 6,02  | P/VP 1,00
+- Energia:           CPFE3 (CPFL Energia)      — DY  8,49% | ROE 26,43% | P/L 8,45  | P/VP 2,55
+- Saneamento:        SBSP3 (Sabesp)            — DY 12,73% | ROE 17,80% | P/L 11,96 | P/VP 2,74
+- Seguros:           BBSE3 (BB Seguridade)     — DY 12,14% | ROE 84,38% | P/L 7,99  | P/VP 6,77
+- Telecomunicações:  VIVT3 (Telefônica/Vivo)   — DY  7,48% | ROE 10,05% | P/L 16,58 | P/VP 1,66
+
+3) LEITURA QUALITATIVA (INVEST.txt — 04/12/2026)
+------------------------------------------------
+- Cenário fiscal ainda incerto: pacote de ajuste de ~R$ 70 bi (até R$ 80 bi),
+  PEC e troca no Ministério da Fazenda (Trabuco). Juros altos e prêmio de risco
+  elevado favorecem empresas com caixa, dividendos e ROE resiliente.
+- Bancos: sensíveis ao ciclo de crédito/juros e ao noticiário do caso
+  Master/FGC e à liquidação do conglomerado BMP pelo BC. Nomes com DY alto e
+  múltiplos baixos (ABCB4, BMGB4) tendem a capturar melhor o apetite por renda,
+  mas exigem atenção a risco de crédito e porte.
+- Energia/Saneamento: setores defensivos, com receita previsível e DY
+  consistente; beneficiam-se do ambiente de juros altos por serem pagadores de
+  proventos. CPFE3 (qualidade/ROE) e SBSP3 (DY/ROE/liquidez) são os destaques.
+- Seguros: BBSE3 combina DY alto e ROE muito elevado, mas o P/VP alto pede
+  cautela com payout e sustentabilidade do lucro. PSSA3 é a opção mais
+  equilibrada em valuation.
+- Telecom: VIVT3 é a escolha de maior qualidade/liquidez; TIMS3 aparece com
+  dados anômalos (P/L 3.780,7 e ROE 0,05%), que devem ser revalidados antes de
+  qualquer decisão.
 
 Observações:
-- Leitura qualitativa (INVEST.txt, 04/12/2026): cenário fiscal incerto (pacote de ~R$70 bi, risco de dívida/PIB) e juros altos sustentam prêmio para caixa/dividendos; isso favorece nomes com DY/ROE resilientes (ex.: BBSE3, SBSP3, elétricas). Bancos grandes seguem sensíveis ao ciclo de crédito/juros (Selic/Spread) e ao noticiário (caso Master/FGC).
-- Este relatório é uma triagem quantitativa baseada nos dados disponíveis, não recomendação de investimento. Validar eventos recentes (resultados, regulatório, alavancagem, payout) antes de decidir.
+- Este relatório é uma triagem quantitativa baseada exclusivamente nos dados
+  disponíveis nos arquivos. Não é recomendação de investimento. Validar
+  resultados recentes, regulatório, alavancagem, payout e eventos societários
+  antes de decidir.
+- Margens não foram utilizadas porque a planilha não contém esse campo.
