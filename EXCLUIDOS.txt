@@ -1,77 +1,54 @@
 Relatório de verificação e exclusões - b3_completo_fundamentos.xlsx
-Data da confirmação: 06/12/2026
-Critério: excluir somente empresas com (1) OPA vigente/em andamento, (2) recuperação judicial em andamento, (3) recuperação extrajudicial em andamento ou (4) falência decretada, confirmadas por fonte oficial.
+Data da verificação/confirmação: 06/12/2026
+Critério aplicado (exclusão somente se confirmado por fonte oficial e vigente): (1) OPA em andamento/vigente, (2) recuperação judicial em andamento, (3) recuperação extrajudicial em andamento, (4) falência decretada.
 
-Resultado: 1 empresa excluída (2 linhas/tickers removidos da aba Cotacoes_Atuais_B3). Demais ativos mantidos. Abas B3_Ticker_Produtos e Resumo preservadas sem alteração; estrutura/formatação da planilha preservada.
+RESULTADO: Nenhuma empresa excluída.
 
-EMPRESAS EXCLUÍDAS
+Nenhum ativo da planilha foi removido porque não foi confirmada, por fonte oficial, situação vigente de OPA em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada para os tickers/empresas presentes em Cotacoes_Atuais_B3.
 
-- Ticker: TXRX4 (também removida linha fracionária TXRX4F)
-- Nome da empresa: TEXTIL RENAUXVIEW S.A. (pregão B3: TEX RENAUX)
-- Motivo da exclusão: Recuperação extrajudicial em andamento (empresa listada pela B3 como emissor em situação especial - Recuperação Extrajudicial).
-- Situação jurídica identificada: Em recuperação extrajudicial (registro/listagem na B3 em situação especial desde 01/03/2019; situação permanece indicada como recuperação extrajudicial nas consultas oficiais/mercado em 2026).
-- Fonte oficial consultada: B3 - Plantão de Notícias / Emissores em Situação Especial (agência 18, notícia de 11/09/2026 09:03:19, id 3479775) - lista "Recuperacao Extrajudicial" contém "TEX RENAUX (TXRX) - 01/03/2019".
-- Link da fonte: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
-- Data da confirmação: 06/12/2026
+FONTES OFICIAIS CONSULTADAS (verificação)
 
-Fonte oficial adicional (corroboração cadastro/listagem B3):
-- B3 - Empresas Listadas (Têxtil Renauxview S.A., TXRX4, CVM 7544, CNPJ 82.982.075/0001-80): https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/7544/TXRX/overview?language=pt-br (consulta em 06/12/2026).
+1) B3 - Emissores em Situação Especial (Plantão de Notícias, agência 18, 11/09/2026 09:03:19, id 3479775)
+- Recuperação Judicial listada: AMBP (22/10/2025), AGXY (19/09/2024), AMER (19/01/2023), CTAX (08/06/2022), BDLL (31/07/2019), BOBR (10/02/2025), ESTR (21/05/2026), FICT (27/02/2026), TOKY (13/05/2026), HOOT (29/11/2018), JFEN (29/04/2020), LLBI (30/04/2026), NEXP (14/02/2023), OIBR (03/03/2023), OSXB (23/01/2024), PMAM (30/11/2022), RPMG (24/01/2013), RSID (21/09/2022), CTSA (09/05/2024), BHIA (18/08/2026).
+- Recuperação Extrajudicial listada: BRKM (25/08/2026), LUPA (27/05/2026), TXRX (01/03/2019), PCAR (11/03/2026), ONCO (15/07/2026), AALR (06/08/2026).
+- Outras Condições (não é RJ/RE/falência/OPA): ESUU (05/09/2023), ESUD (05/09/2023), ESUT (05/09/2023).
+- Link: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
+- Data da confirmação: 06/12/2026.
+- Observação: cruzamento com a planilha não identificou tickers dessas listas (exceto AMER3/AMER3F, cuja RJ está encerrada conforme item 3, e ESUD11, classificado pela B3 como "Outras Condições", não enquadrado nos critérios de exclusão).
 
-VERIFICAÇÕES REALIZADAS (sem exclusão)
-
-1) OPAs vigentes/em andamento (verificação geral)
-- Situação: CVM/SRE indica ausência de OPAs em análise no período consultado ("OPAs - EM ANÁLISE: 0"; "LAUDOS E EDITAIS DE OPAS EM ANÁLISE" sem registros na posição consultada). Nenhuma OPA vigente/em andamento confirmada para os emissores da planilha.
-- Fonte oficial: CVM - OPA em análise / Laudos e editais em análise / Ofertas registradas 2026.
-- Links: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp | https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal | https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
+2) CVM - OPA em análise (SRE/CVM)
+- Situação consultada: "OPAs - EM ANÁLISE: 0" (Alienação de Controle 0; Aquisição de Controle 0; Aumento de Participação 0; Cancelamento de Registro 0; Voluntária 0; Concorrente 0).
+- Link: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
 - Data da confirmação: 06/12/2026.
 
-2) BRAVA ENERGIA S.A. (BRAV3, BRAV3F) - OPA Ecopetrol
-- Motivo da manutenção: OPA para aquisição de controle foi concluída/encerrada; não há OPA vigente.
-- Situação: Brava comunicou conclusão da liquidação da OPA e da operação privada em 17/08/2026; Ecopetrol passou a deter ~51% do capital social. Página B3 de OPAs lista o leilão como "Encerrada".
-- Fonte oficial: CVM/RAD/B3 - Fato Relevante Brava (17/08/2026) "Conclusão da Operação de Aquisição do Controle da Brava pela Ecopetrol" e B3 OPAs.
-- Links: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/ | https://api.mziq.com/mzfilemanager/v2/d/55b913af-cd4c-48d5-bc19-48c63916b8a5/006ed9a2-22e6-c4c7-1e9d-dcd2675bbacb?origin=2
+3) CVM - OPAs registradas em 2026
+- Situação consultada: 0 ofertas registradas no ano (todas as categorias zeradas).
+- Link: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
 - Data da confirmação: 06/12/2026.
 
-3) AMERICANAS S.A. (AMER3, AMER3F)
-- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-- Situação: Encerramento da recuperação judicial decretado em 19/10/2026 (4ª Vara Empresarial/RJ, processo 0803087-20.2023.8.19.0001), conforme Fato Relevante.
-- Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
+4) AMERICANAS S.A. (AMER3, AMER3F) - mantida (não excluída)
+- Ticker/nome na planilha: AMER3 / AMER3F | AMERICANAS S.A.
+- Situação verificada: recuperação judicial ENCERRADA (não em andamento). Sentença do Juízo da 4ª Vara Empresarial da Comarca da Capital do Estado do Rio de Janeiro (processo nº 0803087-20.2023.8.19.0001) decretou o encerramento da RJ da Americanas e subsidiárias; fato relevante divulgado em 19/10/2026.
+- Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial" (Americanas S.A. - Em Recuperação Judicial), protocolo 1578480.
 - Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
 - Data da confirmação: 06/12/2026.
 
-4) LIGHT S.A. (LIGT3, LIGT3F)
-- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-- Situação: Encerramento decretado em 09/09/2026 (3ª Vara Empresarial/RJ, processo 0843430-58.2023.8.19.0001).
-- Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
-- Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+5) TÊXTIL RENAUXVIEW S.A. (TXRX) - verificação de consistência
+- Situação: consta na lista B3 de Emissores em Situação Especial como "Recuperação Extrajudicial" (TEX RENAUX - TXRX, desde 01/03/2019).
+- Ação na planilha: nenhum ticker TXRX3/TXRX4/TXRX3F/TXRX4F encontrado na aba Cotacoes_Atuais_B3; portanto, nenhuma linha a excluir.
+- Fonte oficial: B3 Plantão de Notícias (item 1) e página da companhia listada B3 (TXRX, CVM 7544).
+- Link: https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/7544/TXRX/overview?language=pt-br
 - Data da confirmação: 06/12/2026.
 
-5) RENOVA ENERGIA S.A. (RNEW3, RNEW4, RNEW3F, RNEW4F)
-- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-- Situação: Encerramento homologado/transitado conforme fatos relevantes/ITR da companhia (encerramento 12/02/2025; trânsito em julgado certificado 15/08/2025; arquivamento informado em ITR 30/06/2026).
-- Fonte oficial: CVM/RI Renova (Fato Relevante e ITR 30/06/2026).
-- Links: https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b73c5d7f-aeb2-9635-fa5f-f278992a2de3?origin=2 | https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b642d075-2974-f221-6bd6-3881d6f0e5ad?origin=2
+6) ESUD11 (FIP IE II) - mantido (não excluído)
+- Ticker/nome na planilha: ESUD11 | ESUD11 (FDO INV PART INFRAESTRUTURA ENERGIA SUSTENTÁVEL II).
+- Situação verificada: listado pela B3 em "Outras Condições" (não recuperação judicial, não recuperação extrajudicial, não falência, não OPA). Não se enquadra nos critérios de exclusão.
+- Fonte oficial: B3 Plantão de Notícias (item 1) e página do fundo na B3.
+- Link: https://sistemaswebb3-listados.b3.com.br/fundsListedPage/funds-main/22/ESUD/FIP/funds-details
 - Data da confirmação: 06/12/2026.
 
-6) PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3, PDGR3F)
-- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-- Situação: Sentença de encerramento da RJ em 14/10/2021 (1ª Vara de Falências e Recuperações Judiciais/SP, processo 1016422-34.2017.8.26.0100).
-- Fonte oficial: RI PDG (Fato Relevante/canal RJ).
-- Links: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ%3D%3D&linguagem=pt | https://ri.pdg.com.br/show.aspx?idCanal=ZqHBJlLV/FSqZkNd3GD8SQ==&linguagem=pt
-- Data da confirmação: 06/12/2026.
-
-7) SANSUY S.A. INDÚSTRIA DE PLASTICOS (SNSY5, SNSY3)
-- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-- Situação: Encerramento da RJ em 03/12/2020 (3ª Vara Judicial de Embu das Artes/SP), conforme comunicado da companhia.
-- Fonte oficial: RI Sansuy.
-- Links: https://sansuy.com.br/investidores/investidores | https://sansuy.com.br/wp-content/uploads/2020/12/Encerramento-da-Recuperacao-Judicial.pdf
-- Data da confirmação: 06/12/2026.
-
-8) VIVER INCORPORADORA E CONSTRUTORA S.A. (VIVR3, VIVR3F)
-- Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente (RJ histórica encerrada).
-- Situação: cadastro CVM indica companhia ATIVO/FASE OPERACIONAL; não localizada confirmação oficial de RJ/RE/falência/OPA vigente em 2026.
-- Fonte oficial: CVM cadastro de companhias abertas.
-- Link: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-- Data da confirmação: 06/12/2026.
-
-Observação metodológica: a lista B3 "Emissores em Situação Especial" (plantão 11/09/2026) foi usada como fonte oficial primária para status de recuperação judicial/extrajudicial. Empresas da planilha que não constam nessa lista B3 e sem confirmação oficial de OPA/RJ/RE/falência vigente foram mantidas (critério conservador). Não foram excluídas empresas por rumores/notícias não oficiais; não foram excluídas OPAs encerradas; não foram excluídas empresas com RJ/RE já encerrada.
+METODOLOGIA / REGRAS APLICADAS
+- Foram consultadas fontes oficiais (CVM e B3). Não houve exclusão por rumores/notícias não confirmadas.
+- Não foram excluídas OPAs encerradas/canceladas/indeferidas; CVM indica 0 OPAs em análise e 0 registradas em 2026 na consulta oficial.
+- Não foram excluídas empresas com RJ/RE já encerrada (ex.: AMER3/AMER3F mantidas).
+- Nenhuma linha foi removida; abas B3_Ticker_Produtos e Resumo preservadas; estrutura/formatação/fórmulas da planilha preservadas.
