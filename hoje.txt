@@ -1,19 +1,19 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
-Data da análise: 04/12/2026 (sexta-feira)
-Referência de mercado: 14:35 BRT (17:35 UTC), B3 aberta
+Data da análise: 06/12/2026 (domingo)
+Referência de mercado: 18:40 BRT (21:40 UTC), B3 fechada (fim de semana)
 ================================================================
 Fontes: INVEST.txt (notícias consolidadas em 04/12/2026), CASAS.txt
-(recomendações das 10 casas, 04/12/2026), BESST.txt (ranking setorial),
-dolar.txt (câmbio de 04/12/2026) e b3_completo_fundamentos.xlsx
-(fechamentos de 03/12/2026; fundamentos e proventos preservados da base
-Fundamentus de 19/10/2026).
+(recomendações das 10 casas, 06/12/2026), BESST.txt (ranking setorial,
+06/12/2026), dolar.txt (câmbio atualizado em 06/12/2026; último fechamento
+04/12/2026) e b3_completo_fundamentos.xlsx (cotações de 04/12/2026;
+fundamentos e proventos preservados da base Fundamentus de 19/10/2026).
 
-Última sessão fechada: Ibovespa 170.703,08 pts (-1,11%), terceira queda
-seguida; dólar comercial R$ 5,6864 (+1,77%); PTAX de venda R$ 5,6065
-(+0,27%). Na tarde de 04/12, o Ibovespa girava em 171,3-171,6 mil pts
-(+0,4% a +0,5%) e o dólar, em R$ 5,67-5,68. Os preços de ações usados
-abaixo são de 03/12 e podem mudar até a execução da ordem.
+Último fechamento (04/12/2026): Ibovespa 170.284,48 pts (-0,25% no dia;
+-3,56% na semana); dólar comercial R$ 5,7084 (+0,39% no dia; quinta alta
+seguida; PTAX venda R$ 5,6934, +1,55%). Mercado fechado em 05-06/12; próxima
+sessão B3: 07/12/2026. Preços de ações abaixo são do fechamento de 04/12
+(planilha) e podem mudar na abertura.
 
 ----------------------------------------------------------------
 1. RESPOSTA DIRETA: O QUE COMPRAR
@@ -33,16 +33,15 @@ carteira total.
 Se 30% em ações for desconfortável, usar 20% em ações (CMIG4 8%,
 ISAE4 6% e PSSA3 6%) e 80% em renda fixa.
 
-Fechamento de 03/12/2026 e indicadores:
+Fechamento de 04/12/2026 e indicadores (planilha):
   Ativo  Peso  Preço(R$)  Var% dia  P/L*  P/VP**  DY%*  ROE%*  Payout*
-  CMIG4  12%   11,14      -0,80%    7,06  1,25    9,17  15,75  64,7%
-  ISAE4   9%   26,69      +0,30%    6,66  0,93    7,64  12,71  50,9%
-  PSSA3   9%   42,72      -2,69%    7,71  2,11    7,02  22,84  54,2%
+  CMIG4  12%   11,07      +0,09%    7,02  1,25    9,23  15,75  64,7%
+  ISAE4   9%   27,11      +2,03%    6,77  0,93    7,52  12,71  50,9%
+  PSSA3   9%   44,18      +2,41%    7,97  2,11    6,79  22,84  54,2%
 
-  * P/L, DY e payout recalculados com o fechamento de 03/12 sobre o LPA e
-    os proventos 12m da planilha. Payout = proventos 12m / LPA.
-  ** P/VP da base Fundamentus de 19/10/2026; não foi recalculado porque a
-     planilha não traz o VPA por ação de forma explícita.
+  * P/L e DY recalculados com o fechamento de 04/12 sobre LPA/proventos 12m
+    da planilha. Payout = proventos 12m / LPA (base Fundamentus 19/10/2026).
+  ** P/VP da base Fundamentus de 19/10/2026 (VPA não explícito na planilha).
   Arredondar para lotes inteiros; a sobra vai para Tesouro Selic.
   Em dia de volatilidade, fracionar a entrada em 40% / 30% / 30% e usar
   ordens limitadas reduz o risco de timing.
@@ -57,38 +56,36 @@ esse provento.
 ----------------------------------------------------------------
 2. POR QUE ESSA ALOCAÇÃO
 ----------------------------------------------------------------
-2.1 Cenário
-- Fiscal: o pacote de ajuste de R$ 70-80 bilhões ainda não foi fechado e o
-  envio ao Congresso foi adiado para segunda-feira (07/12). Sem medidas
-  estruturais críveis, o prêmio de risco segue alto e favorece cautela,
-  diversificação e renda fixa.
-- Atividade fraca: o PIB do 3º trimestre caiu 0,4% (primeira queda em mais
-  de cinco anos) e a produção industrial de outubro recuou 0,2%, contra
-  expectativa de +0,5%. Isso reduz o apetite por cíclicas e reforça
-  empresas de receita previsível.
-- Exterior: o payroll de novembro veio mais fraco que o consenso (saldo de
-  -6 mil vagas e desemprego em 4,0%), o que aliviou o dólar e o DXY
-  (-0,2%). Ainda assim, o Fed segue em modo restritivo, o Treasury de 10
-  anos supera 5% e as ações de tecnologia/IA estão sob pressão (Nvidia e
-  Nasdaq). O ambiente externo não autoriza aumentar risco.
-- Renda fixa: com Selic em 13,75%, o caixa remunera bem e o Tesouro IPCA+
-  oferece juro real atrativo. Para conservador, a renda fixa é a âncora e
-  também a reserva para aproveitar eventuais quedas da bolsa.
-- Casas: as carteiras de dezembro reforçam seletividade, defensivas,
-  dividendos e receita previsível, com redução de Petrobras. Os nomes mais
-  repetidos são ITUB4, EMBJ3 e SBSP3, mas, para o recorte conservador, a
-  combinação CMIG4/ISAE4/PSSA3 tem menor beta e maior previsibilidade.
+2.1 Cenário (revisado em 06/12/2026, sem pregão)
+- Fiscal: pacote/PEC de ajuste fiscal (cortes e revisão de despesas, com
+  discussão sobre precatórios/supersalários) segue sem texto final público;
+  governo e Trabuco alinham envio ao Congresso na semana de 07/12. Sem
+  medidas críveis, prêmio de risco segue alto e favorece cautela.
+- Atividade fraca: PIB do 3º tri de 2026 caiu 0,4% e produção industrial de
+  outubro recuou 0,2%, reduzindo apetite por cíclicas e favorecendo receita
+  previsível/defensiva.
+- Exterior: payroll dos EUA fraco (-6 mil vagas; desemprego 4,0%) aliviou o
+  DXY no curto prazo, mas Fed restritivo e Treasury de 10 anos elevado
+  mantêm ambiente externo desfavorável para risco.
+- Renda fixa: Selic em 13,75% mantém carrego alto; Tesouro IPCA+ com juro
+  real próximo de 6,9% segue âncora para conservador. Caixa é reserva para
+  volatilidade.
+- Casas (06/12): carteiras de dezembro mantêm seletividade/defensivas e
+  redução de Petrobras. Consenso de qualidade inclui ITUB4/EMBJ3/SBSP3, mas
+  para o recorte conservador a combinação CMIG4/ISAE4/PSSA3 mantém menor
+  beta e previsibilidade de caixa.
 
 2.2 Por que cada ação
-- CMIG4: utility regulada, com P/L de 7,06, P/VP de 1,25, DY de 9,17%,
-  payout de 64,7% e ROE de 15,75%. Receita previsível e menor sensibilidade
-  a commodity e câmbio. É a âncora defensiva da parcela de ações.
-- ISAE4: transmissão de energia com receita contratada/regulada, P/VP de
-  0,93 (abaixo de 1), P/L de 6,66, DY de 7,64% e payout de 50,9%. A margem
-  de segurança do P/VP e o fluxo de caixa previsível justificam o peso.
-- PSSA3: seguradora com ROE de 22,84%, P/L de 7,71, DY de 7,02% e payout
-  de 54,2%. O peso é menor porque a liquidez é inferior à de CMIG4/ISAE4
-  (volume de 1,98 milhão contra 14,8 e 15,4 milhões em 03/12).
+- CMIG4: utility regulada, P/L 7,02, P/VP 1,25, DY 9,23%, payout 64,7% e
+  ROE 15,75% (preço 04/12). Receita previsível e menor sensibilidade a
+  commodity/câmbio. Âncora defensiva da parcela de ações.
+- ISAE4: transmissão com receita contratada/regulada, P/VP 0,93, P/L 6,77,
+  DY 7,52%, payout 50,9% (preço 04/12). Margem de segurança e fluxo
+  previsível justificam o peso.
+- PSSA3: seguradora com ROE 22,84%, P/L 7,97, DY 6,79% e payout 54,2%
+  (preço 04/12). Peso menor por liquidez inferior à de CMIG4/ISAE4
+  (volume de 1,98 milhão contra 14,8 e 15,4 milhões em 04/12) e por
+  sensibilidade a sinistralidade/ciclo financeiro.
 
 2.3 Por que não os alternativos
 - PETR4: P/L baixo e DY alto, mas risco de commodity, política de preços,
@@ -119,27 +116,27 @@ esse provento.
   dividendos em 2027 pode reduzir o retorno líquido; proventos passados não
   se repetem automaticamente.
 - Liquidez e execução: PSSA3 tem liquidez menor; usar ordens limitadas e
-  evitar comprar em abertura ou em dias de notícia fiscal.
-- Dados: os fundamentos são de 19/10/2026 e os preços, de 03/12/2026.
-  Confirmar cotação, data-ex e resultado mais recente antes da ordem.
+  evitar comprar na abertura de 07/12 ou em dias de notícia fiscal.
+- Dados: fundamentos/proventos base Fundamentus 19/10/2026; preços de
+  fechamento 04/12/2026 (planilha). Confirmar cotação, data-ex e resultados
+  antes da ordem.
 - Concentração: 30% em três ações ainda é risco relevante. Se houver
   necessidade de liquidez em até 12 meses, aumentar a renda fixa.
 
 ----------------------------------------------------------------
 4. GATILHOS DE REVISÃO
 ----------------------------------------------------------------
-- Melhora: pacote fiscal crível e abrangente (R$ 70-80 bi), aprovação
-  rápida da PEC, dólar abaixo de R$ 5,60, queda dos juros longos e dados
-  de atividade melhores. Nesse caso, a parcela de ações pode subir para
-  até 35%, priorizando ITUB4 ou SBSP3.
-- Piora: pacote desidratado, dólar acima de R$ 5,70 por vários dias,
+- Melhora: pacote fiscal crível (R$ 70-80 bi) com tramitação viável, dólar
+  abaixo de R$ 5,60, queda dos juros longos e dados de atividade melhores.
+  Nesse caso, parcela de ações pode subir para até 35%, priorizando ITUB4
+  ou SBSP3 (qualidade/liquidez), mantendo perfil conservador.
+- Piora: pacote desidratado, dólar acima de R$ 5,75 por vários dias,
   petróleo em queda prolongada, corte de guidance/dividendos, piora de
-  crédito ou payroll muito forte. Nesse caso, reduzir ações para 20% ou
+  crédito ou Fed mais hawkish. Nesse caso, reduzir ações para 20% ou
   manter 100% em renda fixa até clareza.
-- Próximos eventos: payroll dos EUA (já divulgado em 04/12), balança
-  comercial do Brasil (04/12, 15h), envio do pacote fiscal (07/12), Copom
-  (08-09/12) e decisão do Fed (09/12). Sem negociação na B3 em 24 e
-  31/12; retomada em 04/01/2027.
+- Próximos eventos: envio do pacote fiscal (semana de 07/12), Copom
+  (08-09/12), decisão do Fed (09/12), dados de atividade/inflação locais.
+  Sem negociação na B3 em 24 e 31/12; retomada em 04/01/2027.
 
 ----------------------------------------------------------------
 5. DISCLAIMER
@@ -148,3 +145,7 @@ Conteúdo informativo e educacional, não é recomendação personalizada de
 investimento. Rentabilidade passada não garante resultado futuro. Faça
 suitability, diversifique e consulte profissional certificado antes de
 investir.
+
+Atualização 06/12/2026 (domingo, mercado fechado): preços/câmbio revisados
+com último fechamento (04/12/2026). Próximo pregão B3: 07/12/2026.
+Revalidar preços e notícias antes de executar ordens.
