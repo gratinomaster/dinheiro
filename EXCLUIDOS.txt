@@ -1,95 +1,77 @@
 Relatório de verificação e exclusões - b3_completo_fundamentos.xlsx
-Data da confirmação: 04/12/2026
-Critérios adotados: excluir somente ativos de empresas com OPA vigente/em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada, confirmadas por fonte oficial.
-Resultado desta rodada: NENHUMA EXCLUSÃO. A planilha foi mantida integralmente (nenhuma linha removida).
+Data da confirmação: 06/12/2026
+Critério: excluir somente empresas com (1) OPA vigente/em andamento, (2) recuperação judicial em andamento, (3) recuperação extrajudicial em andamento ou (4) falência decretada, confirmadas por fonte oficial.
 
-Empresas excluídas nesta rodada: nenhuma.
-Tickers removidos nesta rodada: nenhum.
+Resultado: 1 empresa excluída (2 linhas/tickers removidos da aba Cotacoes_Atuais_B3). Demais ativos mantidos. Abas B3_Ticker_Produtos e Resumo preservadas sem alteração; estrutura/formatação da planilha preservada.
 
-Verificações oficiais (empresas presentes na planilha, situação NÃO enquadrada nos critérios de exclusão):
+EMPRESAS EXCLUÍDAS
 
-1) AMERICANAS S.A. (AMER3, AMER3F)
-Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-Situação: Fato Relevante oficial informa que, em 19/10/2026, a 4ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial do Grupo Americanas (processo nº 0803087-20.2023.8.19.0001), declarando cumpridas as obrigações previstas no plano com vencimento em até dois anos após a homologação. Não há recuperação judicial em andamento.
-Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
-Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
-Data da confirmação: 04/12/2026.
+- Ticker: TXRX4 (também removida linha fracionária TXRX4F)
+- Nome da empresa: TEXTIL RENAUXVIEW S.A. (pregão B3: TEX RENAUX)
+- Motivo da exclusão: Recuperação extrajudicial em andamento (empresa listada pela B3 como emissor em situação especial - Recuperação Extrajudicial).
+- Situação jurídica identificada: Em recuperação extrajudicial (registro/listagem na B3 em situação especial desde 01/03/2019; situação permanece indicada como recuperação extrajudicial nas consultas oficiais/mercado em 2026).
+- Fonte oficial consultada: B3 - Plantão de Notícias / Emissores em Situação Especial (agência 18, notícia de 11/09/2026 09:03:19, id 3479775) - lista "Recuperacao Extrajudicial" contém "TEX RENAUX (TXRX) - 01/03/2019".
+- Link da fonte: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
+- Data da confirmação: 06/12/2026
 
-2) LIGHT S.A. (LIGT3, LIGT3F)
-Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-Situação: Fato Relevante oficial informa que, em 09/09/2026, a 3ª Vara Empresarial da Comarca da Capital do Rio de Janeiro decretou o encerramento da recuperação judicial (processo nº 0843430-58.2023.8.19.0001), declarando cumpridas as obrigações previstas no plano verificadas durante o período de fiscalização.
-Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
-Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
-Data da confirmação: 04/12/2026.
+Fonte oficial adicional (corroboração cadastro/listagem B3):
+- B3 - Empresas Listadas (Têxtil Renauxview S.A., TXRX4, CVM 7544, CNPJ 82.982.075/0001-80): https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/7544/TXRX/overview?language=pt-br (consulta em 06/12/2026).
 
-3) PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3, PDGR3F)
-Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-Situação: Fato Relevante/RI oficial informa que, em 14/10/2021, o Juízo da 1ª Vara de Falências e Recuperações Judiciais da Comarca da Capital de São Paulo proferiu sentença de encerramento da recuperação judicial do Grupo PDG (processo nº 1016422-34.2017.8.26.0100), nos termos do art. 63 da Lei 11.101/2005. Créditos concursais remanescentes seguem sujeitos ao plano, mas não há RJ em andamento.
-Fonte oficial: RI PDG (Fato Relevante) / canal Recuperação Judicial.
-Links: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ%3D%3D&linguagem=pt
-https://ri.pdg.com.br/show.aspx?idCanal=ZqHBJlLV/FSqZkNd3GD8SQ==&linguagem=pt
-Data da confirmação: 04/12/2026.
+VERIFICAÇÕES REALIZADAS (sem exclusão)
 
-4) RENOVA ENERGIA S.A. (RNEW3, RNEW4, RNEW3F, RNEW4F)
-Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-Situação: Fato Relevante/ITRs oficiais informam sentença de encerramento em 12/02/2025 (2ª Vara de Falências e Recuperações Judiciais de SP, processo nº 1103257-54.2019.8.26.0100), trânsito em julgado certificado em 15/08/2025 e arquivamento em 19/05/2026. Não há RJ em andamento.
-Fonte oficial: CVM/RI Renova (Fato Relevante e ITR 30/06/2026, nota 1.2).
-Links: https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b73c5d7f-aeb2-9635-fa5f-f278992a2de3?origin=2
-https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b642d075-2974-f221-6bd6-3881d6f0e5ad?origin=2
-Data da confirmação: 04/12/2026.
+1) OPAs vigentes/em andamento (verificação geral)
+- Situação: CVM/SRE indica ausência de OPAs em análise no período consultado ("OPAs - EM ANÁLISE: 0"; "LAUDOS E EDITAIS DE OPAS EM ANÁLISE" sem registros na posição consultada). Nenhuma OPA vigente/em andamento confirmada para os emissores da planilha.
+- Fonte oficial: CVM - OPA em análise / Laudos e editais em análise / Ofertas registradas 2026.
+- Links: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp | https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal | https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
+- Data da confirmação: 06/12/2026.
 
-5) VIVER INCORPORADORA E CONSTRUTORA S.A (VIVR3, VIVR3F)
-Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente; processo de recuperação judicial histórico encerrado (2016-2021).
-Situação: cadastro CVM indica situação ATIVO e situação emissor "FASE OPERACIONAL" (CNPJ 67.571.414/0001-41). Não foi localizada fonte oficial de RJ/RE/falência decretada vigente em 2026.
-Fonte oficial: CVM - cadastro de companhias abertas (cad_cia_aberta.csv).
-Link: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-Data da confirmação: 04/12/2026.
+2) BRAVA ENERGIA S.A. (BRAV3, BRAV3F) - OPA Ecopetrol
+- Motivo da manutenção: OPA para aquisição de controle foi concluída/encerrada; não há OPA vigente.
+- Situação: Brava comunicou conclusão da liquidação da OPA e da operação privada em 17/08/2026; Ecopetrol passou a deter ~51% do capital social. Página B3 de OPAs lista o leilão como "Encerrada".
+- Fonte oficial: CVM/RAD/B3 - Fato Relevante Brava (17/08/2026) "Conclusão da Operação de Aquisição do Controle da Brava pela Ecopetrol" e B3 OPAs.
+- Links: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/ | https://api.mziq.com/mzfilemanager/v2/d/55b913af-cd4c-48d5-bc19-48c63916b8a5/006ed9a2-22e6-c4c7-1e9d-dcd2675bbacb?origin=2
+- Data da confirmação: 06/12/2026.
 
-6) AZUL S.A. (AZUL3) / caso correlato de reestruturação
-Motivo da manutenção: Chapter 11 (EUA) concluído; não caracteriza recuperação judicial brasileira em andamento.
-Situação: Fato relevante/SEC informa conclusão do processo de Chapter 11 e saída ("emergence") em 20/02/2026. Cadastro CVM da Azul S.A. indica ATIVO/FASE OPERACIONAL (CNPJ 09.305.994/0001-29). Não há confirmação de RJ/RE/falência brasileira vigente nem OPA vigente.
-Fonte oficial: SEC/RI Azul (6-K/Fato Relevante) e CVM cadastro.
-Links: https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
-https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-Data da confirmação: 04/12/2026.
+3) AMERICANAS S.A. (AMER3, AMER3F)
+- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+- Situação: Encerramento da recuperação judicial decretado em 19/10/2026 (4ª Vara Empresarial/RJ, processo 0803087-20.2023.8.19.0001), conforme Fato Relevante.
+- Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
+- Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
+- Data da confirmação: 06/12/2026.
 
-7) TÊXTIL RENAUXVIEW S.A. (TXRX4, TXRX4F)
-Motivo da manutenção: sem confirmação oficial de OPA vigente em 2026; pedido/edital histórico de OPA para cancelamento de registro (2023) não confirmado como vigente.
-Situação: OPA de cancelamento (processo CVM RJ/2023-00235) teve decisões e edital em 2023; página B3 de OPAs registra item como revogado/encerrado no histórico. Cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 82.982.075/0001-80). Sem confirmação oficial de OPA vigente, RJ/RE/falência.
-Fonte oficial: CVM (decisão Colegiado) e B3 (OPAs) e CVM cadastro.
-Links: https://conteudo.cvm.gov.br/decisoes/2023/20230714_R1/20230714_D2894.html
-https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
-https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-Data da confirmação: 04/12/2026.
+4) LIGHT S.A. (LIGT3, LIGT3F)
+- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+- Situação: Encerramento decretado em 09/09/2026 (3ª Vara Empresarial/RJ, processo 0843430-58.2023.8.19.0001).
+- Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial".
+- Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+- Data da confirmação: 06/12/2026.
 
-8) SANSUY S.A. INDÚSTRIA  DE PLASTICOS (SNSY3, SNSY5)
-Motivo da manutenção: recuperação judicial encerrada (não em andamento).
-Situação: RI/Comunicado da companhia informa que em 03/12/2020 foi proferida sentença de encerramento da recuperação judicial pelo Juízo da 3ª Vara Judicial de Embu das Artes/SP. Cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 14.807.945/0001-24).
-Fonte oficial: RI Sansuy (comunicado de encerramento da RJ) e CVM cadastro.
-Links: https://sansuy.com.br/investidores/investidores
-https://sansuy.com.br/wp-content/uploads/2020/12/Encerramento-da-Recuperacao-Judicial.pdf
-https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-Data da confirmação: 04/12/2026.
+5) RENOVA ENERGIA S.A. (RNEW3, RNEW4, RNEW3F, RNEW4F)
+- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+- Situação: Encerramento homologado/transitado conforme fatos relevantes/ITR da companhia (encerramento 12/02/2025; trânsito em julgado certificado 15/08/2025; arquivamento informado em ITR 30/06/2026).
+- Fonte oficial: CVM/RI Renova (Fato Relevante e ITR 30/06/2026).
+- Links: https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b73c5d7f-aeb2-9635-fa5f-f278992a2de3?origin=2 | https://api.mziq.com/mzfilemanager/v2/d/4208c3ab-ee07-4344-b70f-f03d3fecbcc3/b642d075-2974-f221-6bd6-3881d6f0e5ad?origin=2
+- Data da confirmação: 06/12/2026.
 
-9) CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D (CEED3F)
-Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente.
-Situação: cadastro CVM indica ATIVO/FASE OPERACIONAL (CNPJ 08.467.115/0001-00); empresa listada/ativa em B3. Nenhuma fonte oficial consultada confirmou RJ/RE/falência/OPA vigente.
-Fonte oficial: CVM cadastro e B3 empresa listada.
-Links: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/20648/CEED/overview?language=pt-br
-Data da confirmação: 04/12/2026.
+6) PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3, PDGR3F)
+- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+- Situação: Sentença de encerramento da RJ em 14/10/2021 (1ª Vara de Falências e Recuperações Judiciais/SP, processo 1016422-34.2017.8.26.0100).
+- Fonte oficial: RI PDG (Fato Relevante/canal RJ).
+- Links: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ%3D%3D&linguagem=pt | https://ri.pdg.com.br/show.aspx?idCanal=ZqHBJlLV/FSqZkNd3GD8SQ==&linguagem=pt
+- Data da confirmação: 06/12/2026.
 
-Demais empresas/tickers da planilha: não foram localizadas confirmações oficiais de OPA vigente/em andamento, recuperação judicial em andamento, recuperação extrajudicial em andamento ou falência decretada nesta rodada. Em caso de dúvida/ausência de confirmação oficial, o ativo foi mantido (critério conservador).
+7) SANSUY S.A. INDÚSTRIA DE PLASTICOS (SNSY5, SNSY3)
+- Motivo da manutenção: recuperação judicial encerrada (não em andamento).
+- Situação: Encerramento da RJ em 03/12/2020 (3ª Vara Judicial de Embu das Artes/SP), conforme comunicado da companhia.
+- Fonte oficial: RI Sansuy.
+- Links: https://sansuy.com.br/investidores/investidores | https://sansuy.com.br/wp-content/uploads/2020/12/Encerramento-da-Recuperacao-Judicial.pdf
+- Data da confirmação: 06/12/2026.
 
-Fontes oficiais consultadas nesta rodada:
-- CVM/RAD (documentos IPE/Fatos Relevantes): https://www.rad.cvm.gov.br/ENETCONSULTA/
-- CVM cadastro de companhias abertas: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
-- CVM - Ofertas Públicas (OPA): https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/ofertas-publicas/saiba-mais-sobre-ofertas-publicas e https://sistemas.cvm.gov.br/?opa
-- B3 - OPAs/Leilões: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
-- B3 empresas listadas: https://sistemaswebb3-listados.b3.com.br/
-- SEC EDGAR (Azul Chapter 11): https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
-- RI PDG (RJ encerrada): https://ri.pdg.com.br/
-- RI Renova Energia: https://ri.renovaenergia.com.br/
-- RI Sansuy: https://sansuy.com.br/investidores/investidores
+8) VIVER INCORPORADORA E CONSTRUTORA S.A. (VIVR3, VIVR3F)
+- Motivo da manutenção: sem confirmação oficial de RJ/RE/falência/OPA vigente (RJ histórica encerrada).
+- Situação: cadastro CVM indica companhia ATIVO/FASE OPERACIONAL; não localizada confirmação oficial de RJ/RE/falência/OPA vigente em 2026.
+- Fonte oficial: CVM cadastro de companhias abertas.
+- Link: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+- Data da confirmação: 06/12/2026.
 
-Nenhuma alteração foi feita em b3_completo_fundamentos.xlsx nesta rodada.
+Observação metodológica: a lista B3 "Emissores em Situação Especial" (plantão 11/09/2026) foi usada como fonte oficial primária para status de recuperação judicial/extrajudicial. Empresas da planilha que não constam nessa lista B3 e sem confirmação oficial de OPA/RJ/RE/falência vigente foram mantidas (critério conservador). Não foram excluídas empresas por rumores/notícias não oficiais; não foram excluídas OPAs encerradas; não foram excluídas empresas com RJ/RE já encerrada.
