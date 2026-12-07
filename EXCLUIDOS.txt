@@ -1,5 +1,5 @@
 Relatório de verificação e exclusões - b3_completo_fundamentos.xlsx
-Data da verificação/confirmação: 06/12/2026
+Data da verificação/confirmação: 07/12/2026
 Critério aplicado (exclusão somente se confirmado por fonte oficial e vigente): (1) OPA em andamento/vigente, (2) recuperação judicial em andamento, (3) recuperação extrajudicial em andamento, (4) falência decretada.
 
 RESULTADO: Nenhuma empresa excluída.
@@ -8,47 +8,64 @@ Nenhum ativo da planilha foi removido porque não foi confirmada, por fonte ofic
 
 FONTES OFICIAIS CONSULTADAS (verificação)
 
-1) B3 - Emissores em Situação Especial (Plantão de Notícias, agência 18, 11/09/2026 09:03:19, id 3479775)
+1) CVM - Cadastro de Companhias Abertas (dados abertos)
+- Arquivo: https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+- Download/consulta: 07/12/2026 (HTTP 200; 2.682 registros).
+- Registros com situação especial: 46 "EM RECUPERAÇÃO JUDICIAL OU EQUIVALENTE", 22 "FALIDA", 17 "LIQUIDAÇÃO EXTRAJUDICIAL", 8 "EM RECUPERAÇÃO EXTRAJUDICIAL" e 3 "EM LIQUIDAÇÃO JUDICIAL" (96 registros, incluindo duplicidades de um mesmo emissor).
+- Cruzamento com Cotacoes_Atuais_B3: as únicas correspondências são AMERICANAS (AMER3/AMER3F) e LIGHT (LIGT3/LIGT3F), ambas com recuperação judicial já encerrada (itens 5 e 6). Nenhum outro ticker/empresa da planilha consta como recuperação judicial/extrajudicial ou falência.
+- Observação: o cadastro da CVM pode estar defasado; por isso a verificação foi complementada pelas listas e fatos relevantes da B3/CVM.
+
+2) B3 - Emissores em Situação Especial (Plantão de Notícias, agência 18, 11/09/2026 09:03:19, id 3479775)
 - Recuperação Judicial listada: AMBP (22/10/2025), AGXY (19/09/2024), AMER (19/01/2023), CTAX (08/06/2022), BDLL (31/07/2019), BOBR (10/02/2025), ESTR (21/05/2026), FICT (27/02/2026), TOKY (13/05/2026), HOOT (29/11/2018), JFEN (29/04/2020), LLBI (30/04/2026), NEXP (14/02/2023), OIBR (03/03/2023), OSXB (23/01/2024), PMAM (30/11/2022), RPMG (24/01/2013), RSID (21/09/2022), CTSA (09/05/2024), BHIA (18/08/2026).
 - Recuperação Extrajudicial listada: BRKM (25/08/2026), LUPA (27/05/2026), TXRX (01/03/2019), PCAR (11/03/2026), ONCO (15/07/2026), AALR (06/08/2026).
 - Outras Condições (não é RJ/RE/falência/OPA): ESUU (05/09/2023), ESUD (05/09/2023), ESUT (05/09/2023).
 - Link: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
-- Data da confirmação: 06/12/2026.
-- Observação: cruzamento com a planilha não identificou tickers dessas listas (exceto AMER3/AMER3F, cuja RJ está encerrada conforme item 3, e ESUD11, classificado pela B3 como "Outras Condições", não enquadrado nos critérios de exclusão).
+- Data da confirmação: 07/12/2026 (cruzamento do snapshot B3 de 11/09/2026 com o CSV da CVM e a lista de OPAs da B3 consultados em 07/12/2026).
+- Observação: cruzamento com a planilha não identificou tickers dessas listas (exceto AMER3/AMER3F, cuja RJ está encerrada conforme item 5, e ESUD11, classificado pela B3 como "Outras Condições", não enquadrado nos critérios de exclusão). Casos recentes também verificados e ausentes da planilha: BRKM (BRKM3/BRKM5/BRKM6), AERI3, PCAR3, RAIZ4, BHIA3, AMBP3, PMAM3, JFEN3, RSID3, OSXB3 e demais tickers citados.
 
-2) CVM - OPA em análise (SRE/CVM)
-- Situação consultada: "OPAs - EM ANÁLISE: 0" (Alienação de Controle 0; Aquisição de Controle 0; Aumento de Participação 0; Cancelamento de Registro 0; Voluntária 0; Concorrente 0).
-- Link: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
-- Data da confirmação: 06/12/2026.
+3) B3 - OPAs (consulta em 07/12/2026)
+- OPAs ativas/vigentes: Unifique Telecomunicações (FIQE3, "Em análise"), Desktop (DESK3, "Em análise") e Kepler Weber (KEPL3, "Publicada", leilão em 17/12/2026). Nenhuma dessas empresas está na planilha.
+- OPAs encerradas/indeferidas relevantes: Brava Energia (BRAV3) - "Encerrada"; Atom Educação (ATED3) - "Indeferida pela CVM"; Helbor (HBOR3, alvo) - "Encerrada", ofertada por HBR Realty (HBRE3). Os ativos BRAV3, ATED3 e HBRE3 são mantidos, pois a OPA não está vigente e/ou a empresa não é o alvo.
+- Link: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+- Data da confirmação: 07/12/2026.
 
-3) CVM - OPAs registradas em 2026
-- Situação consultada: 0 ofertas registradas no ano (todas as categorias zeradas).
-- Link: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
-- Data da confirmação: 06/12/2026.
+4) CVM - OPA em análise e OPAs registradas em 2026
+- Última posição disponível: "OPAs - EM ANÁLISE: 0" e 0 ofertas registradas em 2026 (consulta de 06/12/2026).
+- Em 07/12/2026 os endpoints ASP da CVM apresentaram timeout de conexão; a verificação foi complementada pela lista de OPAs da B3 (item 3), que confirma apenas as três OPA ativas acima, todas fora da planilha.
+- Links: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp e https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
 
-4) AMERICANAS S.A. (AMER3, AMER3F) - mantida (não excluída)
+5) AMERICANAS S.A. (AMER3, AMER3F) - mantida (não excluída)
 - Ticker/nome na planilha: AMER3 / AMER3F | AMERICANAS S.A.
 - Situação verificada: recuperação judicial ENCERRADA (não em andamento). Sentença do Juízo da 4ª Vara Empresarial da Comarca da Capital do Estado do Rio de Janeiro (processo nº 0803087-20.2023.8.19.0001) decretou o encerramento da RJ da Americanas e subsidiárias; fato relevante divulgado em 19/10/2026.
 - Fonte oficial: CVM/RAD - Fato Relevante "Encerramento da Recuperação Judicial" (Americanas S.A. - Em Recuperação Judicial), protocolo 1578480.
 - Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
-- Data da confirmação: 06/12/2026.
+- Data da confirmação: 07/12/2026.
 
-5) TÊXTIL RENAUXVIEW S.A. (TXRX) - verificação de consistência
-- Situação: consta na lista B3 de Emissores em Situação Especial como "Recuperação Extrajudicial" (TEX RENAUX - TXRX, desde 01/03/2019).
-- Ação na planilha: nenhum ticker TXRX3/TXRX4/TXRX3F/TXRX4F encontrado na aba Cotacoes_Atuais_B3; portanto, nenhuma linha a excluir.
-- Fonte oficial: B3 Plantão de Notícias (item 1) e página da companhia listada B3 (TXRX, CVM 7544).
-- Link: https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/7544/TXRX/overview?language=pt-br
-- Data da confirmação: 06/12/2026.
+6) LIGHT S.A. (LIGT3, LIGT3F) - mantida (não excluída)
+- Ticker/nome na planilha: LIGT3 / LIGT3F | LIGHT S.A.
+- Situação verificada: recuperação judicial ENCERRADA (não em andamento). Fato relevante de 09/09/2026 informa o encerramento da RJ (processo nº 0843430-58.2023.8.19.0001).
+- Fonte oficial: CVM/RAD - Fato Relevante (Light S.A. - Em Recuperação Judicial), protocolo 1566458.
+- Link: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+- Data da confirmação: 07/12/2026.
 
-6) ESUD11 (FIP IE II) - mantido (não excluído)
+7) ESUD11 (FIP IE II) - mantido (não excluído)
 - Ticker/nome na planilha: ESUD11 | ESUD11 (FDO INV PART INFRAESTRUTURA ENERGIA SUSTENTÁVEL II).
 - Situação verificada: listado pela B3 em "Outras Condições" (não recuperação judicial, não recuperação extrajudicial, não falência, não OPA). Não se enquadra nos critérios de exclusão.
-- Fonte oficial: B3 Plantão de Notícias (item 1) e página do fundo na B3.
+- Fonte oficial: B3 Plantão de Notícias (item 2) e página do fundo na B3.
 - Link: https://sistemaswebb3-listados.b3.com.br/fundsListedPage/funds-main/22/ESUD/FIP/funds-details
-- Data da confirmação: 06/12/2026.
+- Data da confirmação: 07/12/2026.
+
+8) Empresas com nome semelhante a emissores em situação especial, mas distintas - mantidas
+- CAMB3/CAMB3F (CAMBUCI S.A.) x SPRINGS GLOBAL PARTICIPAÇÕES S/A (SGPS3, ausente): empresas distintas; CVM indica CAMBUCI em "FASE OPERACIONAL".
+- MNDL3 (MUNDIAL S.A. - PRODUTOS DE CONSUMO) x MUNDIAL ARTEFATOS DE COURO SA (falida, ausente): empresas distintas; CVM indica MUNDIAL S.A. - PRODUTOS DE CONSUMO em "FASE OPERACIONAL".
+- CEDO3/CEDO4 (CIA FIACAO TECIDOS CEDRO CACHOEIRA) x CACHOEIRA VELONORTE (RJ, ausente): empresas distintas; CVM indica CEDRO E CACHOEIRA em "FASE OPERACIONAL".
+- GEPA3/GEPA4 (RIO PARANAPANEMA ENERGIA S.A.) x PARANAPANEMA S.A. (RJ, ausente): empresas distintas; CVM indica RIO PARANAPANEMA ENERGIA em "FASE OPERACIONAL".
+- HBRE3 (HBR REALTY) x HELBOR (HBOR3, alvo de OPA encerrada): HBR é ofertante, não alvo; CVM indica HBR REALTY em "FASE OPERACIONAL".
 
 METODOLOGIA / REGRAS APLICADAS
 - Foram consultadas fontes oficiais (CVM e B3). Não houve exclusão por rumores/notícias não confirmadas.
-- Não foram excluídas OPAs encerradas/canceladas/indeferidas; CVM indica 0 OPAs em análise e 0 registradas em 2026 na consulta oficial.
-- Não foram excluídas empresas com RJ/RE já encerrada (ex.: AMER3/AMER3F mantidas).
+- Não foram excluídas OPAs encerradas/canceladas/indeferidas (ex.: BRAV3 e ATED3 mantidas; HBRE3 mantida por ser ofertante, não alvo).
+- Não foram excluídas empresas com RJ/RE já encerrada (ex.: AMER3/AMER3F e LIGT3/LIGT3F mantidas).
 - Nenhuma linha foi removida; abas B3_Ticker_Produtos e Resumo preservadas; estrutura/formatação/fórmulas da planilha preservadas.
+- A planilha não foi regravada. Hash SHA-256 antes/depois: e83051f90e0bde02f085c53c3e62f88fd759cdcc4a04fb5c414c6a97f1c7cdc2.
+- Não ficou pendente nenhuma pesquisa ou verificação para o critério solicitado.
