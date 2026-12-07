@@ -1,19 +1,20 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
-Data da análise: 06/12/2026 (domingo)
-Referência de mercado: 18:40 BRT (21:40 UTC), B3 fechada (fim de semana)
+Data da análise: 07/12/2026 (segunda-feira)
+Referência de mercado: cerca de 06:50 BRT (09:50 UTC), pré-abertura da B3
+(a sessão de 07/12 começa às 10h); último fechamento: 04/12/2026
 ================================================================
-Fontes: INVEST.txt (notícias consolidadas em 04/12/2026), CASAS.txt
-(recomendações das 10 casas, 06/12/2026), BESST.txt (ranking setorial,
-06/12/2026), dolar.txt (câmbio atualizado em 06/12/2026; último fechamento
-04/12/2026) e b3_completo_fundamentos.xlsx (cotações de 04/12/2026;
-fundamentos e proventos preservados da base Fundamentus de 19/10/2026).
+Fontes: INVEST.txt (notícias consolidadas em 07/12/2026, pré-abertura),
+CASAS.txt (recomendações das 10 casas), BESST.txt (ranking setorial),
+dolar.txt (câmbio de 04/12/2026) e b3_completo_fundamentos.xlsx
+(cotações de fechamento de 04/12/2026; fundamentos e proventos preservados
+da base Fundamentus de 19/10/2026).
 
 Último fechamento (04/12/2026): Ibovespa 170.284,48 pts (-0,25% no dia;
--3,56% na semana); dólar comercial R$ 5,7084 (+0,39% no dia; quinta alta
-seguida; PTAX venda R$ 5,6934, +1,55%). Mercado fechado em 05-06/12; próxima
-sessão B3: 07/12/2026. Preços de ações abaixo são do fechamento de 04/12
-(planilha) e podem mudar na abertura.
+-3,56% na semana); dólar comercial R$ 5,7084 (+0,39% no dia; +3,50% na
+semana; quinta alta seguida); PTAX venda R$ 5,6934 (+1,55%). O mercado
+reabre hoje (07/12) com o anúncio da segunda etapa do pacote fiscal no
+radar. Preços abaixo são do fechamento de 04/12 e podem mudar na abertura.
 
 ----------------------------------------------------------------
 1. RESPOSTA DIRETA: O QUE COMPRAR
@@ -35,88 +36,103 @@ ISAE4 6% e PSSA3 6%) e 80% em renda fixa.
 
 Fechamento de 04/12/2026 e indicadores (planilha):
   Ativo  Peso  Preço(R$)  Var% dia  P/L*  P/VP**  DY%*  ROE%*  Payout*
-  CMIG4  12%   11,07      +0,09%    7,02  1,25    9,23  15,75  64,7%
-  ISAE4   9%   27,11      +2,03%    6,77  0,93    7,52  12,71  50,9%
-  PSSA3   9%   44,18      +2,41%    7,97  2,11    6,79  22,84  54,2%
+  CMIG4  12%   11,18      +0,36%    7,08  1,25    9,13  15,75  64,7%
+  ISAE4   9%   26,33      -1,35%    6,57  0,92    7,75  12,71  50,9%
+  PSSA3   9%   42,36      -0,84%    7,65  2,09    7,08  22,84  54,2%
 
   * P/L e DY recalculados com o fechamento de 04/12 sobre LPA/proventos 12m
     da planilha. Payout = proventos 12m / LPA (base Fundamentus 19/10/2026).
-  ** P/VP da base Fundamentus de 19/10/2026 (VPA não explícito na planilha).
+  ** P/VP recalculado com o VPA implícito da base Fundamentus (19/10/2026).
   Arredondar para lotes inteiros; a sobra vai para Tesouro Selic.
-  Em dia de volatilidade, fracionar a entrada em 40% / 30% / 30% e usar
-  ordens limitadas reduz o risco de timing.
+  Em dia de volatilidade — e hoje há anúncio de pacote fiscal —, fracionar
+  a entrada em 40% / 30% / 30% e usar ordens limitadas reduz o risco de
+  timing. Evitar comprar na abertura (10h).
 
 Não comprar PETR4 apenas pelo dividendo: há provento extraordinário com
 data com em 07/12/2026 (passa a operar ex em 08/12, pagamento em 23/12).
 Para perfil conservador, o risco de commodity, capex e política de preços
-não compensa a tese de curto prazo. O JCP de ISAE4 de R$ 0,189 tem
-data-ex em 08/10/2026 e pagamento em 07/12/2026; comprar agora não garante
+não compensa a tese de curto prazo. O JCP de ISAE4 de R$ 0,189 tinha
+data-ex em 08/10/2026 e é pago em 07/12/2026; comprar hoje não garante
 esse provento.
 
 ----------------------------------------------------------------
 2. POR QUE ESSA ALOCAÇÃO
 ----------------------------------------------------------------
-2.1 Cenário (revisado em 06/12/2026, sem pregão)
-- Fiscal: pacote/PEC de ajuste fiscal (cortes e revisão de despesas, com
-  discussão sobre precatórios/supersalários) segue sem texto final público;
-  governo e Trabuco alinham envio ao Congresso na semana de 07/12. Sem
-  medidas críveis, prêmio de risco segue alto e favorece cautela.
-- Atividade fraca: PIB do 3º tri de 2026 caiu 0,4% e produção industrial de
-  outubro recuou 0,2%, reduzindo apetite por cíclicas e favorecendo receita
-  previsível/defensiva.
-- Exterior: payroll dos EUA fraco (-6 mil vagas; desemprego 4,0%) aliviou o
-  DXY no curto prazo, mas Fed restritivo e Treasury de 10 anos elevado
-  mantêm ambiente externo desfavorável para risco.
+2.1 Cenário (revisado em 07/12/2026, pré-abertura)
+- Fiscal: a segunda etapa do pacote é esperada para hoje, com impacto de
+  R$ 70-80 bi. O núcleo é uma PEC com gatilho que limita o crescimento
+  real das despesas a menos de 2% quando a dívida sobe, além de corte de
+  emendas, revisão de precatórios e medidas de receita (CSLL dos bancos
+  de 20% para 25% e IR mínimo de 10% para grandes produtores rurais).
+  Lula preservou pisos de saúde/educação, salário mínimo e BPC. O
+  detalhamento e a tramitação (até 22/12) definirão o humor do mercado.
+- Juros: o Copom decide a Selic em 08-09/12; a expectativa é unânime de
+  manutenção em 13,75%. O Fed decide em 09/12 (Super Quarta). Juros
+  altos mantêm o carregamento da renda fixa atrativo e pressionam
+  utilities e ações de crescimento.
+- Atividade fraca: PIB do 3º tri de 2026 caiu 0,4% e produção industrial
+  de outubro recuou 0,2%, reduzindo apetite por cíclicas e favorecendo
+  receita previsível/defensiva.
+- Exterior: payroll dos EUA fraco (-6 mil vagas; desemprego 4,0%) aliviou
+  o DXY no curto prazo, mas Fed restritivo e Treasury de 10 anos acima de
+  5% mantêm ambiente externo desfavorável para risco.
 - Renda fixa: Selic em 13,75% mantém carrego alto; Tesouro IPCA+ com juro
   real próximo de 6,9% segue âncora para conservador. Caixa é reserva para
   volatilidade.
-- Casas (06/12): carteiras de dezembro mantêm seletividade/defensivas e
-  redução de Petrobras. Consenso de qualidade inclui ITUB4/EMBJ3/SBSP3, mas
-  para o recorte conservador a combinação CMIG4/ISAE4/PSSA3 mantém menor
-  beta e previsibilidade de caixa.
+- Casas: carteiras de dezembro mantêm seletividade e redução de Petrobras.
+  O consenso de qualidade inclui ITUB4/EMBJ3/SBSP3, mas para o recorte
+  conservador a combinação CMIG4/ISAE4/PSSA3 mantém menor beta, receita
+  mais previsível e menor dependência do ciclo de crédito. O aumento da
+  CSLL dos bancos reforça a cautela com ITUB4/BBDC4/BBAS3 neste momento.
 
 2.2 Por que cada ação
-- CMIG4: utility regulada, P/L 7,02, P/VP 1,25, DY 9,23%, payout 64,7% e
+- CMIG4: utility regulada, P/L 7,08, P/VP 1,25, DY 9,13%, payout 64,7% e
   ROE 15,75% (preço 04/12). Receita previsível e menor sensibilidade a
-  commodity/câmbio. Âncora defensiva da parcela de ações.
-- ISAE4: transmissão com receita contratada/regulada, P/VP 0,93, P/L 6,77,
-  DY 7,52%, payout 50,9% (preço 04/12). Margem de segurança e fluxo
-  previsível justificam o peso.
-- PSSA3: seguradora com ROE 22,84%, P/L 7,97, DY 6,79% e payout 54,2%
-  (preço 04/12). Peso menor por liquidez inferior à de CMIG4/ISAE4
-  (volume de 1,98 milhão contra 14,8 e 15,4 milhões em 04/12) e por
-  sensibilidade a sinistralidade/ciclo financeiro.
+  commodity/câmbio. Âncora defensiva da parcela de ações. Volume de 12,8
+  milhões em 04/12.
+- ISAE4: transmissão com receita contratada/regulada, P/VP 0,92, P/L 6,57,
+  DY 7,75%, payout 50,9% (preço 04/12). Margem de segurança e fluxo
+  previsível justificam o peso; liquidez menor (4,9 milhões em 04/12).
+- PSSA3: seguradora com ROE 22,84%, P/L 7,65, DY 7,08% e payout 54,2%
+  (preço 04/12). Peso menor por liquidez inferior (1,6 milhão em 04/12)
+  e por sensibilidade a sinistralidade/ciclo financeiro.
 
 2.3 Por que não os alternativos
 - PETR4: P/L baixo e DY alto, mas risco de commodity, política de preços,
   capex e evento de dividendo em 07/12. Não é tese conservadora.
 - ITUB4: boa qualidade (ROE 22,45%, P/L 10,02), porém mais sensível ao
-  ciclo de crédito e à inadimplência. Fica para um perfil moderado.
+  ciclo de crédito e à inadimplência, e agora também ao aumento proposto
+  de CSLL dos bancos. Fica para um perfil moderado.
 - BBSE3: DY de 12,14% e ROE de 84,38%, mas P/VP de 6,77 e resultado muito
   dependente do ciclo de seguros; menor margem de segurança.
 - SBSP3: DY de 12,73%, mas P/VP de 2,74 e exigências de capex/regulação.
-- BBAS3 e MGLU3 caíram 4,23% e 7,29% em 03/12 e ilustram o risco de bancos
-  e varejo em um cenário de atividade fraca.
+- BBAS3 e MGLU3 caíram 1,92% e ficaram estáveis em 04/12; no acumulado,
+  ilustram o risco de bancos e varejo em cenário de atividade fraca.
 - Small caps ilíquidas, cripto e papéis muito sensíveis a juros ficam fora
   do perfil conservador.
 
 ----------------------------------------------------------------
 3. RISCOS
 ----------------------------------------------------------------
-- Fiscal/político: pacote aquém do esperado, atraso na PEC, alta da dívida
-  pública e dólar persistentemente acima de R$ 5,70 elevam o prêmio de
-  risco e podem derrubar a bolsa.
+- Fiscal/político: pacote aquém do esperado, atraso ou desidratação da PEC,
+  alta da dívida pública (83,7% do PIB em outubro) e dólar persistentemente
+  acima de R$ 5,70 elevam o prêmio de risco e podem derrubar a bolsa.
+- Evento de hoje: o anúncio do pacote pode gerar volatilidade intradiária;
+  não comprar na abertura e evitar ordens a mercado nos primeiros minutos.
 - Juros: Selic alta e juros longos elevados aumentam a atratividade da
   renda fixa e pressionam utilities; o Tesouro IPCA+ longo sofre marcação
-  a mercado se o investidor vender antes do vencimento.
+  a mercado se o investidor vender antes do vencimento. Copom e Fed na
+  quarta-feira (09/12) concentram risco de volatilidade.
 - Regulatório: CMIG4 tem controle estatal e risco de decisões políticas;
   ISAE4 depende de revisões tarifárias; PSSA3 está sujeita a sinistralidade
   e regulação do setor de seguros.
-- Dividendos: payout pode cair se o lucro recuar; a tributação de
-  dividendos em 2027 pode reduzir o retorno líquido; proventos passados não
-  se repetem automaticamente.
-- Liquidez e execução: PSSA3 tem liquidez menor; usar ordens limitadas e
-  evitar comprar na abertura de 07/12 ou em dias de notícia fiscal.
+- Tributário: a elevação da CSLL dos bancos afeta o setor financeiro; o IR
+  mínimo sobre grandes produtores rurais afeta o agro. A tributação de
+  dividendos em 2027 pode reduzir o retorno líquido do investidor.
+- Dividendos: payout pode cair se o lucro recuar; proventos passados não se
+  repetem automaticamente.
+- Liquidez e execução: PSSA3 e ISAE4 têm liquidez menor; usar ordens
+  limitadas e evitar comprar em dias de notícia fiscal.
 - Dados: fundamentos/proventos base Fundamentus 19/10/2026; preços de
   fechamento 04/12/2026 (planilha). Confirmar cotação, data-ex e resultados
   antes da ordem.
@@ -126,17 +142,20 @@ esse provento.
 ----------------------------------------------------------------
 4. GATILHOS DE REVISÃO
 ----------------------------------------------------------------
-- Melhora: pacote fiscal crível (R$ 70-80 bi) com tramitação viável, dólar
-  abaixo de R$ 5,60, queda dos juros longos e dados de atividade melhores.
-  Nesse caso, parcela de ações pode subir para até 35%, priorizando ITUB4
-  ou SBSP3 (qualidade/liquidez), mantendo perfil conservador.
+- Melhora: pacote fiscal crível, com gatilhos efetivos e aprovação viável
+  ainda em 2026, dólar abaixo de R$ 5,60, queda dos juros longos e dados de
+  atividade melhores. Nesse caso, a parcela de ações pode subir para até
+  35%, priorizando ITUB4 ou SBSP3 (qualidade/liquidez), mantendo o perfil
+  conservador.
 - Piora: pacote desidratado, dólar acima de R$ 5,75 por vários dias,
   petróleo em queda prolongada, corte de guidance/dividendos, piora de
-  crédito ou Fed mais hawkish. Nesse caso, reduzir ações para 20% ou
-  manter 100% em renda fixa até clareza.
-- Próximos eventos: envio do pacote fiscal (semana de 07/12), Copom
-  (08-09/12), decisão do Fed (09/12), dados de atividade/inflação locais.
-  Sem negociação na B3 em 24 e 31/12; retomada em 04/01/2027.
+  crédito ou Fed mais hawkish. Nesse caso, reduzir ações para 20% ou manter
+  100% em renda fixa até clareza.
+- Próximos eventos: Focus hoje (07/12, 8h30), anúncio do pacote fiscal
+  (07/12), leilão de swap cambial (07/12, 11h30), Copom (08-09/12), Fed
+  (09/12), fluxo cambial (09/12), IPCA de novembro e IBC-Br (11/12),
+  votação do Orçamento de 2027 (até 17/12). Sem negociação na B3 em 24 e
+  31/12; retomada em 04/01/2027.
 
 ----------------------------------------------------------------
 5. DISCLAIMER
@@ -146,6 +165,7 @@ investimento. Rentabilidade passada não garante resultado futuro. Faça
 suitability, diversifique e consulte profissional certificado antes de
 investir.
 
-Atualização 06/12/2026 (domingo, mercado fechado): preços/câmbio revisados
-com último fechamento (04/12/2026). Próximo pregão B3: 07/12/2026.
-Revalidar preços e notícias antes de executar ordens.
+Atualização 07/12/2026 (segunda-feira, pré-abertura): preços revisados com
+o último fechamento (04/12/2026); cenário incorpora o pacote fiscal
+esperado para hoje e a Super Quarta (Copom e Fed em 09/12). Revalidar
+preços e notícias antes de executar ordens.

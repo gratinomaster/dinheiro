@@ -1,194 +1,210 @@
 ================================================================================
 INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
-Data da leitura: 04/12/2026
-Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico,
-        InvestNews e Bloomberg Línea Brasil
+Data da leitura: 07/12/2026 (segunda-feira)
+Horário da consolidação: cerca de 06:50 BRT (09:50 UTC) — B3 abre às 10h
+Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico, InvestNews,
+        Bloomberg Línea, Agência Brasil, Poder360, Brasil 247, G1 e UOL/Estadão
+Observação: consolidado de fim de semana e pré-abertura. O último fechamento
+oficial da B3 é o de 04/12/2026; a sessão de 07/12 ainda não havia começado.
 ================================================================================
 
 1. CENÁRIO FISCAL E POLÍTICA ECONÔMICA (destaque do dia)
 --------------------------------------------------------------------------------
-- O governo prepara um novo pacote de ajuste fiscal de cerca de R$ 70 bilhões
-  (até R$ 80 bilhões, segundo o Times Brasil), combinando cortes de gastos
-  (até R$ 50 bi) e aumento de receitas (cerca de R$ 20 bi). O envio ao
-  Congresso, inicialmente previsto para esta semana, foi adiado para segunda-feira.
-- O pacote é tratado como o primeiro teste do "efeito Trabuco": Luiz Carlos
-  Trabuco Cappi, ex-CEO do Bradesco, foi indicado por Lula para o Ministério da
-  Fazenda. O anúncio já havia destravado o mercado (dólar caiu e Ibovespa subiu),
-  mas analistas alertam que a batalha real será fiscal, não de comunicação.
-- Valor: "PEC fiscal vira teste de força para Trabuco no governo Lula 4".
-  Governo também adia envio do pacote para segunda, segundo fontes.
-- Times Brasil: sem ajuste, dívida pública pode chegar a 90% do PIB em quatro
-  anos; Lula teria barrado cortes em áreas sociais, o que desagrada ao mercado.
-- Trabuco afirmou que deixará todos os conselhos de administração (incluindo o
-  do Bradesco) para eliminar risco de conflito de interesses na Fazenda.
-- Congresso promulgou PEC e Lula oficializou a criação do Ministério da
-  Segurança Pública.
-- InvestNews: com Trabuco na Fazenda, banqueiros voltam a falar até em retorno
-  do grau de investimento ao Brasil.
+- A segunda etapa do pacote de ajuste fiscal deve ser apresentada nesta
+  segunda-feira (07/12) pelo futuro ministro da Fazenda, Luiz Carlos Trabuco.
+  A expectativa é de impacto entre R$ 70 bilhões e R$ 80 bilhões, combinando
+  contenção de despesas e aumento de receitas (Poder360, Valor, O Globo,
+  Brasil 247, 04 a 07/12).
+- PEC (autoria de Jaques Wagner, relatoria de Camilo Santana): o instrumento
+  central é um gatilho que, se a dívida pública entrar em trajetória de alta,
+  limita a expansão real das despesas a menos de 2% ao ano. O texto também
+  prevê proibição de novas vinculações orçamentárias até 2030 e a criação de
+  um conselho de governança fiscal com Executivo, Legislativo e Judiciário.
+- Receitas: discussão de elevação da CSLL dos bancos de 20% para 25% e de
+  alíquota mínima de 10% de IRPF para produtores rurais com rendimentos anuais
+  acima de R$ 600 mil (projeto de lei do deputado Paulo Pimenta). Também estão
+  na mesa restrições a créditos tributários e a tributação de big techs (CSSD
+  de 3% sobre receita bruta), além de revisão de renúncias fiscais.
+- Despesas: corte linear de cerca de 30% nas emendas parlamentares e nos fundos
+  eleitoral e partidário, revisão da trajetória de precatórios, fiscalização de
+  benefícios previdenciários e sociais e redução de despesas administrativas.
+  Parte da economia pode ser redirecionada para investimentos públicos.
+- Lula preservou os pisos constitucionais de saúde e educação, as regras do
+  salário mínimo, o BPC e as regras previdenciárias. O governo diz que o ajuste
+  virá de maior arrecadação, controle de gastos e fiscalização, sem corte nesses
+  benefícios.
+- Dívida bruta do governo geral alcançou 83,7% do PIB em outubro, maior nível
+  desde 2021, com alta de cerca de 12 pontos percentuais no atual mandato.
+- Henrique Meirelles (ex-ministro da Fazenda e ex-presidente do BC) avalia que
+  o Brasil pode recuperar o grau de investimento até 2030, mas condiciona isso
+  a um ajuste fiscal consistente e à estabilização da dívida (Estadão/Brasil
+  247, 07/12).
+- O primeiro pacote, sancionado em novembro (LC 239/2026), é estimado em
+  economia de R$ 45,1 bi a R$ 56,1 bi para 2027. A nova rodada é tratada como o
+  primeiro teste do "efeito Trabuco" antes de ele assumir a pasta, em janeiro.
+- Tramitação: o governo quer votar as medidas antes do Orçamento de 2027
+  (previsto para 17/12) e antes do recesso legislativo (22/12). Uma PEC exige
+  308 deputados e 49 senadores, em dois turnos. O calendário curto é o principal
+  risco de desidratação do pacote.
 
-2. CASO MASTER / FGC / BANCOS
+2. COPOM, JUROS E INFLAÇÃO
 --------------------------------------------------------------------------------
-- FGC afastou seu diretor-presidente, Daniel Lima, após reportagem sobre troca
-  de mensagens com o ex-banqueiro Vorcaro (caso Banco Master). O conselho abriu
-  investigação interna. O afastamento pode prejudicar as negociações para a
-  federalização do BRB.
-- Banco Central decretou liquidação extrajudicial de duas instituições do
-  conglomerado BMP (grupo BMP e Conta Pronta), que operava nos setores
-  imobiliário e de saúde. O controlador da BMP foi indiciado por suposto elo
-  com organização criminosa; a empresa já havia sido alvo de operação da PF e
-  de ataque hacker.
-- PF tem prazo de dez dias para refazer relatórios sobre o caso Master.
-- Fachin disse que pode retomar ainda neste ano (dia 17) a análise sobre
-  ministros do STF citados no caso Master.
-- CNN Money: "Mercado afasta temor de alta de juros e debate corte mais cedo
-  após Trabuco".
+- O Copom decide a Selic em 08-09/12 (anúncio na quarta, 09/12). Levantamento
+  do Valor com 115 instituições mostra unanimidade na manutenção da Selic em
+  13,75% ao ano nesta última reunião de 2026.
+- Para 2027, as projeções divergem: cerca de 30% dos participantes não esperam
+  cortes; metade vê a Selic em 13% ou mais no fim do ano. A trajetória depende
+  do avanço da agenda fiscal (Valor/Brasil 247, 07/12).
+- Instituições: Santander vê corte a partir de junho e Selic de 12,5% no fim de
+  2027; Goldman Sachs projeta 12,5%; Franklin Templeton vê 13%; Quantitas espera
+  13,75% até o fim de 2027; Itaú projeta Selic parada em 13,75% e IPCA de 6,0%
+  em 2027 (revisão de 04/12).
+- Boletim Focus é divulgado hoje (07/12), às 8h30 (horário de Brasília). Na
+  edição de 30/11, as medianas eram: IPCA 5,17% (2026) e 5,19% (2027); Selic
+  13,75% (2026) e 13,00% (2027); PIB 1,70% (2026) e 0,90% (2027); dólar médio
+  R$ 5,60 (2026) e R$ 5,50 (2027).
+- Inflação segue acima do teto da meta (3,0% com tolerância de 1,5 p.p.), e as
+  expectativas continuam desancoradas, o que sustenta juros altos por mais tempo.
+- O Fed decide os juros dos EUA também em 09/12 (Super Quarta). A ata anterior
+  indicava que quase todos os diretores previam novas altas ou juros restritivos
+  por mais tempo.
 
-3. MERCADOS E ATIVOS
+3. MERCADOS E ATIVOS (ÚLTIMO FECHAMENTO: 04/12/2026)
 --------------------------------------------------------------------------------
-- Ibovespa: cerca de 171.450 pontos (+0,44%).
-- Dólar comercial: em torno de R$ 5,67 (-0,21% no dia, com oscilações).
-- Bitcoin: perto de US$ 50 mil, com forte queda (cerca de -5,9%), após perdas
-  recordes de investidores.
-- Nvidia despencou quase 9%, em meio a incertezas regulatórias, temores sobre
-  investimentos em IA e a audiência do CEO Jensen Huang no Congresso dos EUA.
-- S&P 500 e Nasdaq recuaram com a queda da Nvidia e preocupações sobre a
-  estagnação da receita da OpenAI. Bloomberg Línea registra Nasdaq -1,93%.
-- Anthropic: IPO recorde de US$ 107,3 bilhões, superando a SpaceX como o maior
-  da história; ação passou a integrar o Nasdaq-100. Desempenho em bolsa, porém,
-  tem sido volátil (forte queda no segundo dia de negociação).
-- SpaceX concluiu emissão de títulos de US$ 32 bilhões, com rendimento acima
-  de 8%.
-- Tesouro Direto: à espera do pacote fiscal, taxas subiram e os prefixados
-  superam 14% ao ano.
-- Gestores veem oportunidades na bolsa para 2027; Bradesco BBI elevou ações
-  brasileiras com Trabuco na Fazenda (potencial de alta de 30%), enquanto
-  Morgan Stanley rebaixou ações do Brasil e projeta queda do Ibovespa em 2027.
-- Ações recomendadas para dezembro: corretoras reduzem exposição a empresas
-  ligadas ao câmbio (como Petrobras) e ampliam setores defensivos.
-- B3 vai incorporar ações de empresas brasileiras listadas no exterior ao
-  Ibovespa.
-- Wall Street planeja funcionar 23 horas por dia; juros de 10 anos dos EUA
-  superaram 5%.
+- Ibovespa: 170.284,48 pontos (-0,25% no dia; quarta queda consecutiva; -3,56%
+  na semana; -4,52% em dezembro; +5,68% no ano). Máxima de 171.915,71 e mínima
+  de 170.157,79. Volume financeiro entre R$ 17 bi e R$ 24,8 bi, conforme a fonte.
+- Dólar comercial: R$ 5,7084 (+0,39%; quinta alta seguida; +3,50% na semana).
+  PTAX de venda: R$ 5,6934 (+1,55%). Euro PTAX de venda: R$ 6,1728 (+1,70%).
+- Na pré-abertura de 07/12, o mercado aguarda o pacote fiscal, o Focus e o
+  leilão de swap cambial do BC (até 100 mil contratos, rolagem do vencimento de
+  04/01/2027, às 11h30). A Super Quarta (Copom e Fed) deve concentrar a
+  volatilidade da semana.
+- Juros futuros (DIs) recuaram ao longo da curva em 04/12, aliviando parte da
+  pressão, mas os prêmios seguem elevados.
+- Bolsas externas: payroll dos EUA fraco (-6 mil vagas em novembro; desemprego
+  caiu de 4,1% para 4,0%) reduziu a aposta em aperto mais agressivo, mas ações
+  de tecnologia e de IA caíram com temores sobre receita da OpenAI e pressões
+  regulatórias sobre a Nvidia. Treasury de 10 anos segue acima de 5%.
+- Bitcoin operava perto de US$ 50 mil, com forte queda e volatilidade.
+- Petróleo caiu em 04/12, apesar das tensões no Estreito de Ormuz (relatos de
+  petroleiros atingidos por minas), por temores de excesso de oferta.
+- Fluxo e câmbio: o BC divulga o fluxo cambial da semana em 09/12.
 
 4. ECONOMIA BRASILEIRA E INDICADORES
 --------------------------------------------------------------------------------
-- PIB brasileiro contraiu 0,4% no 3º trimestre, com queda de serviços e
-  investimentos (pior que a expectativa de -0,3%); agro e indústria cresceram.
-- IBGE: pobreza caiu ao menor nível desde 2012, mas ainda atinge cerca de 1/4
-  da população.
-- OCDE reduziu a previsão de crescimento do Brasil para 1,6% em 2027.
-- Crimes cibernéticos: perda direta de R$ 45 bilhões (Valor) e custo potencial
-  de R$ 57,8 bilhões por ano ao PIB (CNN Money); revisão de cibersegurança
-  impõe custo multibilionário aos bancos.
-- Escala 5x2: governo publica novas portarias com as regras. Fim da escala 6x1
-  pode somar 0,5 ponto ao IPCA de 2027 e reduzir o PIB, calcula o Daycoval.
-- Reforma tributária: apenas 17% dos escritórios estão preparados para a
-  tributária, diz pesquisa; CBS já é obrigatória na nota e 780 mil empresas
-  cometem erros; ITCMD muda em 2027 e seis estados ainda não atualizaram
-  alíquotas.
-- IR sobre dividendos: entenda como saber se você vai pagar em 2027.
-- Pix: número de processos de mecanismo de devolução mais que dobrou em 2026.
+- PIB do 3º trimestre de 2026 caiu 0,4% ante o 2º tri (primeira queda trimestral
+  desde 2021); em 12 meses, alta de 2,0%; ante igual período de 2025, +1,1%.
+  Serviços caíram além do esperado; agro e indústria cresceram.
+- Produção industrial de outubro recuou 0,2%.
+- Balança comercial de novembro: superávit de US$ 7,66 bi, o segundo maior para
+  o mês na série histórica (atrás apenas de novembro de 2023) e 33% acima de
+  novembro de 2025. Exportações cresceram 24%; o saldo anual acumula US$ 78,5 bi.
+- OCDE reduziu a projeção de crescimento do Brasil para 1,6% em 2027 (1,8% em
+  2026), citando juros altos, inflação e dificuldades fiscais.
+- Governo acelera a compra de alimentos para conter risco de alta de preços
+  associado ao El Niño (Brasil 247, 07/12).
+- Reforma tributária: CBS já é obrigatória na nota; pesquisa aponta que apenas
+  17% dos escritórios estão preparados. ITCMD muda em 2027 e seis estados ainda
+  não atualizaram alíquotas.
+- IR sobre dividendos: investidores devem se preparar para a tributação a partir
+  de 2027. Escala 5x2 e fim da escala 6x1 seguem no radar de custos e inflação.
+- Pix: processos de mecanismo de devolução mais que dobraram em 2026.
 
 5. EMPRESAS E NEGÓCIOS
 --------------------------------------------------------------------------------
+- Bancos: a proposta de elevar a CSLL de 20% para 25% atinge diretamente
+  Itaú, Bradesco, Banco do Brasil, Santander e demais instituições financeiras,
+  com potencial de reduzir lucro líquido e dividendos. É o principal risco novo
+  para o setor no pacote fiscal de hoje.
+- Agro: a alíquota mínima de 10% de IRPF para produtores com renda acima de
+  R$ 600 mil pode afetar empresas e produtores do agronegócio; o setor também
+  monitora tarifas externas e o risco climático do El Niño.
+- Caso Master/FGC: relatório da PF teria omitido voto de Alexandre de Moraes
+  favorável a Vorcaro (Brasil 247, 07/12); o caso segue no radar de bancos e do
+  BRB. O BC liquidou extrajudicialmente instituições do conglomerado BMP.
+- Casas Bahia: herdeiro prepara ação contra os filhos em disputa envolvendo
+  R$ 197 milhões (Brasil 247, 07/12).
 - Vale: espera que metais básicos cheguem a 45% da geração de caixa no médio e
-  longo prazo; Bradespar vê China e IA sustentando preços dos metais.
-- Petrobras pode rever seu plano de investimentos diante do cenário volátil,
-  apenas seis meses após divulgá-lo.
-- JBS/MBRF: Joesley Batista prevê oportunidade rara no Sudeste Asiático com
-  planos bilionários na Indonésia; JBS prepara transição sem mudar estratégia;
-  lucro caiu afetado por cotas da China.
-- Embraer: trava queda de braço com acionistas por bônus de executivos; tem 80%
-  do mercado de aeronaves regionais nos EUA e é ameaçada por novas tarifas.
-- Grupo Porto quer desfazer sociedade com a Oncoclínicas via arbitragem.
-- Patria prepara entrada de sócio chinês no negócio de atacarejo; também
-  adquiriu ativos da UnitedHealth no Chile e na Colômbia (US$ 1 bilhão).
-- Iguatemi muda estratégia de crescimento e inclui até hotéis nos planos.
-- Elo pode pagar até R$ 16 milhões ao ano por naming rights do Mané Garrincha.
-- Leilão de baterias para armazenamento de energia contrata mais 24 projetos e
-  prevê R$ 14,91 bilhões em investimentos; especialistas dizem que a aposta
-  ainda fica aquém do necessário para absorver o excesso de energia.
-- Ipiranga conquista terminais logísticos na Ferrovia Norte-Sul.
-- Paranapanema: discreta troca de controle na antiga gigante do cobre.
-- Argentina terá uma das maiores minas de cobre do mundo após investimento de
-  US$ 8,7 bilhões (projeto da BHP).
+  longo prazo; Bradespar vê China e IA sustentando preços dos metais (04/12).
+- Petrobras: pode rever o plano de investimentos diante do cenário volátil,
+  seis meses após divulgá-lo (04/12). Há provento extraordinário com data com em
+  07/12/2026 (passa a operar ex em 08/12; pagamento em 23/12).
+- JBS/MBRF: Joesley Batista vê oportunidade no Sudeste Asiático e planos na
+  Indonésia; lucro afetado por cotas da China (04/12).
+- Embraer: queda de braço com acionistas por bônus de executivos; 80% do mercado
+  de aeronaves regionais nos EUA e risco de novas tarifas (04/12).
+- Grupo Porto quer desfazer sociedade com a Oncoclínicas via arbitragem (04/12).
+- Patria prepara sócio chinês no atacarejo e comprou ativos da UnitedHealth no
+  Chile e na Colômbia (US$ 1 bilhão) (04/12).
+- Leilão de baterias contrata mais 24 projetos e prevê R$ 14,91 bi em
+  investimentos (04/12). Ipiranga conquista terminais na Ferrovia Norte-Sul.
+- Paranapanema: discreta troca de controle. Argentina terá uma das maiores minas
+  de cobre do mundo com investimento de US$ 8,7 bi (projeto da BHP) (04/12).
 
-6. TECNOLOGIA, IA E CRIPTO
+6. TECNOLOGIA, IA E CRIPTO (CONTEXTO DE 04/12)
 --------------------------------------------------------------------------------
-- Nvidia: novas pressões após audiência de Jensen Huang no Congresso; Nobel de
-  Economia vê risco à influência global dos EUA com suspeitas de contrabando de
-  chips da Nvidia. Chips Blackwell apareceram em data center chinês ligado a
-  Alice Huang.
-- OpenAI: notícia de estagnação da receita reacende temores sobre o setor de IA.
-- Anthropic: após IPO recorde, integra o Nasdaq-100; analistas divergem entre
-  compra e venda a descoberto.
-- Criptografia pós-quântica: transição pode levar até 10 anos e desafia setores
-  estratégicos; criptomoedas desabam após apelo dos EUA por criptografia
-  avançada; Bitcoin e outras criptos correm para reforçar segurança contra a
-  ameaça quântica.
-- ByteDance enfrenta obstáculos para instalar data center no Brasil após
-  restrições dos EUA; EUA dificultam data center no Ceará.
-- Câmara aprovou PL para regular a concorrência de big techs (texto ainda vai
-  ao Senado).
-- Meta: agente de IA "Muse" chega ao Brasil; empresa deve fechar acordo para
-  alugar chips de IA de joint venture do Google com a Blackstone.
-- Samsung prepara apresentação de seu 1º robô humanoide na CES, em janeiro.
-- CMN proíbe derivativos ligados a eventos, levantando debate sobre a
-  criptoeconomia no Brasil.
+- Nvidia: pressão após audiência de Jensen Huang no Congresso dos EUA e suspeitas
+  de contrabando de chips; chips Blackwell apareceram em data center chinês.
+- OpenAI: notícia de estagnação da receita reacendeu temores sobre o setor de IA.
+- Anthropic: após IPO recorde de US$ 107,3 bi, passou a integrar o Nasdaq-100,
+  com desempenho volátil. SpaceX concluiu emissão de títulos de US$ 32 bi.
+- Criptografia pós-quântica: transição pode levar até 10 anos; criptomoedas
+  caíram após apelo dos EUA por criptografia avançada.
+- ByteDance enfrenta obstáculos para instalar data center no Brasil; Câmara
+  aprovou PL de concorrência de big techs (vai ao Senado).
+- Meta lança agente de IA "Muse" no Brasil; Samsung prepara robô humanoide para
+  a CES de janeiro. CMN proíbe derivativos ligados a eventos.
 
 7. INTERNACIONAL E GEOPOLÍTICA
 --------------------------------------------------------------------------------
-- Lula, em cúpula do Mercosul, disse que o Brasil pode fazer acordos fora do
-  bloco (em indireta à Argentina) e ameaçou aumentar o controle alfandegário;
-  também se reuniu com o novo presidente paraguaio e tratou de Itaipu.
+- Oriente Médio: tensões no Estreito de Ormuz e relatos de petroleiros atingidos
+  por minas mantêm prêmio de risco no petróleo, mesmo com temor de excesso de
+  oferta. Força de paz apoiada pelos EUA deve entrar em Gaza em até 60 dias.
+- EUA: payroll fraco em novembro e desemprego em 4,0%; Fed decide juros em 09/12
+  e deve manter postura restritiva. Treasury de 10 anos acima de 5%.
+- Israel: Eisenkot anuncia novo governo e encerra a era Netanyahu (06/12).
+- China: Xi Jinping define prioridades econômicas para 2027 e reforça combate à
+  corrupção (Brasil 247, 07/12).
+- Argentina: Milei volta a atacar Lula e associa o brasileiro a atentados no
+  país (06/12). Lula defende acordos fora do Mercosul e maior controle
+  alfandegário.
 - Trump disse gostar de Lula, mas voltou a questionar a justiça das eleições
-  brasileiras.
-- Oriente Médio: força de paz apoiada pelos EUA entrará em Gaza em até 60 dias,
-  segundo comandante; nova onda de tensão freia a queda do petróleo.
-- Petróleo dispara com ameaças de ataques no Oriente Médio, apesar de alertas
-  sobre excesso de oferta.
-- Ata do Fed mostra que quase todos os diretores preveem mais altas de juros
-  nos EUA.
-- Mercado de trabalho dos EUA perdeu 6 mil vagas em novembro; desemprego caiu
-  a 4%.
+  brasileiras (contexto de 04/12).
 
 8. AGRO
 --------------------------------------------------------------------------------
+- Pacote fiscal de hoje inclui IR mínimo de 10% para produtores rurais com
+  rendimento anual acima de R$ 600 mil, tema que pode pesar sobre o agronegócio.
 - Nova tarifa dos EUA sobre o açúcar brasileiro ameaça elevar preços
-  internacionais.
-- Citi prevê forte queda no preço do café com aumento da oferta do Brasil e do
-  Vietnã.
-- Preços do whey despencam com o avanço de alternativas proteicas à base de
-  leite (44% abaixo da máxima histórica).
-- Tereos enxuga trading na Europa e transfere atividades ao Brasil.
-- Governo e produtores acusam Macron de desinformação ao chamar a carne
-  brasileira de "dopada".
-- Amaggi adota biodiesel no transporte de soja pela Amazônia para reduzir
-  custos; Kepler Weber processa 70% mais aço e vê demanda por armazenagem em
-  alta.
+  internacionais. Citi prevê forte queda do café com aumento da oferta do Brasil
+  e do Vietnã. Preços do whey despencam com alternativas proteicas.
+- Tereos enxuga trading na Europa e transfere atividades ao Brasil. Amaggi adota
+  biodiesel no transporte de soja pela Amazônia; Kepler Weber vê demanda por
+  armazenagem em alta. Governo e produtores rebatem Macron sobre a carne
+  brasileira.
 
-9. DESTAQUES DE COMPORTAMENTO E ESTILO DE VIDA (contexto de riqueza)
+9. DESTAQUES DE COMPORTAMENTO E ESTILO DE VIDA (CONTEXTO)
 --------------------------------------------------------------------------------
-- Warren Buffett morre aos 96 anos; fortuna de mais de US$ 150 bilhões ficará
-  com os três filhos. Lições sobre juros compostos, foco e humildade dominam as
-  colunas de investimento.
+- Warren Buffett morreu aos 96 anos; fortuna de mais de US$ 150 bi ficará com os
+  três filhos. Lições sobre juros compostos, foco e humildade dominam as colunas.
 - Fundador da Zara (Amancio Ortega) supera Bernard Arnault (LVMH) no ranking de
-  bilionários.
-- Bombardier Global 8000 bate recorde de velocidade civil mais alta desde o
-  Concorde (Mach 0,95).
-- Classe média sobe a 42,8% na América Latina; Noruega lidera ranking de
-  melhores países para se aposentar (Brasil é o 41º).
+  bilionários. Bombardier Global 8000 bate recorde de velocidade civil desde o
+  Concorde. Classe média sobe a 42,8% na América Latina; Noruega lidera ranking
+  de melhores países para se aposentar (Brasil é o 41º).
 
 ================================================================================
 SÍNTESE DO DIA
 --------------------------------------------------------------------------------
-O mercado brasileiro vive um compasso de espera pelo pacote fiscal de ~R$ 70
-bilhões e pela PEC que dará o tom do governo Lula 4 sob Trabuco na Fazenda. O
-Ibovespa opera em leve alta e o dólar recua, mas o cenário externo pesa: Nvidia
-e ações de IA caem com a audiência de Jensen Huang e o temor sobre a receita da
-OpenAI, arrastando Nasdaq e Bitcoin (perto de US$ 50 mil). No radar doméstico,
-o caso Master/FGC (afastamento de Daniel Lima) e a liquidação do conglomerado
-BMP pelo BC dominam a pauta financeira. Na economia real, PIB -0,4% no 3º
-trimestre e pobreza no menor nível desde 2012. Reforma tributária, escala 5x2 e
-IR sobre dividendos seguem como temas de impacto direto no bolso do investidor.
+O mercado abre a semana com o foco total no anúncio da segunda etapa do pacote
+fiscal, previsto para hoje, com impacto estimado de R$ 70 bi a R$ 80 bi. O texto
+combina gatilho de contenção de despesas vinculado à dívida, corte de emendas e
+medidas de receita (CSLL dos bancos de 20% para 25% e IR mínimo sobre grandes
+produtores rurais). Lula preservou pisos de saúde e educação, salário mínimo e
+BPC, o que reduz o alcance do ajuste na avaliação de parte do mercado. O último
+fechamento (04/12) foi negativo: Ibovespa em 170.284,48 pontos (-0,25%, -3,56%
+na semana) e dólar em R$ 5,7084 (+0,39%, +3,50% na semana). A semana ainda traz
+o Focus hoje, o Copom (Selic esperada em 13,75%) e o Fed na quarta-feira (09/12),
+além do fluxo cambial e de dados de atividade. O cenário recomenda cautela,
+seletividade e atenção ao detalhamento e à tramitação do pacote fiscal.
 ================================================================================
