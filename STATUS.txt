@@ -1,22 +1,29 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-08 03:54:55 UTC
+Data/hora da verificação: 2026-12-08 15:01:13 UTC
 
 Saudação recebida: "Oi, tudo bem?" — solicitação executada.
 
 Conteúdo verificado (raiz):
-- BESST.txt: ranking setorial de ações (B3), análise datada de 07/12/2026.
-- CASAS.txt: recomendações consolidadas de 10 casas (atualização 07/12/2026 01:37 UTC).
-- EXCLUIDOS.txt: verificação de OPA/RJ/falência; nenhuma exclusão confirmada (06/12/2026).
-- INVEST.txt: resumo consolidado de notícias de mercado (leitura de 07/12/2026, pós-fechamento).
-- dolar.txt: fechamento do dólar/PTAX/euro/Ibovespa (último fechamento 04/12/2026; consulta em 06/12/2026).
-- hoje.txt: recomendação objetiva de compra, perfil conservador (análise de 07/12/2026).
-- b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3, 3 abas
-  (B3_Ticker_Produtos, Cotacoes_Atuais_B3, Resumo) verificada.
-- .github/workflows/: automações (besst, casas, dolar, removefalencia, tabelarun, updateall, blank).
+- BESST.txt: ranking setorial de ações (B3), análise datada de 08/12/2026
+  (dados de mercado de 07/12/2026).
+- CASAS.txt: recomendações consolidadas de 10 casas (atualização 08/12/2026
+  00:20 UTC; noite de 07/12/2026).
+- EXCLUIDOS.txt: verificação de OPA/RJ/falência; nenhuma exclusão confirmada
+  (verificação de 08/12/2026).
+- INVEST.txt: resumo consolidado de notícias de mercado (leitura de 07/12/2026,
+  pós-fechamento).
+- dolar.txt: fechamento do dólar/PTAX/euro/Ibovespa (último fechamento
+  04/12/2026; consulta em 06/12/2026).
+- hoje.txt: recomendação objetiva de compra, perfil conservador (análise de
+  07/12/2026).
+- b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3, abas
+  B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo verificadas.
+- .github/workflows/: automações (besst, casas, dolar, removefalencia,
+  tabelarun, updateall, blank).
 
 Ações realizadas nesta execução:
 - Repositório analisado (estrutura, arquivos de texto, planilha e histórico git).
-- Conteúdo dos relatórios e metadados da planilha conferidos.
+- Conteúdo dos relatórios, datas de referência e metadados da planilha conferidos.
 - STATUS.txt atualizado na raiz com a verificação atual.
-- Nenhum outro arquivo existente exigiu alteração; nenhum arquivo foi criado em subpastas
-  e a pasta "resultados" não foi criada.
+- Nenhum outro arquivo existente exigiu alteração; nenhum arquivo foi criado em
+  subpastas e a pasta "resultados" não foi criada.
