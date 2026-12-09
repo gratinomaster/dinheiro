@@ -1,21 +1,22 @@
 ================================================================================
 CASAS.txt — RECOMENDAÇÕES, ANÁLISES E VISÕES RECENTES DAS 10 CASAS
-Data da atualização: 09/12/2026 07:20:00 UTC (madrugada de quarta-feira 09/12 em
-        Brasília; B3 fechada; reabre hoje às 10h00 de Brasília). Substitui
-        integralmente a versão anterior (08/12/2026 00:20 UTC).
+Data da atualização: 09/12/2026 22:57 UTC (19h57 de Brasília, após o fechamento
+        da B3 e a decisão do Copom). Substitui integralmente a versão anterior
+        (09/12/2026 07:20 UTC).
 Janela priorizada: 09/11/2026 a 09/12/2026 (últimos 30 dias). Consolida as
         carteiras de dezembro publicadas entre 28/11 e 07/12, além de relatórios
-        e visões divulgados até 08/12/2026. A edição mais recente do Stock Guide
+        e visões divulgados até 09/12/2026. A edição mais recente do Stock Guide
         da Blue3 é a de 05/12/2026 (111 ações: 20 compras, 86 neutras e 5 vendas).
-        Referência de mercado: último fechamento consolidado/última leitura
-        (08/12/2026) — Ibovespa 167.726,17 pontos (-0,68% no dia; sexta queda
-        seguida; mínima 166.411,32 e máxima 168.823,88; volume financeiro de
-        cerca de R$ 10 bilhões); dólar comercial R$ 5,7239 (+0,57%, com máxima
-        de R$ 5,7982 e mínima de R$ 5,7020); PTAX venda R$ 5,7726 (+1,80%) e
-        compra R$ 5,7720; euro PTAX venda R$ 6,2800 (+1,92%). O dia foi marcado
-        pelo avanço do pacote fiscal (PEC/PL/decreto) e pela elevação da CSLL
-        dos bancos de 20% para 25%, o que pressionou bancos e o Ibovespa. [19]
-        [20][21][22]
+        Referência de mercado: fechamento de 09/12/2026 — Ibovespa 168.112,33
+        pontos (+0,23% no dia; primeira alta de dezembro, interrompendo seis
+        quedas seguidas; máxima 169.547,96 e mínima 167.039,46; volume de
+        R$ 27,45 bilhões); dólar comercial R$ 5,6867 (-0,66%; mínima R$ 5,673).
+        No dia, o Federal Reserve elevou os juros em 0,25 p.p. (para 4,00%–4,25%)
+        e sinalizou aperto adicional em 2027; o Copom manteve a Selic em 13,75%
+        a.a. (283ª reunião, decisão às 18h56, segunda manutenção seguida), com
+        projeção de IPCA de 5,5% em 2026, 5,1% em 2027 e 3,6% no 2T2028. O
+        mercado digere o pacote fiscal (PEC/PL/decreto) e a elevação da CSLL dos
+        bancos de 20% para 25%. [19][20][21][22][26][27]
 Fontes: sites institucionais/PDFs, Bloomberg Línea, Reuters/Investing.com,
         InfoMoney, Exame, Estadão/E-Investidor, Valor Investe, Money Times, VEJA,
         O Globo, Folha, UOL, B3/Bora Investir, TradeNews, SpaceMoney, ADVFN,
@@ -53,7 +54,18 @@ Observação 5: Correções/atualizações desta edição em relação à versã
         Brazil Opportunities Conference do J.P. Morgan (02–03/12); (e) incluída
         a elevação da PRIO3 pelo Bradesco BBI e os resultados do BPAC11 no 3T26;
         (f) atualizados mercado, câmbio e expectativa do Copom de 09/12; (g)
-        mantida a ressalva sobre a lista nominal fechada do Stock Guide Blue3.
+        mantida a ressalva sobre a lista nominal fechada do Stock Guide Blue3;
+        (h) incluída a revisão do Bradesco BBI para bancos de 2027 (08/12):
+        ITUB4 segue favorito (alvo R$ 45, ~13% de upside, DY ~9%), BBAS3 com
+        lucro de 2027 cortado em 65% (R$ 9,1 bi, alvo R$ 16, payout zero) e
+        Santander Brasil com corte de 9% (alvo R$ 25); (i) registrado o corte do
+        J.P. Morgan de overweight para neutro em Brasil (02/12, Reuters), com
+        México elevado a overweight e LatAm com desempenho inferior; (j)
+        incluídas a carteira "Arrojada" da Ágora e as metas da Genial para o
+        Ibovespa (187.334 no fim-2026 e 204.493 no fim-2027); (k) adicionados os
+        rankings de dividendos do InfoMoney (03/12) e de carteiras da ADVFN
+        (04/12); (l) atualizados mercado, câmbio e o resultado do Copom/Fed de
+        09/12 (Selic mantida em 13,75%; Fed +0,25 p.p.).
 Observação 6: Relatório informativo. Não é recomendação personalizada.
         Rentabilidade passada, preço-alvo, dividend yield e projeções não
         garantem retorno. Preços e alvos podem mudar ao longo do pregão de
@@ -136,12 +148,13 @@ e teve peso reduzido pela XP. VALE3 é mantida por Safra, Ágora, BB e Santander
 Ações da Genial e do Top Ações da XP; Blue3 vê neutra. [IT1][BTG5][GEN1][GEN2]
 [SAN1][XP1][XP3][BB4][B3S1]
 
-SINAL DE CAUTELA (quase unânime): Selic em 13,75% (Copom decide hoje, 09/12, por
-volta das 18h30; expectativa praticamente unânime de manutenção, a segunda
-seguida). Pacote fiscal ainda em tramitação, CSLL dos bancos de 20% para 25%,
-dólar volátil (PTAX subiu 1,80% em 08/12) e Fed na mesma semana (Super Quarta)
-mantêm recomendação de seletividade e entrada em tranches. Não há “compra
-óbvia” sem risco. [1][2][19][20][21][22]
+SINAL DE CAUTELA (quase unânime): o Copom manteve a Selic em 13,75% (segunda
+manutenção seguida) e o Fed elevou os juros em 0,25 p.p. (para 4,00%–4,25%),
+sinalizando aperto adicional em 2027. Pacote fiscal ainda em tramitação, CSLL
+dos bancos de 20% para 25%, dólar volátil (recuou 0,66% em 09/12, após a PTAX
+subir 1,80% em 08/12) e revisões baixistas para bancos em 2027 (Bradesco BBI)
+mantêm a recomendação de seletividade e entrada em tranches. Não há “compra
+óbvia” sem risco. [1][2][26][27][BBI5]
 ================================================================================
 1. ANÁLISE INDIVIDUAL DAS 10 CASAS
 ================================================================================
@@ -221,15 +234,30 @@ Publicações recentes (janela 30 dias):
   para R$ 69 (retorno total de ~22% com dividendos/recompras, ~R$ 79). [BBI3]
 - 01/12/2026: BBI divulgou “melhores ideias 2027” (overweight Brasil/Chile,
   ~20% de upside estimado; Brasil entre os mercados mais baratos). [BBI1]
+- 04/12/2026: ADVFN registrou a carteira "Arrojada" da Ágora (SBSP3, EMBJ3,
+  UGPA3, RDOR3 e GGBR4, 20% cada). [AG4]
+- 08/12/2026: BBI revisou as projeções dos grandes bancos para 2027, com visão
+  conservadora para o ciclo de crédito, e manteve as recomendações. [BBI5]
 Ágora Top 10 (dez/2026, 10% cada): AXIA3, BPAC11, CSMG3, CXSE3, ISAE4, PETR4,
   SBSP3, VALE3, VBBR3, VIVT3. Mudança: saiu B3SA3 e entrou BPAC11. [AG1][AG2]
 Ágora Dividendos (dez/2026, 20% cada): CXSE3, ISAE4, VIVT3, ITUB4, CSMG3.
   Dividend yield médio estimado 8,6%; mantidos os cinco nomes. [AG3]
+Ágora "Arrojada" (dez/2026, 20% cada): SBSP3, EMBJ3, UGPA3, RDOR3, GGBR4. [AG4]
 Bradesco BBI — “melhores ideias 2027” (01/12):
   Large caps: ITUB4, VBBR3, SUZB3, SBSP3, EMBJ3, WEGE3, JBS, SMFT3, TOTS3,
   RADL3, YDUQ3, ALOS3.
   Mid caps: OPCT3, ORVR3, INTB3, TTEN3, QUAL3, VTRU3, DIRR3.
   Visão: overweight Brasil/Chile; AXIA3 outperform (alvo R$ 79). [BBI1][BBI2]
+Bradesco BBI — revisão de bancos para 2027 (08/12):
+  Visão conservadora para o ciclo de crédito (economia desacelerando e piora da
+  qualidade de ativos). ITUB4 segue favorito: lucro de 2027 cortado em 3% para
+  R$ 52,1 bi, outperform mantido, alvo R$ 45 (~13% de upside) e DY ~9% em 2027,
+  com cerca de R$ 19 bi de capital excedente (até ~R$ 22 bi com o payout mínimo
+  do 4T). BBAS3 é a maior preocupação: lucro de 2027 cortado em 65% para
+  R$ 9,1 bi, alvo de R$ 20 para R$ 16, recomendação neutra, ROE de 4,8% e payout
+  zero. SANB11: lucro de 2027 cortado em 9% para R$ 13,2 bi, neutra, alvo de
+  R$ 27 para R$ 25. ITSA4: outperform mantido, alvo de R$ 15,40 para R$ 15,50.
+  [BBI5]
 Bradesco BBI — leitura setorial (nov–dez):
   PRIO3 entrou na lista de preferidas de energia, ao lado de VBBR3, UGPA3 e
   PASS3; a petroleira tomou o lugar de PETR3/PETR4 entre as preferidas (BBI
@@ -371,6 +399,10 @@ Publicações recentes (janela 30 dias):
 - 01/12/2026: Ibovespa 10+ dezembro (6 trocas). [GEN1]
 - 02/12/2026: InfoMoney detalhou alocação setorial e corte de exportadoras de
   44% para 32%. [GEN2]
+- 07/12/2026: "Ibovespa: perspectivas e alvos | Dezembro 2026" — cenário-base de
+  187.334 pontos no fim de 2026 e 204.493 no fim de 2027 (+20,1% sobre os
+  170.284 de 04/12); otimista de 226.040 e pessimista de 184.057 para fim-2027;
+  suporte técnico em 165 mil pontos. [GEN4]
 Ibovespa 10+ (dez/2026, 10 nomes): AUAU3, IRBR3, MOTV3, RAIL3, TUPY3, UGPA3,
   CXSE3, EMBJ3, FLRY3, SUZB3. Saíram BBSE3, MILS3, SMTO3, GGBR4, TGMA3 e PETR4;
   entraram AUAU3, IRBR3, MOTV3, RAIL3, TUPY3 e UGPA3. [GEN1]
@@ -383,7 +415,9 @@ Top Ações (dez/2026, 14 ações): ITUB4 12% (maior peso), BPAC11 9%, BBDC3 9%;
   Ibovespa. [GEN2][GEN3]
 Visão: rotação gradual para risco Brasil/domésticos sensíveis a juros menores,
   sem abandonar qualidade/balanço; reduziu commodities/exportadoras de 44% para
-  32% e elevou financeiro de 25% para 30%. [GEN1][GEN2][GEN3]
+  32% e elevou financeiro de 25% para 30%. No relatório de alvos de 07/12,
+  projeta o Ibovespa em 187.334 pontos no fim-2026 e 204.493 no fim-2027
+  (cenário-base; otimista 226.040; pessimista 184.057). [GEN1][GEN2][GEN3][GEN4]
 O que comprar (Genial): ITUB4/BPAC11/BBDC3 (financeiros), EMBJ3 (qualidade),
   SBSP3/CSMG3/ISAE4/ALUP11 (utilities/saneamento), MOTV3/RAIL3 (doméstico/
   juros), SMFT3/RADL3/GGBR4/MBRF3/PRIO3 (seletivo). [GEN1][GEN2][GEN3]
@@ -392,14 +426,19 @@ O que comprar (Genial): ITUB4/BPAC11/BBDC3 (financeiros), EMBJ3 (qualidade),
 --------------------------------------------------------------------------------
 Status: sem carteira mensal pública brasileira no formato das corretoras.
   Cobertura por relatórios de estratégia global/LatAm e pela Brazil
-  Opportunities Conference. [JPM1][JPM2]
+  Opportunities Conference. [JPM1][JPM2][JPM3]
 Publicações recentes (janela 30 dias):
-- 01/12/2026: relatório global de estratégia para emergentes — manteve Brasil em
-  neutro (após corte de overweight), com overweight em Chile e Peru; Ibovespa em
-  210 mil pontos no fim de 2027 (cenário-base; bull de 230 mil e bear de 160
-  mil; ~19% de upside sobre ~176 mil no momento do relatório); Selic em 13,75%
-  durante todo o ano; PIB de 0,6% e inflação de 5,5% em 2027; dólar forte e três
-  altas adicionais do Fed no radar. [JPM1]
+- 01/12/2026: relatório de estratégia para emergentes — visão cautelosa com o
+  Brasil e Ibovespa em 210 mil pontos no fim de 2027 (cenário-base; bull de 230
+  mil e bear de 160 mil; ~19% de upside sobre ~176 mil no momento do relatório);
+  Selic em 13,75% durante todo o ano; PIB de 0,6% e inflação de 5,5% em 2027;
+  dólar forte e altas adicionais do Fed no radar. [JPM1]
+- 02/12/2026: no relatório "2027 Year Ahead Outlook", cortou o Brasil de
+  overweight para neutro no portfólio de emergentes (Reuters); elevou o México
+  de neutro para overweight e alertou que a América Latina pode ter desempenho
+  inferior ao dos emergentes. Motivos: chance de Fed mais restritivo e dólar
+  mais forte, lucros em um dígito, juros em 13,75% até o fim de 2027, inflação
+  persistente, crescimento mais fraco e petróleo mais baixo. [JPM3]
 - 02–03/12/2026: 19ª Brazil Opportunities Conference (repercussão em 07/12).
   Sentimento: pico do pessimismo pode ter passado, mas otimismo limitado;
   Trabuco na Fazenda é “divisor de águas” e reduz riscos extremos, porém o foco
@@ -532,12 +571,17 @@ C7) BANCOS DE QUALIDADE COM CAUTELA TRIBUTÁRIA (CONSENSO MODERADO)
 C8) CAUTELA COM FISCAL/JUROS (CONSENSO DE CENÁRIO)
 - Todas as leituras convergem para dependência de aprovação do pacote fiscal e
   de corte de juros para ampliar risco. Copom e Fed na mesma semana (09/12)
-  concentram volatilidade; a expectativa é de manutenção da Selic em 13,75%.
-  [BTG5][SAF1][JPM1][JPM2][BB5][GEN3][19][22]
+  concentraram volatilidade; o Copom manteve a Selic em 13,75% e o Fed elevou os
+  juros em 0,25 p.p., sinalizando aperto adicional em 2027.
+  [BTG5][SAF1][JPM1][JPM2][BB5][GEN3][19][22][26][27]
 
 C9) RANKING DE INDICAÇÕES (LEVANTAMENTO EXTERNO, NÃO SOMA COM C1–C8)
 - Money Times (07/12/2026, 15 casas): EMBJ3 11 indicações; PETR4 9; ITUB4 9;
   SBSP3 8; RDOR3 8; VALE3 7; AURE3 7; EQTL3 6; WEGE3 5; BPAC11 5. [23]
+- InfoMoney/Dividendos (03/12/2026, 10 carteiras): PETR4 7; CPLE3 6; ITUB4 5;
+  ALOS3 5; ISAE4 4; CXSE3 4; VIVT3 4; AXIA3 3. [24]
+- ADVFN (04/12/2026): ITUB4 6; PETR4 5; BPAC11 5; VBBR3 4; SBSP3 4; VALE3 4;
+  EMBJ3 4; GGBR4 4; RDOR3 3; CPLE3 3; AXIA3 3. [25]
 - Leitura: confirma EMBJ3/ITUB4/SBSP3/RDOR3 no topo, mas mostra PETR4 e VALE3
   ainda muito indicadas, o que reforça a natureza de “holdout” das duas.
 ================================================================================
@@ -575,8 +619,10 @@ D3) BANCOS (QUALIDADE CONCENTRADA vs CAUTELA TRIBUTÁRIA)
 D4) RISCO BRASIL (OVERWEIGHT BBI vs NEUTRO J.P. MORGAN)
 - Bradesco BBI: overweight Brasil/Chile e “melhores ideias 2027” (~20% upside;
   Brasil entre os mais baratos). [BBI1]
-- J.P. Morgan: neutro em Brasil, overweight apenas Chile/Peru; vê “divisor de
-  águas” em Trabuco, mas 2027 macro difícil e dólar forte. [JPM1][JPM2]
+- J.P. Morgan: cortou o Brasil de overweight para neutro (02/12), elevou o México
+  a overweight e vê a América Latina com desempenho inferior; porém reconhece
+  “divisor de águas” em Trabuco, mas 2027 macro difícil e dólar forte.
+  [JPM1][JPM2][JPM3]
 - Divergência: timing de entrada em Brasil e prêmio de risco.
 
 D5) SMALL CAPS (APOSTA EM BETA/RECUPERAÇÃO vs RISCO DE EXECUÇÃO)
@@ -607,6 +653,10 @@ ATIVOS (recorrência nas carteiras/visões desta janela):
   PSSA3, SAUD3, CPFE3, UGPA3.
 - Ranking Money Times (07/12, 15 casas): EMBJ3 11; PETR4 9; ITUB4 9; SBSP3 8;
   RDOR3 8; VALE3 7; AURE3 7; EQTL3 6; WEGE3 5; BPAC11 5. [23]
+- Ranking InfoMoney de dividendos (03/12, 10 carteiras): PETR4 7; CPLE3 6;
+  ITUB4 5; ALOS3 5; ISAE4 4; CXSE3 4; VIVT3 4; AXIA3 3. [24]
+- Ranking ADVFN (04/12): ITUB4 6; PETR4 5; BPAC11 5; VBBR3 4; SBSP3 4; VALE3 4;
+  EMBJ3 4; GGBR4 4; RDOR3 3; CPLE3 3; AXIA3 3. [25]
 
 SETORES MAIS MENCIONADOS:
 - Bancos/financeiros: ITUB4, BPAC11, BBDC3, XPBR31, ITSA4, B3SA3, CXSE3.
@@ -639,6 +689,9 @@ SETORES MAIS MENCIONADOS:
        https://veja.abril.com.br/coluna/macro-intelligence/onde-investir-em-dezembro-agora-seleciona-10-acoes-e-outras-5-com-foco-em-dividendos/
 [AG2] Money Times — Ágora Top 10 dezembro (30/11/2026).
 [AG3] Money Times — Ágora Dividendos dezembro (29/11/2026).
+[AG4] ADVFN — Carteira "Arrojada" da Ágora para dezembro/2026 (04/12/2026):
+      SBSP3, EMBJ3, UGPA3, RDOR3 e GGBR4, 20% cada.
+      https://br.advfn.com/jornal/2026/12/carteiras-recomendadas-de-acoes-para-dezembro-2026-e-ranking
 
 [BBI1] InfoMoney — Bradesco BBI “melhores ideias 2027” (01/12/2026).
        https://www.infomoney.com.br/mercados/
@@ -649,6 +702,12 @@ SETORES MAIS MENCIONADOS:
 [BBI4] Safra/Seu Dinheiro/Estadão — resultados BTG Pactual 3T26: lucro R$ 5,3 bi,
        ROAE 26,4%, carteira de crédito R$ 301,9 bi; recompra de até R$ 2 bi
        (12–13/11/2026).
+[BBI5] InfoMoney/AVNews/Guia do Investidor — Bradesco BBI revisa projeções dos
+       grandes bancos para 2027 e mantém Itaú (ITUB4) como favorito (08/12/2026):
+       ITUB4 lucro 2027 R$ 52,1 bi (-3%), alvo R$ 45, DY ~9%; BBAS3 lucro
+       R$ 9,1 bi (-65%), alvo R$ 16, payout zero; SANB11 lucro R$ 13,2 bi (-9%),
+       alvo R$ 25; ITSA4 alvo R$ 15,50.
+       https://www.infomoney.com.br/mercados/bradesco-bbi-corta-projecoes-para-bancoes-e-mantem-itau-como-favorito-para-2027/
 
 [XP1] XP Conteúdos — Top Ações XP dezembro/2026 (01/12/2026).
        https://conteudos.xpi.com.br/acoes/carteiras/top-acoes-xp-dezembro-2026/
@@ -686,16 +745,25 @@ SETORES MAIS MENCIONADOS:
 [GEN1] AVNews — Genial Ibovespa 10+ dezembro/2026 (01/12/2026).
 [GEN2] InfoMoney — Genial Top Ações e alocação setorial (02/12/2026).
 [GEN3] Genial Investimentos — Carteira Top Ações dezembro/2026: “Menos dólar,
-       mais doméstico” (30/11/2026).
-       https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico/
+        mais doméstico” (30/11/2026).
+        https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico/
+[GEN4] Genial Investimentos — "Ibovespa: perspectivas e alvos | Dezembro 2026"
+        (07/12/2026): 187.334 pontos no fim-2026 e 204.493 no fim-2027 (base);
+        otimista 226.040; pessimista 184.057; suporte técnico em 165 mil.
+        https://analisa.genialinvestimentos.com.br/macro-strategy/analises/Ibovespa-perspectivas-e-alvos--Dezembro-2026
 
 [JPM1] InfoMoney/MacroHerald — J.P. Morgan estratégia 2027: Brasil neutro,
        overweight Chile/Peru; Ibovespa 210 mil fim-2027; Selic 13,75%; PIB 0,6%
        e inflação 5,5% (01/12/2026).
        https://www.infomoney.com.br/mercados/jpmorgan-ve-nova-narrativa-mas-mantem-cautela-e-projeta-ibovespa-a-210-mil-pontos-em-2027/
 [JPM2] InfoMoney — 19ª Brazil Opportunities Conference (evento 02–03/12/2026;
-       repercussão 07/12/2026): visões setoriais e pesquisa com participantes.
-       https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/
+        repercussão 07/12/2026): visões setoriais e pesquisa com participantes.
+        https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/
+[JPM3] Reuters/UOL/InfoMoney/CNN/Forbes — JPMorgan corta o Brasil de overweight
+        para neutro no portfólio de emergentes; eleva o México a overweight e vê
+        a América Latina com desempenho inferior (02/12/2026). Selic em 13,75%
+        até o fim de 2027; dólar forte; petróleo mais baixo.
+        https://economia.uol.com.br/noticias/reuters/2026/12/02/jpmorgan-reduz-classificacao-de-acoes-do-brasil-para-neutra-em-portfolio-para-emergentes.htm
 
 [B3S1] Blue3 Research — Stock Guide 05/12/2026 (111 ações; 20 compras, 86
        neutras, 5 vendas; performance +99,8% vs Ibovespa +46,7% desde dez/2022).
@@ -719,8 +787,25 @@ SETORES MAIS MENCIONADOS:
      https://oglobo.globo.com/economia/financas/noticia/2026/12/09/mesmo-com-novo-pacote-fiscal-bc-deve-manter-hoje-selic-em-1375percent.ghtml
      https://www.b3.com.br/pt_br/noticias/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-em-dezembro.htm
 [23] Money Times — levantamento “ações mais recomendadas para dezembro” com 15
-     casas (07/12/2026): EMBJ3 11; PETR4 9; ITUB4 9; SBSP3 8; RDOR3 8; VALE3 7;
-     AURE3 7; EQTL3 6; WEGE3 5; BPAC11 5.
+      casas (07/12/2026): EMBJ3 11; PETR4 9; ITUB4 9; SBSP3 8; RDOR3 8; VALE3 7;
+      AURE3 7; EQTL3 6; WEGE3 5; BPAC11 5.
+[24] InfoMoney — "Petrobras lidera ações de dividendos mais indicadas na reta
+      final do ano" (03/12/2026), levantamento com 10 carteiras: PETR4 7;
+      CPLE3 6; ITUB4 5; ALOS3 5; ISAE4 4; CXSE3 4; VIVT3 4; AXIA3 3.
+      https://www.infomoney.com.br/onde-investir/petrobras-lidera-acoes-de-dividendos-mais-indicadas-na-reta-final-do-ano-veja-lista/
+[25] ADVFN — "Carteiras recomendadas de ações para dezembro 2026 e ranking"
+      (04/12/2026): ITUB4 6; PETR4 5; BPAC11 5; VBBR3 4; SBSP3 4; VALE3 4;
+      EMBJ3 4; GGBR4 4; RDOR3 3; CPLE3 3; AXIA3 3.
+      https://br.advfn.com/jornal/2026/12/carteiras-recomendadas-de-acoes-para-dezembro-2026-e-ranking
+[26] Banco Central — Comunicado do Copom, 283ª reunião (09/12/2026, 18h56):
+      Selic mantida em 13,75% a.a.; projeções de IPCA de 5,5% (2026), 5,1%
+      (2027) e 3,6% (2T2028); decisão anunciada após o fechamento da B3.
+      https://bcb.gov.br/controleinflacao/comunicadoscopom
+[27] Reuters/Suno/SpaceMoney/UOL/ADVFN — fechamento de 09/12/2026: Ibovespa
+      168.112,33 (+0,23%; máxima 169.547,96; mínima 167.039,46; volume
+      R$ 27,45 bi); dólar comercial R$ 5,6867 (-0,66%); Fed eleva juros em
+      0,25 p.p. para 4,00%–4,25% e sinaliza aperto adicional em 2027.
+      https://www.infomoney.com.br/mercados/
 
 [B3ctx] Contexto interno consolidado em hoje.txt/INVEST.txt/BESST.txt/dolar.txt do
         repositório (07–09/12/2026), usado apenas para referência cruzada de
@@ -744,13 +829,20 @@ SETORES MAIS MENCIONADOS:
   RDOR3/PRIO3 conforme tolerância a risco.
 - Para perfil conservador, priorizar ITUB4/SBSP3/VIVT3/ISAE4/CPLE3 e manter renda
   fixa dominante; não usar PETR4 como aposta tática sem tolerar volatilidade.
-  Observar o risco tributário dos bancos (CSLL), o dólar (PTAX +1,80% em 08/12)
-  e a Super Quarta (Copom/Fed 09/12, com decisão do Copom por volta das 18h30).
+  Observar o risco tributário dos bancos (CSLL), o dólar (PTAX +1,80% em 08/12,
+  mas recuo de 0,66% em 09/12) e o resultado da Super Quarta: Copom manteve a
+  Selic em 13,75% e o Fed elevou os juros em 0,25 p.p. (para 4,00%–4,25%),
+  sinalizando aperto adicional em 2027.
 - O que mudou nesta edição: BTG mostrou rotação para doméstico na 10SIM (ITUB4 a
   15%, entrada de EQTL3/PASS3/ALOS3, saída de PETR4/SBSP3); XP completou a Top
   Ações com 16 nomes; Santander detalhou pesos e DY; J.P. Morgan reforçou a
-  leitura seletiva (saúde, utilities, financeiras e RENT3); o mercado acumulou a
-  sexta queda seguida do Ibovespa e o Copom decide hoje.
+  leitura seletiva (saúde, utilities, financeiras e RENT3) e cortou o Brasil de
+  overweight para neutro (02/12); o Bradesco BBI revisou bancos para 2027,
+  mantendo ITUB4 como favorito mas cortando BBAS3 em 65% (08/12); a Genial
+  publicou metas de 187.334 (2026) e 204.493 (2027) para o Ibovespa; a Ágora
+  divulgou a carteira "Arrojada" (SBSP3/EMBJ3/UGPA3/RDOR3/GGBR4); e o Copom
+  manteve a Selic em 13,75%, com o Fed elevando os juros em 0,25 p.p. O Ibovespa
+  fechou 09/12 em +0,23% (168.112,33), primeira alta do mês.
 
 Limitações: nem toda casa publica carteira mensal completa em formato aberto
 (Bradesco BBI/J.P. Morgan). Onde não houve lista pública, usei relatórios/visões
