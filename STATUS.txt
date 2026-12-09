@@ -1,7 +1,7 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-08 15:01:13 UTC
+Data/hora da verificação: 2026-12-09 00:39:39 UTC
 
-Saudação recebida: "Oi, tudo bem?" — solicitação executada.
+Saudação recebida: "Oi, tudo bem?" / solicitação de atualização executada.
 
 Conteúdo verificado (raiz):
 - BESST.txt: ranking setorial de ações (B3), análise datada de 08/12/2026
@@ -12,18 +12,21 @@ Conteúdo verificado (raiz):
   (verificação de 08/12/2026).
 - INVEST.txt: resumo consolidado de notícias de mercado (leitura de 07/12/2026,
   pós-fechamento).
-- dolar.txt: fechamento do dólar/PTAX/euro/Ibovespa (último fechamento
-  04/12/2026; consulta em 06/12/2026).
+- dolar.txt: atualizado em 09/12/2026 com PTAX BCB de 08/12/2026 (USD/EUR) e
+  referências intraday de 08/12/2026.
 - hoje.txt: recomendação objetiva de compra, perfil conservador (análise de
   07/12/2026).
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3, abas
-  B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo verificadas.
+  B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo (1928 tickers; cotações até
+  07/12/2026; fundamentos preservados).
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank).
 
-Ações realizadas nesta execução:
-- Repositório analisado (estrutura, arquivos de texto, planilha e histórico git).
-- Conteúdo dos relatórios, datas de referência e metadados da planilha conferidos.
-- STATUS.txt atualizado na raiz com a verificação atual.
-- Nenhum outro arquivo existente exigiu alteração; nenhum arquivo foi criado em
-  subpastas e a pasta "resultados" não foi criada.
+Ações realizadas nesta execução (09/12/2026):
+- Repositório analisado (estrutura, histórico git, workflows e arquivos).
+- PTAX USD/EUR de 08/12/2026 consultada na API oficial do BCB (Olinda/PTAX).
+- dolar.txt e STATUS.txt atualizados na raiz com data de hoje (09/12/2026).
+- Planilha Excel não modificada (sem nova base de cotações de 09/12/2026
+  disponível/confirmada no ambiente; atualização preservada para não recriar
+  estrutura nem apagar dados/fórmulas).
+- Nenhum arquivo criado em subpastas; pasta "resultados" não foi criada.
