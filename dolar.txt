@@ -1,57 +1,59 @@
-Dólar comercial — atualização 09/12/2026 (terça-feira)
-Horário da consulta: 09/12/2026, 00:39 UTC (08/12/2026, 21:39 BRT).
-Mercado à vista doméstico (B3/BCB) fechado no momento da consulta:
-as cotações abaixo refletem o último pregão/boletim disponível (08/12/2026).
+Dólar comercial — atualização 09/12/2026 (quarta-feira)
+Horário da consulta: 09/12/2026, 13:53 UTC (10:53 BRT).
+Mercado à vista doméstico (B3/BCB) aberto no momento da consulta.
+A PTAX de fechamento de 09/12/2026 ainda não havia sido publicada
+(publicação usual por volta das 13:05 BRT); abaixo estão o boletim
+PTAX de abertura das 10:05 BRT e referências intraday do dia.
 
-PTAX DE 08/12/2026 (Banco Central, boletim de fechamento 13:05:25 BRT):
-- Venda: R$ 5,7726 | Compra: R$ 5,7720.
-- Variação (venda) sobre 07/12/2026 (R$ 5,6706): +1,80% (+R$ 0,1020).
-- Boletins do dia (venda): abertura R$ 5,7645 (10:06); intermediário
-  R$ 5,7833 (11:07); intermediário R$ 5,7682 (12:10); intermediário
-  R$ 5,7742 (13:05); fechamento PTAX R$ 5,7726 (13:05).
-- Fonte: Banco Central do Brasil (API PTAX/Olinda, moeda USD,
-  dataCotacao=12-08-2026).
+PTAX DE 09/12/2026 — BOLETIM DE ABERTURA (Banco Central, 10:05 BRT):
+- Dólar (USD): venda R$ 5,6959 | compra R$ 5,6953.
+  Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 5,7726):
+  -1,33% (-R$ 0,0767).
+- Euro (EUR): venda R$ 6,1988 | compra R$ 6,1971.
+  Paridade USD/EUR (venda): 1,0883.
+  Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 6,2783):
+  -1,27% (-R$ 0,0795).
+- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoMoedaDia,
+  dataCotacao=12-09-2026; tipos "Abertura").
 
-MERCADO À VISTA — REFERÊNCIA DE 08/12/2026 (intraday, Valor Data/Valor
-Econômico, consulta em 08/12/2026 ~18:18 BRT, atraso ~15 min):
-- Dólar comercial: R$ 5,7239 (+0,57% no dia, leitura intraday).
-- Dólar PTAX (Valor Data): R$ 5,7726 (+1,80%).
-- Dólar turismo: R$ 5,9500 (+0,78%).
-- Euro comercial: R$ 6,2181 (+0,48%); Euro x Dólar: 1,0846 (-0,17%).
-- Fonte: Valor Data/Valor Econômico (valor.globo.com/valor-data/).
+MERCADO À VISTA — REFERÊNCIA INTRADAY DE 09/12/2026 (~10:5x BRT):
+- Dólar comercial: compra R$ 5,6910 | venda R$ 5,6939 (-0,33% no dia).
+- Euro comercial: compra R$ 6,1945 | venda R$ 6,1996 (-0,11% no dia).
+- Fonte: HG Brasil (api.hgbrasil.com/finance), leitura de mercado à vista;
+  valores aproximados e sujeitos a variação ao longo do pregão.
 
-EURO (PTAX Banco Central, 08/12/2026, fechamento):
-- Venda: R$ 6,2800 | Compra: R$ 6,2788 (paridade USD/EUR venda 1,0876).
-- Variação (venda) sobre 07/12/2026 (R$ 6,1617): +1,92%.
-- Boletins (venda): 10:06 R$ 6,2528; 11:07 R$ 6,2755; 12:10 R$ 6,2614;
-  13:05 R$ 6,2800 (fechamento).
-- Fonte: Banco Central do Brasil (API PTAX/Olinda, moeda EUR,
-  dataCotacao=12-08-2026).
+IBOVESPA — REFERÊNCIA INTRADAY DE 09/12/2026:
+- Ibovespa: 168.286,53 pontos (+0,33%) por volta de 10:53 BRT.
+  Máxima do dia 168.346,86 | mínima 167.722,83.
+- Fonte: Yahoo Finance (^BVSP), leitura intraday com atraso; fechamento
+  oficial de 09/12/2026 ainda não consolidado nesta consulta.
 
-FECHAMENTO ANTERIOR (07/12/2026, segunda-feira):
-- Dólar comercial (venda): R$ 5,6914 (-0,30%).
-- PTAX venda: R$ 5,6706 (-0,40%) | compra: R$ 5,6700 (BCB).
-- Euro PTAX venda: R$ 6,1617 (-0,18%).
-- Ibovespa: 168.866,78 pontos (-0,83%), quinta queda seguida; mínima
-  168.363,23; máxima 172.277,48.
-- Fontes: BCB PTAX; PIRANOT/BCB; Valor Data; Farol Mercado.
+FECHAMENTO PTAX ANTERIOR (08/12/2026, terça-feira):
+- Dólar (USD): venda R$ 5,7726 | compra R$ 5,7720 (Fechamento PTAX BCB).
+- Euro (EUR): venda R$ 6,2783 | compra R$ 6,2771; paridade USD/EUR 1,0876
+  (Fechamento PTAX BCB). Observação: o boletim intermediário das 13:05
+  marcava R$ 6,2800; o Fechamento PTAX oficial foi R$ 6,2783.
+- Variação do PTAX de 08/12 sobre 07/12 (venda): dólar +1,80%
+  (de R$ 5,6706) e euro +1,92% (de R$ 6,1617).
 
-IBOVESPA — REFERÊNCIA DE 08/12/2026 (intraday):
-- Ibovespa: 167.726 pontos (-0,68%) às 18:18 BRT (delay 15 min, Valor Data).
-  Leitura anterior do mesmo dia: 167.040 pts (-1,08%) às 13:04 BRT.
-- Fechamento oficial de 08/12/2026 não consolidado nesta consulta.
-- Fonte: Valor Data/Valor Econômico.
+FECHAMENTO ANTERIOR DE MERCADO (08/12/2026):
+- Dólar comercial (referência intraday): cerca de R$ 5,7239 (+0,57%)
+  no fim da tarde de 08/12 (Valor Data).
+- Ibovespa: 167.726,17 pontos (-0,68%), sexta queda seguida; mínima
+  166.411,32 e máxima 168.823,88 (fechamento de 08/12).
+- Fontes: BCB PTAX; Valor Data/Valor Econômico; HG Brasil; Yahoo Finance.
 
-CONTEXTO (07-08/12/2026):
-- O dólar voltou a subir no dia 08/12 após a divulgação do pacote fiscal do
-  governo (PEC/PL/decreto), que elevou a CSLL de bancos de 20% para 25% e
-  trouxe medidas de contenção de despesas/receitas. O mercado aguardava a
-  decisão do Copom (09/12) sobre a Selic (expectativa de alta para 13,75%).
-- Na véspera (07/12), o Ibovespa chegou a subir 1,17% e virou para queda após
-  o detalhamento do pacote, fechando em -0,83%.
+CONTEXTO (08-09/12/2026):
+- O dólar abriu o pregão de 09/12 em queda (PTAX de abertura -1,33% ante
+  o fechamento de 08/12), devolvendo parte da alta de 1,80% registrada no
+  dia anterior, quando o mercado digeriu o pacote fiscal (PEC/PL/decreto,
+  com CSLL dos bancos de 20% para 25%) e o avanço do dólar no exterior.
+- O Ibovespa opera levemente positivo no intraday de 09/12, após seis
+  quedas consecutivas, em dia de "Super Quarta": decisão do Copom sobre a
+  Selic (expectativa de manutenção em 13,75%) e decisão do Fed à noite.
 
 OBSERVAÇÃO:
-- Este arquivo registra o último boletim PTAX oficial disponível (08/12/2026)
-  e referências intraday de 08/12. Não há PTAX publicado para 09/12/2026 no
-  momento desta consulta (BCB API retornou vazio para 12-09-2026). Para
-  cotação em tempo real/fechamento de 09/12, consultar BCB/Valor Data/B3.
+- Este arquivo registra o boletim PTAX de abertura de 09/12/2026 e
+  referências intraday de 09/12. A PTAX de fechamento de 09/12 ainda não
+  estava publicada no momento desta consulta. Para cotação em tempo real
+  e para o fechamento oficial de 09/12, consultar BCB/Valor Data/B3.

@@ -1,32 +1,38 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-09 01:10:53 UTC
+Data/hora da verificação: 2026-12-09 13:53 UTC (09/12/2026, 10:53 BRT)
 
 Saudação recebida: "Oi, tudo bem?" — solicitação executada diretamente.
 
 Conteúdo verificado (raiz):
-- BESST.txt: ranking setorial de ações (B3), análise datada de 08/12/2026
-  (dados de mercado de 07/12/2026).
-- CASAS.txt: recomendações consolidadas de 10 casas (atualização 08/12/2026
-  00:20 UTC; noite de 07/12/2026).
-- EXCLUIDOS.txt: verificação de OPA/RJ/falência; nenhuma exclusão confirmada
-  (verificação de 08/12/2026).
-- INVEST.txt: resumo consolidado de notícias de mercado (leitura de 07/12/2026,
-  pós-fechamento).
-- dolar.txt: atualizado em 09/12/2026 com PTAX BCB de 08/12/2026 (USD/EUR) e
-  referências intraday de 08/12/2026; PTAX de 09/12/2026 ainda não publicado
-  na API do BCB no momento desta verificação.
+- BESST.txt: ranking setorial de ações (B3), data de referência 09/12/2026
+  (dados de mercado/fundamentos de 07/12/2026). Mantido.
+- CASAS.txt: recomendações consolidadas das 10 casas, atualização
+  09/12/2026 07:20 UTC. Mantido.
+- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 09/12/2026; nenhuma
+  exclusão confirmada. Mantido.
+- INVEST.txt: resumo consolidado de notícias de mercado (leitura de
+  07/12/2026, pós-fechamento). Mantido.
 - hoje.txt: recomendação objetiva de compra, perfil conservador (análise de
-  07/12/2026, pós-fechamento).
-- b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3, abas
-  B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo (1928 tickers; cotações até
-  07/12/2026; fundamentos preservados). Arquivo íntegro (não recriado).
+  07/12/2026, pós-fechamento). Mantido.
+- b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
+  tickers; cotações até 07/12/2026; fundamentos preservados). Arquivo
+  íntegro (não recriado). Mantido.
+- dolar.txt: ATUALIZADO nesta execução com o boletim PTAX de abertura de
+  09/12/2026 (BCB, 10:05 BRT) e referências intraday de 09/12.
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
-  tabelarun, updateall, blank).
+  tabelarun, updateall, blank). Mantidas.
 
 Ações realizadas nesta execução (09/12/2026):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
-- Confirmado que não há PTAX BCB publicado para 09/12/2026 (API Olinda vazia).
-- dolar.txt verificado (já reflete último PTAX oficial 08/12/2026).
+- Consultada a API PTAX/Olinda do BCB: o Fechamento PTAX de 09/12 ainda não
+  estava publicado; obtido o boletim de abertura das 10:05 BRT.
+  * USD: venda R$ 5,6959 / compra R$ 5,6953 (-1,33% sobre 08/12).
+  * EUR: venda R$ 6,1988 / compra R$ 6,1971 (paridade 1,0883; -1,27%).
+- Coletadas referências intraday de 09/12 (dólar comercial, euro comercial
+  e Ibovespa) em fontes de mercado (HG Brasil e Yahoo Finance), identificadas
+  com a fonte e o horário.
+- dolar.txt atualizado na raiz com os dados de 09/12, preservando o
+  histórico de fechamento de 08/12.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
 - Nenhum outro arquivo alterado (sem dados novos confiáveis para reescrever
   análises de mercado sem fabricar informações).
