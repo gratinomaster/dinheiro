@@ -1,35 +1,36 @@
 BESST — RELATÓRIO COMPARATIVO FUNDAMENTALISTA POR SETOR (B3)
-==============================================================
+================================================================================
 Data de referência: 09/12/2026
-Dados de mercado/fundamentos: coleta de 07/12/2026
-Fontes carregadas:
-- /home/runner/work/dinheiro/dinheiro/INVEST.txt
-  (consolidado de notícias de 07/12/2026; Ibovespa 168.866,78 pts, -0,83%;
-   Selic esperada em 13,75%; pacote fiscal com CSLL dos bancos de 20% para 25%)
-- /home/runner/work/dinheiro/dinheiro/b3_completo_fundamentos.xlsx
-  (aba Cotacoes_Atuais_B3; 1.928 linhas; 668 ações Tipo=stock;
-   fundamentos/proventos com base Fundamentus; preço, variação, volume e
-   market cap até 07/12/2026)
+Base de mercado/fundamentos: cotações de 07/12/2026; fundamentos/proventos
+preservados da base Fundamentus (19/10/2026), conforme a aba Resumo do XLSX.
+
+FONTES CARREGADAS
+- INVEST.txt — consolidado de notícias de 07/12/2026 (pós-fechamento):
+  Ibovespa 168.866,78 pts (-0,83%); Selic esperada em 13,75% no Copom de 09/12;
+  pacote fiscal com CSLL dos bancos de 20% para 25% e IOF sobre LCI/LCA/CRI/CRA;
+  IFNC caiu ~1,6% em 07/12.
+- b3_completo_fundamentos.xlsx — aba Cotacoes_Atuais_B3 (1.928 linhas; 668
+  ações Tipo=stock; 747 ações incluindo units). Métricas usadas: P/L, P/VP,
+  Dividend Yield (%), ROE (%), LPA (R$) e Market Cap (R$).
 
 CLASSIFICAÇÃO POR SETOR (Setor/Subsetor do XLSX)
-- Bancos:           Finance -> "Bancos" (17) + "Bancos Diversificados" (3) = 20
-- Energia:          "Energia Elétrica" em Utilities (25) + Industrial Services (2) = 27
-- Saneamento:       Utilities -> "Água e Saneamento" = 4
-- Seguros:          Finance -> "Seguradoras" (3) + "Resseguradoras" (1) +
-                    "Corretoras de Seguros e Resseguros" (1) = 5
-- Telecomunicações: Communications -> "Telecomunicações" = 4
+- Bancos:            Finance -> "Bancos" (17) + "Bancos Diversificados" (3) = 20
+- Energia:           "Energia Elétrica" em Utilities (25) + Industrial Services (2) = 27
+- Saneamento:        Utilities -> "Água e Saneamento" = 4
+- Seguros:           Finance -> "Seguradoras" (3) + "Resseguradoras" (1) +
+                     "Corretoras de Seguros e Resseguros" (1) = 5
+- Telecomunicações:  Communications -> "Telecomunicações" = 4
 
 METODOLOGIA
-- Universo: apenas ações (Tipo=stock) dos subsetores acima.
-- Métricas usadas: P/L, P/VP, Dividend Yield (%), ROE (%), LPA (R$) e
-  Market Cap (R$), todas presentes no XLSX.
+- Universo: apenas ações (Tipo=stock) dos subsetores acima; units/BDRs/FIIs fora.
 - Critério de "melhor ativo": combinação de valuation (P/L e P/VP baixos),
   rentabilidade (ROE alto) e retorno ao acionista (DY alto), exigindo P/L > 0
-  e ROE > 0. Em empate técnico de métricas, deu-se preferência a ativos com
-  maior escala/liquidez (market cap), preterindo microcaps e casos de P/L
-  distorcido. Também foi considerada a leitura setorial do INVEST.txt.
-- Margens (líquida/EBIT/EBITDA) não existem como colunas no XLSX; a análise
-  usou as métricas efetivamente disponíveis (ver Observações).
+  e ROE > 0. Em empate técnico, priorizou-se maior escala/liquidez (market cap)
+  e menor risco de distorção contábil (P/L negativo ou extremo, prejuízo etc.).
+- A leitura setorial do INVEST.txt foi usada como contexto de risco (ex.: alta
+  da CSLL sobre bancos), sem sobrepor os fundamentos do XLSX.
+- "Margens" (líquida/EBIT/EBITDA) NÃO existem como colunas no XLSX; a análise
+  usa as métricas efetivamente disponíveis (P/L, P/VP, DY, ROE, LPA, Market Cap).
 
 ================================================================================
 1) BANCOS (20 ações)
@@ -44,17 +45,20 @@ Melhor ativo: ABCB4 — Banco ABC Brasil
 - Comparáveis:
   * BAZA3  (P/L 3,85; P/VP 0,47; DY 19,02%; ROE 12,14%) — melhores múltiplos e
     maior DY do setor, porém menor liquidez/escala (~R$ 3,50 bi).
+  * BMGB4  (P/L 4,89; P/VP 0,71; DY 11,42%; ROE 14,47%) — muito barato e bom DY,
+    mas escala menor (~R$ 3,17 bi).
+  * BRSR3  (P/L 4,50; P/VP 0,60; DY 8,98%; ROE 13,26%) — desconto relevante e
+    escala um pouco maior (~R$ 7,12 bi), DY inferior ao ABCB4.
+  * BNBR3  (P/L 3,71; P/VP 0,61; DY 6,55%; ROE 16,40%) — muito barata e ROE
+    alto, porém DY menor e risco político.
   * BBDC4  (P/L 6,42; P/VP 0,91; DY 8,96%; ROE 14,13%) — barato e muito líquido,
-    mas DY inferior ao ABCB4.
-  * BBDC3  (P/L 5,86; P/VP 0,83; DY 8,90%; ROE 14,13%) — gêmea ON, mesma leitura.
-  * BNBR3  (P/L 3,71; P/VP 0,61; DY 6,55%; ROE 16,40%) — muito barata, DY menor.
-  * BMEB3  (P/L 6,71; P/VP 1,76; DY 7,10%; ROE 26,21%) — ROE forte, P/VP caro.
+    mas P/VP e DY piores que o ABCB4.
   * ITUB4  (P/L 9,43; P/VP 2,12; DY 7,96%; ROE 22,45%) — qualidade/liderança,
     com valuation mais alto.
   * BBAS3  (P/L 5,90; P/VP 0,47; DY 4,54%; ROE 7,99%) — desconto grande, mas
     ROE/DY fracos e risco político.
 - Risco setorial (INVEST): alta da CSLL de 20% para 25% pode pressionar lucro e
-  dividendos; o IFNC caiu ~1,6% em 07/12.
+  dividendos; o IFNC caiu ~1,6% em 07/12 (ITUB4 -2,50%, BBDC4 -2,02%).
 
 ================================================================================
 2) ENERGIA (27 ações; elétricas)
@@ -67,16 +71,21 @@ Melhor ativo: CPFE3 — CPFL Energia
   para juros altos. O P/VP mais alto é compensado pelo ROE elevado.
 - Comparáveis:
   * CEEB3  (P/L 7,91; P/VP 1,42; DY 12,91%; ROE 17,94%) — DY altíssimo e P/VP
-    menor; menor liquidez que CPFE3.
-  * CMIG4  (P/L 7,15; P/VP 1,13; DY 9,04%; ROE 15,75%) — barata e bom DY, mas
-    risco estatal/governança.
+    menor; menor liquidez que CPFE3 (~R$ 11,94 bi).
   * EQPA3  (P/L 6,57; P/VP 1,96; DY 11,55%; ROE 29,89%) — métricas fortes, porém
     menor escala e maior volatilidade.
+  * CMIG4  (P/L 7,15; P/VP 1,13; DY 9,04%; ROE 15,75%) — barata e bom DY, mas
+    risco estatal/governança.
   * TAEE11 (P/L 8,29; P/VP 1,67; DY 7,73%; ROE 20,14%) — transmissão/defensiva,
-    bom dividendo.
+    bom dividendo e grande escala.
   * EGIE3  (P/L 9,57; P/VP 2,52; DY 4,30%; ROE 26,37%) — qualidade, DY baixo.
   * ISAE4  (P/L 6,57; P/VP 0,83; DY 7,75%; ROE 12,71%) — desconto em P/VP, ROE
     moderado.
+  * CLSC3  (P/L 6,96; P/VP 1,44; DY 7,08%; ROE 20,70%) — múltiplos bons, escala
+    menor (~R$ 6,29 bi).
+- Contexto (INVEST): setor defensivo em cenário de Selic 13,75%; concessões e
+  receita regulada favorecem previsibilidade, mas juros altos elevam o custo de
+  capital e pressionam o valuation.
 
 ================================================================================
 3) SANEAMENTO (4 ações)
@@ -94,6 +103,8 @@ Melhor ativo: SBSP3 — Sabesp
     e DY fracos.
   * ORVR3 (P/L 204,99; P/VP 2,13; DY 0%; ROE 1,04%) — sem atratividade pelos
     fundamentos atuais.
+- Contexto (INVEST): setor regulado e defensivo, sensível a revisões tarifárias
+  e a investimentos em universalização; menor dependência do ciclo econômico.
 
 ================================================================================
 4) SEGUROS (5 ações)
@@ -106,12 +117,15 @@ Melhor ativo: BBSE3 — BB Seguridade
   alto é típico do modelo (pouco capital próprio frente ao lucro).
 - Comparáveis:
   * WIZC3 (P/L 5,13; P/VP 1,37; DY 9,58%; ROE 26,78%) — muito barata, porém
-    microcap de menor liquidez.
-  * PSSA3 (P/L 7,56; P/VP 1,73; DY 7,16%; ROE 22,84%) — balanço equilibrado, DY
-    menor.
+    microcap de menor liquidez (~R$ 1,09 bi).
+  * PSSA3 (P/L 7,56; P/VP 1,73; DY 7,16%; ROE 22,84%) — balanço equilibrado,
+    DY menor que BBSE3.
   * CXSE3 (P/L 12,82; P/VP 4,20; DY 7,17%; ROE 32,79%) — bom ROE, valuation mais
     esticado.
   * IRBR3 (P/L -34,88; P/VP 0,96; DY 2,49%; ROE -2,76%) — prejuízo; risco elevado.
+- Contexto (INVEST): seguradoras tendem a se beneficiar de juros altos na
+  remuneração do float, mas estão sujeitas a catástrofes, sinistralidade e
+  regulação; resseguradoras têm histórico de maior volatilidade.
 
 ================================================================================
 5) TELECOMUNICAÇÕES (4 ações)
@@ -119,7 +133,7 @@ Melhor ativo: BBSE3 — BB Seguridade
 Melhor ativo: VIVT3 — Telefônica Brasil (Vivo)
 - Métricas: P/L 16,97 | P/VP 1,71 | DY 7,31% | ROE 10,05% | LPA R$ 2,05
   | Market Cap ~R$ 111,08 bi
-- Justificativa: líder em qualidade/escala, DY atrativo e consistente e lucro
+- Justificativa: líder em qualidade/escala, DY atrativo e consistente, lucro
   recorrente com P/L positivo e realista. Melhor perfil risco-retorno do setor,
   apesar de P/L mais alto que os pares menores.
 - Comparáveis:
@@ -128,25 +142,32 @@ Melhor ativo: VIVT3 — Telefônica Brasil (Vivo)
   * TELB3 (P/L 8,04; P/VP 0,65; DY 0%; ROE 8,14%) — barata, mas sem dividendos e
     muito menor escala.
   * BRST3 (P/L 18,82; P/VP 0,71; DY 1,59%; ROE 3,77%) — ROE/DY fracos.
+- Contexto (INVEST): receita recorrente e perfil defensivo; competição e
+  investimento em 5G/ fibra pressionam margem, mas a escala de VIVT3 e o caixa
+  para dividendos sustentam a preferência.
 
 ================================================================================
 RESUMO EXECUTIVO (melhor por categoria)
 ================================================================================
-- Bancos:            ABCB4 (P/L 5,97  | P/VP 0,84 | DY 11,54% | ROE 14,05%)
-- Energia:           CPFE3 (P/L 8,27  | P/VP 2,19 | DY 8,67%  | ROE 26,43%)
-- Saneamento:        SBSP3 (P/L 12,61 | P/VP 2,24 | DY 12,07% | ROE 17,80%)
-- Seguros:           BBSE3 (P/L 7,59  | P/VP 6,40 | DY 12,78% | ROE 84,38%)
-- Telecomunicações:  VIVT3 (P/L 16,97 | P/VP 1,71 | DY 7,31%  | ROE 10,05%)
+Categoria          Ativo    P/L     P/VP   DY       ROE      LPA      Market Cap
+-----------------  -------  ------  -----  -------  -------  -------  ----------
+Bancos             ABCB4     5,97   0,84   11,54%   14,05%   R$ 3,92  R$ 6,40 bi
+Energia            CPFE3     8,27   2,19    8,67%   26,43%   R$ 5,20  R$ 49,82 bi
+Saneamento         SBSP3    12,61   2,24   12,07%   17,80%   R$ 2,28  R$ 101,39 bi
+Seguros            BBSE3     7,59   6,40   12,78%   84,38%   R$ 4,67  R$ 69,11 bi
+Telecomunicações   VIVT3    16,97   1,71    7,31%   10,05%   R$ 2,05  R$ 111,08 bi
 
 OBSERVAÇÕES
 - "Margens" (líquida/EBIT/EBITDA) não existem como colunas no XLSX; a análise
   usou P/L, P/VP, DY, ROE, LPA e Market Cap, efetivamente disponíveis.
 - Alternativas com métricas puras superiores, mas menor liquidez/escala, foram
-  citadas como comparáveis (ex.: BAZA3 em Bancos, CEEB3 em Energia e WIZC3 em
-  Seguros).
-- Fundamentos/proventos têm base Fundamentus; preços, variação, volume e market
-  cap foram revalidados até 07/12/2026. Eventos posteriores podem alterar os
-  números.
+  citadas como comparáveis (ex.: BAZA3 em Bancos, CEEB3/EQPA3 em Energia e
+  WIZC3 em Seguros).
+- Casos com P/L negativo, extremo ou DY nulo (ex.: IRBR3, TIMS3, AURE3, RNEW3,
+  GEPA3, CBEE3, ORVR3, LIGT3) foram preteridos por distorção/risco.
+- Fundamentos/proventos têm base Fundamentus (19/10/2026); preços, variação,
+  volume e market cap foram atualizados até 07/12/2026. Eventos posteriores
+  (Copom de 09/12, tramitação do pacote fiscal) podem alterar os números.
 - Relatório comparativo fundamentalista, não recomendação de investimento. Para
   decisão final, complementar com margem líquida/EBITDA, endividamento, payout,
   qualidade do lucro, liquidez e governança.
