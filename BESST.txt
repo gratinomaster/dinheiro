@@ -1,17 +1,17 @@
 BESST — RELATÓRIO COMPARATIVO FUNDAMENTALISTA POR SETOR (B3)
 ================================================================================
-Data de referência: 09/12/2026
+Data de referência: 10/12/2026
 Base de mercado/fundamentos: cotações de 07/12/2026; fundamentos e proventos
 preservados da base Fundamentus (19/10/2026), conforme a aba Resumo do XLSX.
 
 FONTES CARREGADAS
 - INVEST.txt — consolidado de notícias de 07/12/2026 (pós-fechamento):
-  Ibovespa 168.866,78 pts (-0,83%); Selic esperada em 13,75% no Copom de 09/12;
-  pacote fiscal com CSLL dos bancos de 20% para 25% e IOF sobre LCI/LCA/CRI/CRA;
-  IFNC caiu ~1,6% em 07/12.
-- b3_completo_fundamentos.xlsx — aba Cotacoes_Atuais_B3 (1.928 linhas; 668 ações
-  Tipo=stock; 747 incluindo units). Métricas usadas: P/L, P/VP, Dividend Yield
-  (%), ROE (%), LPA (R$) e Market Cap (R$).
+  Ibovespa 168.866,78 pts (-0,83%, quinta queda seguida); Selic esperada em
+  13,75% no Copom de 09/12; pacote fiscal com CSLL dos bancos de 20% para 25% e
+  IOF sobre LCI/LCA/CRI/CRA; IFNC caiu ~1,6% em 07/12.
+- b3_completo_fundamentos.xlsx — aba Cotacoes_Atuais_B3 (1.928 linhas; 668
+  ações Tipo=stock; 747 incluindo units). Métricas usadas: P/L, P/VP, Dividend
+  Yield (%), ROE (%), LPA (R$) e Market Cap (R$).
 
 CLASSIFICAÇÃO POR SETOR (Setor/Subsetor do XLSX)
 - Bancos:            Finance -> "Bancos" (17) + "Bancos Diversificados" (3) = 20
@@ -25,9 +25,9 @@ METODOLOGIA
 - Universo: apenas ações (Tipo=stock) dos subsetores acima; units/BDRs/FIIs fora.
 - Critério de "melhor ativo": combinação de valuation (P/L e P/VP baixos),
   rentabilidade (ROE alto) e retorno ao acionista (DY alto), exigindo P/L > 0,
-  P/VP > 0 e ROE > 0. Em empate técnico, priorizou-se maior escala/liquidez
-  (market cap) e menor risco de distorção contábil (P/L negativo ou extremo,
-  prejuízo, DY nulo etc.).
+  P/VP > 0 e ROE > 0. Foram excluídos múltiplos distorcidos (P/L negativo ou
+  extremo, DY nulo) e, em empate técnico, priorizou-se maior escala/liquidez
+  (market cap) e menor risco de distorção contábil.
 - A leitura setorial do INVEST.txt foi usada como contexto de risco (ex.: alta
   da CSLL sobre bancos), sem sobrepor os fundamentos do XLSX.
 - "Margens" (líquida/EBIT/EBITDA) NÃO existem como colunas no XLSX; a análise
@@ -47,6 +47,8 @@ Melhor ativo: ABCB4 — Banco ABC Brasil
 Comparativo (P/L, P/VP, DY, ROE, Market Cap):
 - BAZA3  P/L 3,85 | P/VP 0,47 | DY 19,02% | ROE 12,14% | ~R$ 3,50 bi
   -> melhores múltiplos e maior DY do setor, porém menor liquidez/escala.
+- BMEB3  P/L 6,71 | P/VP 1,76 | DY 7,10%  | ROE 26,21% | ~R$ 5,96 bi
+  -> ROE altíssimo, mas P/VP e DY inferiores ao ABCB4.
 - BNBR3  P/L 3,71 | P/VP 0,61 | DY 6,55%  | ROE 16,40% | ~R$ 10,59 bi
   -> muito barata e ROE alto, mas DY menor e risco político (banco estatal).
 - BRSR3  P/L 4,50 | P/VP 0,60 | DY 8,98%  | ROE 13,26% | ~R$ 7,12 bi
@@ -75,18 +77,18 @@ Melhor ativo: CPFE3 — CPFL Energia
   para juros altos. O P/VP mais alto é compensado pelo ROE elevado.
 
 Comparativo (P/L, P/VP, DY, ROE, Market Cap):
+- EQPA3  P/L 6,57 | P/VP 1,96 | DY 11,55% | ROE 29,89% | ~R$ 10,67 bi
+  -> métricas puras superiores (ROE ~30% e DY >11%), porém menor escala.
 - CEEB3  P/L 7,91 | P/VP 1,42 | DY 12,91% | ROE 17,94% | ~R$ 11,94 bi
   -> DY altíssimo e P/VP menor; menor liquidez que CPFE3.
-- EQPA3  P/L 6,57 | P/VP 1,96 | DY 11,55% | ROE 29,89% | ~R$ 10,67 bi
-  -> métricas fortes, porém menor escala e maior volatilidade.
 - CMIG4  P/L 7,15 | P/VP 1,13 | DY 9,04%  | ROE 15,75% | ~R$ 31,98 bi
   -> barata e bom DY, mas risco estatal/governança.
+- TAEE11 P/L 8,29 | P/VP 1,67 | DY 7,73%  | ROE 20,14% | ~R$ 41,01 bi
+  -> transmissão/defensiva, bom dividendo e grande escala.
 - ISAE4  P/L 6,57 | P/VP 0,83 | DY 7,75%  | ROE 12,71% | ~R$ 18,52 bi
   -> desconto em P/VP, ROE moderado.
 - CLSC3  P/L 6,96 | P/VP 1,44 | DY 7,08%  | ROE 20,70% | ~R$ 6,29 bi
   -> múltiplos bons, escala menor.
-- TAEE11 P/L 8,29 | P/VP 1,67 | DY 7,73%  | ROE 20,14% | ~R$ 41,01 bi
-  -> transmissão/defensiva, bom dividendo e grande escala.
 - EGIE3  P/L 9,57 | P/VP 2,52 | DY 4,30%  | ROE 26,37% | ~R$ 36,76 bi
   -> qualidade, DY baixo.
 - Contexto (INVEST): setor defensivo em cenário de Selic 13,75%; concessões e
@@ -172,7 +174,7 @@ OBSERVAÇÕES
 - "Margens" (líquida/EBIT/EBITDA) não existem como colunas no XLSX; a análise
   usou P/L, P/VP, DY, ROE, LPA e Market Cap, efetivamente disponíveis.
 - Alternativas com métricas puras superiores, mas menor liquidez/escala, foram
-  citadas como comparáveis (ex.: BAZA3 em Bancos, CEEB3/EQPA3/CMIG4 em Energia e
+  citadas como comparáveis (ex.: BAZA3 em Bancos, EQPA3/CEEB3/CMIG4 em Energia e
   WIZC3 em Seguros).
 - Casos com P/L negativo, extremo ou DY nulo (ex.: IRBR3, TIMS3, ORVR3, AURE3,
   RNEW3, GEPA3, CBEE3, LIGT3) foram preteridos por distorção/risco.
