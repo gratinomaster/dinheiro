@@ -1,32 +1,27 @@
-Dólar comercial — atualização 09/12/2026 (quarta-feira)
-Horário da consulta: 09/12/2026, 13:53 UTC (10:53 BRT).
-Mercado à vista doméstico (B3/BCB) aberto no momento da consulta.
-A PTAX de fechamento de 09/12/2026 ainda não havia sido publicada
-(publicação usual por volta das 13:05 BRT); abaixo estão o boletim
-PTAX de abertura das 10:05 BRT e referências intraday do dia.
+Dólar comercial — atualização 10/12/2026 (quinta-feira)
+Horário da verificação: 10/12/2026, 04:47 UTC (01:47 BRT).
+Mercado à vista doméstico (B3/BCB) fechado no momento da verificação.
+PTAX de fechamento de 10/12/2026 ainda não publicada (pregão não iniciado);
+abaixo está o fechamento PTAX oficial de 09/12/2026.
 
-PTAX DE 09/12/2026 — BOLETIM DE ABERTURA (Banco Central, 10:05 BRT):
-- Dólar (USD): venda R$ 5,6959 | compra R$ 5,6953.
+FECHAMENTO PTAX DE 09/12/2026 (quarta-feira) — Banco Central (13:04 BRT):
+- Dólar (USD): venda R$ 5,6853 | compra R$ 5,6847.
   Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 5,7726):
-  -1,33% (-R$ 0,0767).
-- Euro (EUR): venda R$ 6,1988 | compra R$ 6,1971.
-  Paridade USD/EUR (venda): 1,0883.
+  -1,51% (-R$ 0,0873).
+- Euro (EUR): venda R$ 6,1867 | compra R$ 6,1850.
+  Paridade USD/EUR (venda/compra): 1,0882 / 1,0880.
   Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 6,2783):
-  -1,27% (-R$ 0,0795).
-- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoMoedaDia,
-  dataCotacao=12-09-2026; tipos "Abertura").
+  -1,46% (-R$ 0,0916).
+- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarPeriodo e
+  CotacaoMoedaPeriodo, boletim "Fechamento PTAX", 2026-12-09 13:04:38 BRT).
 
-MERCADO À VISTA — REFERÊNCIA INTRADAY DE 09/12/2026 (~10:5x BRT):
+REFERÊNCIA INTRADAY DE 09/12/2026 (manhã, ~10:53 BRT) — contexto:
 - Dólar comercial: compra R$ 5,6910 | venda R$ 5,6939 (-0,33% no dia).
 - Euro comercial: compra R$ 6,1945 | venda R$ 6,1996 (-0,11% no dia).
-- Fonte: HG Brasil (api.hgbrasil.com/finance), leitura de mercado à vista;
-  valores aproximados e sujeitos a variação ao longo do pregão.
-
-IBOVESPA — REFERÊNCIA INTRADAY DE 09/12/2026:
-- Ibovespa: 168.286,53 pontos (+0,33%) por volta de 10:53 BRT.
-  Máxima do dia 168.346,86 | mínima 167.722,83.
-- Fonte: Yahoo Finance (^BVSP), leitura intraday com atraso; fechamento
-  oficial de 09/12/2026 ainda não consolidado nesta consulta.
+- Ibovespa: 168.286,53 pts (+0,33%) por volta de 10:53 BRT (máx. 168.346,86;
+  mín. 167.722,83; fechamento oficial de 09/12 não consolidado nesta consulta).
+- Fonte: HG Brasil (api.hgbrasil.com/finance) e Yahoo Finance (^BVSP);
+  valores intraday aproximados, sujeitos a variação.
 
 FECHAMENTO PTAX ANTERIOR (08/12/2026, terça-feira):
 - Dólar (USD): venda R$ 5,7726 | compra R$ 5,7720 (Fechamento PTAX BCB).
@@ -37,23 +32,21 @@ FECHAMENTO PTAX ANTERIOR (08/12/2026, terça-feira):
   (de R$ 5,6706) e euro +1,92% (de R$ 6,1617).
 
 FECHAMENTO ANTERIOR DE MERCADO (08/12/2026):
-- Dólar comercial (referência intraday): cerca de R$ 5,7239 (+0,57%)
-  no fim da tarde de 08/12 (Valor Data).
+- Dólar comercial (referência): cerca de R$ 5,7239 (+0,57%) no fim da tarde
+  de 08/12 (Valor Data).
 - Ibovespa: 167.726,17 pontos (-0,68%), sexta queda seguida; mínima
   166.411,32 e máxima 168.823,88 (fechamento de 08/12).
 - Fontes: BCB PTAX; Valor Data/Valor Econômico; HG Brasil; Yahoo Finance.
 
-CONTEXTO (08-09/12/2026):
-- O dólar abriu o pregão de 09/12 em queda (PTAX de abertura -1,33% ante
-  o fechamento de 08/12), devolvendo parte da alta de 1,80% registrada no
-  dia anterior, quando o mercado digeriu o pacote fiscal (PEC/PL/decreto,
-  com CSLL dos bancos de 20% para 25%) e o avanço do dólar no exterior.
-- O Ibovespa opera levemente positivo no intraday de 09/12, após seis
-  quedas consecutivas, em dia de "Super Quarta": decisão do Copom sobre a
-  Selic (expectativa de manutenção em 13,75%) e decisão do Fed à noite.
+CONTEXTO (09/12/2026):
+- O dólar recuou no pregão de 09/12 e o fechamento PTAX ficou em R$ 5,6853
+  (-1,51% ante 08/12), devolvendo parte da alta de 1,80% do dia anterior,
+  quando o mercado digeriu o pacote fiscal (PEC/PL/decreto, com CSLL dos
+  bancos de 20% para 25%) e o avanço do dólar no exterior.
+- 09/12 foi "Super Quarta": Copom decidiu sobre a Selic (expectativa de
+  manutenção em 13,75%) e o Fed anunciou sua decisão à noite (EUA).
 
 OBSERVAÇÃO:
-- Este arquivo registra o boletim PTAX de abertura de 09/12/2026 e
-  referências intraday de 09/12. A PTAX de fechamento de 09/12 ainda não
-  estava publicada no momento desta consulta. Para cotação em tempo real
-  e para o fechamento oficial de 09/12, consultar BCB/Valor Data/B3.
+- Este arquivo registra o fechamento PTAX oficial de 09/12/2026. A PTAX de
+  10/12/2026 só será publicada após o pregão. Para cotação em tempo real,
+  consultar BCB/Valor Data/B3.

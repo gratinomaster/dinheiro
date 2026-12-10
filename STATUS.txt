@@ -1,5 +1,5 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-09 13:53 UTC (09/12/2026, 10:53 BRT)
+Data/hora da verificação: 2026-12-10 04:47 UTC (10/12/2026, 01:47 BRT)
 
 Saudação recebida: "Oi, tudo bem?" — solicitação executada diretamente.
 
@@ -17,23 +17,19 @@ Conteúdo verificado (raiz):
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
   tickers; cotações até 07/12/2026; fundamentos preservados). Arquivo
   íntegro (não recriado). Mantido.
-- dolar.txt: ATUALIZADO nesta execução com o boletim PTAX de abertura de
-  09/12/2026 (BCB, 10:05 BRT) e referências intraday de 09/12.
+- dolar.txt: ATUALIZADO nesta execução com o Fechamento PTAX oficial de
+  09/12/2026 (BCB, 13:04 BRT) e referências intraday de 09/12.
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (09/12/2026):
+Ações realizadas nesta execução (10/12/2026):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
-- Consultada a API PTAX/Olinda do BCB: o Fechamento PTAX de 09/12 ainda não
-  estava publicado; obtido o boletim de abertura das 10:05 BRT.
-  * USD: venda R$ 5,6959 / compra R$ 5,6953 (-1,33% sobre 08/12).
-  * EUR: venda R$ 6,1988 / compra R$ 6,1971 (paridade 1,0883; -1,27%).
-- Coletadas referências intraday de 09/12 (dólar comercial, euro comercial
-  e Ibovespa) em fontes de mercado (HG Brasil e Yahoo Finance), identificadas
-  com a fonte e o horário.
-- dolar.txt atualizado na raiz com os dados de 09/12, preservando o
-  histórico de fechamento de 08/12.
+- Consultada a API PTAX/Olinda do BCB: obtido o Fechamento PTAX oficial de
+  09/12/2026 (USD venda R$ 5,6853 / compra R$ 5,6847, -1,51% sobre 08/12;
+  EUR venda R$ 6,1867 / compra R$ 6,1850, paridade 1,0882, -1,46%).
+- dolar.txt atualizado na raiz com o fechamento de 09/12 e contexto;
+  histórico de 08/12 preservado. PTAX de 10/12 ainda não publicado.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
-- Nenhum outro arquivo alterado (sem dados novos confiáveis para reescrever
-  análises de mercado sem fabricar informações).
+- Nenhum outro arquivo alterado (análises de mercado datadas de 07-09/12
+  mantidas sem fabricar dados novos).
 - Nenhum arquivo criado em subpastas; pasta "resultados" não foi criada.
