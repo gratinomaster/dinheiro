@@ -1,7 +1,17 @@
-Dólar comercial — atualização 11/12/2026 (sexta-feira)
-Horário da verificação: 11/12/2026 21:33 BRT (12/12/2026 00:33 UTC).
-Mercado à vista doméstico (B3) encerrado; câmbio opera em regime contínuo.
-PTAX de fechamento de 11/12/2026 publicado pelo BCB.
+Dólar comercial — verificação 12/12/2026 (sábado)
+Horário da verificação: 12/12/2026 00:51 BRT (03:51 UTC).
+Mercado à vista doméstico (B3) fechado (fim de semana).
+Sem nova cotação PTAX em 12/12/2026; último fechamento oficial é o de
+11/12/2026 (BCB), preservado abaixo.
+
+STATUS DE 12/12/2026 (sábado):
+- PTAX: sem cotação em 12/12/2026 (fim de semana; BCB não publica).
+  Último PTAX oficial: 11/12/2026 (USD venda R$ 5,7407 / compra R$ 5,7401;
+  EUR venda R$ 6,1919 / compra R$ 6,1901).
+- Fechamento do mercado à vista de 11/12/2026 (Yahoo Finance):
+  dólar comercial R$ 5,7755; euro comercial R$ 6,2073.
+- Fechamento da B3 em 11/12/2026 (Yahoo Finance): Ibovespa 165.174,38 pts
+  (-0,24% / -391,62 pts frente aos 165.566,00 pts de 10/12).
 
 FECHAMENTO PTAX DE 11/12/2026 (sexta-feira) — Banco Central (13:09:20 BRT):
 - Dólar (USD): venda R$ 5,7407 | compra R$ 5,7401.
@@ -53,17 +63,23 @@ FECHAMENTO DE MERCADO ANTERIOR (10/12/2026):
   Finance).
 - Fontes: BCB PTAX; Yahoo Finance; B3.
 
-CONTEXTO (11/12/2026):
+CONTEXTO (11-12/12/2026):
 - O PTAX de 11/12 fechou praticamente estável frente a 10/12 (USD +0,11%,
   EUR +0,14%), com o dólar em R$ 5,7407 após oscilar entre R$ 5,74 e R$ 5,79
   nos boletins intermediários do dia.
 - O mercado seguiu digerindo o pacote fiscal (PEC/PL/decreto, com CSLL dos
   bancos de 20% para 25%) e as decisões da "Super Quarta" (Copom manteve a
   Selic em 13,75% a.a.; Fed elevou juros em 0,25 p.p., faixa 4,00%-4,25%).
-- Fechamento do Ibovespa em 11/12/2026 não confirmado por fonte oficial nesta
-  verificação automática; última referência consolidada: 165.566,44 pts
-  (10/12/2026, B3/Yahoo Finance).
+- Fechamento confirmado da B3 em 11/12/2026 (Yahoo Finance): Ibovespa
+  165.174,38 pts (-0,24% / -391,62 pts), ante 165.566,00 pts em 10/12.
+- No mercado à vista de 11/12/2026 (Yahoo Finance), o dólar comercial fechou
+  em R$ 5,7755 e o euro comercial em R$ 6,2073. A diferença frente ao PTAX
+  reflete o horário de captura do PTAX (início da tarde) versus o fechamento
+  do mercado à vista.
+- Em 12/12/2026 (sábado) não há negociação na B3 nem publicação de PTAX;
+  os dados de 11/12 permanecem como última referência oficial.
 
 OBSERVAÇÃO:
-- Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB).
+- Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB), que
+  segue como última referência em 12/12/2026 (fim de semana).
   Para cotação em tempo real, consultar BCB/Valor Data/B3.

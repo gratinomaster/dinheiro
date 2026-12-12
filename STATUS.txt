@@ -1,7 +1,8 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-11 21:33 BRT (12/12/2026 00:33 UTC)
+Data/hora da verificação: 2026-12-12 00:51 BRT (12/12/2026 03:51 UTC)
 
-Solicitação executada: "Atualize os 2 arquivos de textos que estão no meu computador e a planilha do excel com informações de hoje."
+Solicitação executada: "oi, tudo bem?" (rotina automática de verificação e
+atualização dos arquivos de texto e da planilha Excel).
 
 Conteúdo verificado (raiz):
 - BESST.txt: ranking setorial de ações (B3), data de referência 10/12/2026
@@ -10,26 +11,32 @@ Conteúdo verificado (raiz):
   2026-12-11 21:36:08 UTC. Mantido.
 - EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 09/12/2026; nenhuma
   exclusão confirmada. Mantido.
-- INVEST.txt: resumo consolidado de notícias de mercado (leitura de
-  07/12/2026, pós-fechamento). Mantido.
-- hoje.txt: recomendação objetiva de compra, perfil conservador (análise de
-  07/12/2026, pós-fechamento). Mantido.
+- INVEST.txt: resumo consolidado de notícias de mercado (referências de
+  10 a 12/12/2026). Mantido.
+- hoje.txt: recomendação objetiva de compra, perfil conservador, datada de
+  12/12/2026. Mantido.
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
-  tickers; aba Cotacoes_Atuais_B3). Metadados atualizados (sem apagar abas,
-  fórmulas ou dados históricos).
+  tickers; abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo). Metadados
+  atualizados (sem apagar abas, fórmulas ou dados históricos).
 - dolar.txt: ATUALIZADO nesta execução.
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (11/12/2026):
+Ações realizadas nesta execução (12/12/2026, sábado):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
-- Consultada a API PTAX/Olinda do BCB: confirmado o Fechamento PTAX oficial
-  de 11/12/2026 (USD venda R$ 5,7407 / compra R$ 5,7401; EUR venda R$ 6,1919
-  / compra R$ 6,1901; paridade 1,0786), boletim 13:09:20 BRT.
-- dolar.txt atualizado na raiz com o fechamento PTAX oficial de 11/12/2026;
-  histórico (10/12, 09/12 e 08/12) preservado.
+- Consultada a API PTAX/Olinda do BCB: não há cotação para 12/12/2026
+  (fim de semana). Confirmado o último Fechamento PTAX oficial, de
+  11/12/2026: USD venda R$ 5,7407 / compra R$ 5,7401; EUR venda R$ 6,1919
+  / compra R$ 6,1901 (paridade 1,0786).
+- Confirmados, via Yahoo Finance, os fechamentos de 11/12/2026:
+  Ibovespa 165.174,38 pts (-0,24% / -391,62 pts vs 10/12); dólar comercial
+  R$ 5,7755; euro comercial R$ 6,2073.
+- dolar.txt atualizado na raiz com o status de 12/12/2026 (sem PTAX no fim
+  de semana) e com o fechamento confirmado da B3 e do mercado à vista de
+  11/12/2026; histórico (10/12, 09/12 e 08/12) preservado.
 - b3_completo_fundamentos.xlsx atualizado na aba Resumo com data/hora e
-  referências PTAX de 11/12/2026; abas, fórmulas e dados históricos preservados.
+  referências de 11-12/12/2026; abas, fórmulas e dados históricos
+  preservados.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
 - Nenhum outro arquivo alterado (análises de mercado datadas mantidas sem
   fabricar dados novos; cotações da planilha preservadas).
