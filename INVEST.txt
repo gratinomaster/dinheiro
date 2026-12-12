@@ -1,229 +1,190 @@
 ================================================================================
-INVEST — RESUMO CONSOLIDADO DE NOTÍCIAS
-Data da leitura: 07/12/2026 (segunda-feira)
-Horário da consolidação: cerca de 20:40 BRT (23:40 UTC) — sessão da B3 encerrada
-Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico, InvestNews,
-        Bloomberg Línea, Agência Brasil, Poder360, Brasil 247, BBC News Brasil,
-        G1, UOL/Estadão, Exame, InfoMoney, Money Times e TradeMap
-Observação: consolidado do fechamento de 07/12/2026. O pregão já terminou
-        (Ibovespa fechou aos 168.866,78 pontos) e o pacote fiscal foi detalhado
-        pelo governo nesta tarde; revalidar os dados antes de operar em 08/12.
+INVEST.TXT — RESUMO CONSOLIDADO DE NOTÍCIAS DE INVESTIMENTOS E ECONOMIA
+Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico,
+        InvestNews e Bloomberg Línea
+Data da consolidação: 12/12/2026 (referências de 10 a 12/12/2026)
 ================================================================================
 
-1. CENÁRIO FISCAL E POLÍTICA ECONÔMICA (destaque do dia)
 --------------------------------------------------------------------------------
-- O governo detalhou nesta segunda-feira (07/12) a segunda etapa do pacote de
-  ajuste fiscal, em entrevista dos ministros Bruno Moretti (Planejamento) e
-  Dario Durigan (Fazenda) e do líder do governo na Câmara, Paulo Pimenta, com a
-  presença do futuro ministro da Fazenda, Luiz Carlos Trabuco. As medidas virão
-  por uma PEC, um projeto de lei e um decreto (Agência Brasil, Poder360, Valor,
-  O Globo, BBC Brasil, 07/12).
-- Impacto estimado: R$ 78,4 bi em 2027 e R$ 297,8 bi até 2030 no conjunto da PEC;
-  somando receitas e a primeira etapa (LC 239/2026), o governo fala em R$ 161,2
-  bi em 2027 e R$ 645,9 bi até 2030. O lado das receitas adicionaria R$ 22 bi em
-  2027 e R$ 93,1 bi até 2030 (Poder360/BBC/Agência Brasil, 07/12).
-- Trava de despesas: a PEC limita o crescimento real dos gastos a menos de 1,8%
-  ao ano quando a dívida bruta estiver em trajetória de alta (hoje o arcabouço
-  permite de 0,6% a 2,5%). O gatilho também aciona corte de 30% do custeio da
-  LDO (exceto saúde e educação), 30% das emendas parlamentares e 30% dos fundos
-  partidário e eleitoral, além de redução de 20% de benefícios tributários e
-  vedação à compensação cruzada de contribuições. Novas vinculações de despesa
-  ficam proibidas até 2030 (Agência Brasil, Terra/Reuters, Valor, 07/12).
-- Receitas: elevação da CSLL dos bancos de 20% para 25% (arrecadação estimada
-  entre R$ 5 bi e R$ 7 bi); IR mínimo de 10% sobre a renda agrícola de pessoas
-  físicas com rendimento acima de R$ 600 mil (cerca de R$ 6 bi); Cide sobre big
-  techs (R$ 7 bi); e cobrança de IOF sobre títulos hoje isentos, como LCI, LCA,
-  CRI, CRA e debêntures incentivadas (equivalente a 5% do IR, ~R$ 4 bi). Parte
-  das medidas depende de aprovação no Congresso e encontra resistência de bancos
-  e do agronegócio (O Globo, BBC Brasil, Valor, Terra, 07/12).
-- Despesas e institucional: corte de 30% das emendas e dos fundos, revisão de
-  precatórios, fiscalização de benefícios sociais e previdenciários, controle de
-  supersalários (transparência obrigatória) e mecanismos para conter despesas da
-  Previdência. Lula preservou pisos de saúde e educação, salário mínimo e BPC.
-- Dívida bruta do governo geral chegou a 83,7% do PIB em outubro, alta de cerca
-  de 12,5 pontos percentuais desde o início do mandato (BC/Agência Brasil).
-- Tramitação: o governo quer aprovar as medidas antes do Orçamento de 2027
-  (previsto para 17/12) e do recesso (22/12). A PEC é de autoria do senador
-  Jaques Wagner, com provável relatoria de Camilo Santana, e exige 308 deputados
-  e 49 senadores, em dois turnos. O calendário curto é o principal risco de
-  desidratação (Valor/Poder360, 07/12).
-- Transição: o economista Felipe Salto, especialista em contas públicas, aceitou
-  o convite para integrar a equipe de transição de Trabuco, notícia recebida de
-  forma mais positiva pelo mercado (TradeMap, 07/12).
-- Reação: o Ibovespa chegou a subir 1,17% na expectativa do anúncio, mas virou e
-  fechou em queda de 0,83% após o detalhamento, com os bancos entre as maiores
-  perdas (ver seção 3).
+1. CENÁRIO DE MERCADO (fechamento mais recente)
+--------------------------------------------------------------------------------
+- Ibovespa: 165.174 pts (-0,24%)
+- Dólar comercial: R$ 5,75 (-0,55% / -0,56%)
+- Euro comercial: R$ 6,20 (-0,39%)
+- Bitcoin: ~US$ 47,4 mil (-0,44% em uma referência; +1,4% em outra)
+- Nasdaq: 23.588 pts (+1,09% no dia, mas semana de perdas)
+- Dow Jones: 49.148 pts (-3,13%) | S&P 500: 7.046 pts (-2,91%)
+- Destaques acionários: Petrobras PN R$ 39,79 (-3,94%), Vale ON R$ 57,99
+  (+1,15%), Itaú PN R$ 38,80 (+0,57%), Banco do Brasil ON R$ 15,30 (-2,05%),
+  Nubank US$ 12,62 (+3,19%)
+- Petróleo: forte volatilidade — queda de mais de 7% em uma sessão por aversão
+  ao risco e vendas algorítmicas, com tensões no Oriente Médio freando a queda.
+- Ouro: recuperação de até 1,5%, favorecido por dólar mais caro e queda do
+  petróleo; procura de ultrarricos por barras físicas cresce por risco cibernético.
 
-2. COPOM, JUROS E INFLAÇÃO
 --------------------------------------------------------------------------------
-- O Copom decide a Selic em 08-09/12 (anúncio na quarta, 09/12). A expectativa
-  dominante é de manutenção em 13,75% ao ano nesta última reunião de 2026
-  (Valor/InfoMoney, 07/12).
-- Boletim Focus divulgado hoje (07/12), com dados coletados até 04/12: IPCA de
-  5,18% em 2026 (ante 5,17%), 5,32% em 2027 (ante 5,19%, oitava alta seguida),
-  4,02% em 2028 e 4,00% em 2029. Selic: 13,75% (2026), 13,00% (2027), 11,00%
-  (2028) e 10,50% (2029). PIB: 1,70% (2026), 0,71% (2027, oitava queda seguida),
-  1,60% (2028) e 2,00% (2029). Dólar: R$ 5,60 (2026), R$ 5,50 (2027), R$ 5,59
-  (2028) e R$ 5,60 (2029) (BC/XP/InfoMoney/Folha, 07/12).
-- A inflação segue acima do teto da meta (3,0% com tolerância de 1,5 p.p.) e as
-  expectativas para 2027 voltaram a subir, o que sustenta juros altos por mais
-  tempo e limita o espaço para cortes no curto prazo.
-- O Fed decide os juros dos EUA também em 09/12 (Super Quarta). A ata anterior
-  indicava postura restritiva por mais tempo; o mercado acompanha os dados de
-  atividade e a inflação americana.
+2. POLÍTICA FISCAL E ECONOMIA BRASILEIRA
+--------------------------------------------------------------------------------
+- AJUSTE FISCAL: Congresso promulgou a emenda constitucional do pacote fiscal.
+  A Câmara aprovou o projeto em segundo turno e rejeitou mudanças do Senado
+  sobre bancos e big techs. Medidas incluem corte de emendas parlamentares,
+  limitação de gastos com servidores e aumento de tributos sobre bancos e
+  big techs. Mercado vê avanço, mas ainda teme o desafio de cortar gastos.
+- TRABUCO NA FAZENDA: A indicação de Trabuco para o Ministério da Fazenda
+  trouxe alívio ao mercado após o estresse com a reeleição de Lula. Casas como
+  Bradesco BBI e Kapitalo elevaram exposição ao Brasil. Analistas alertam que
+  ele dependerá de Lula para decisões impopulares.
+- INFLAÇÃO: IPCA de novembro acelerou, pressionado por alimentos e bebidas,
+  atingindo o maior nível em 12 meses desde setembro de 2025 e superando a meta.
+- ATIVIDADE: IBC-Br ("prévia do PIB") subiu 0,1% em outubro, abaixo do esperado.
+- JUROS: Mercado afasta temor de alta da Selic e passa a debater corte mais cedo.
+  Economistas veem o BC sinalizando Selic estável, com atividade fraca e IPCA alto.
+- TRIBUTAÇÃO DE INVESTIMENTOS: Congresso aprovou o fim da isenção de IR para
+  LCI, LCA, CRI, CRA e outros títulos. Emissões de CRA e CRI aceleraram antes da
+  mudança. Debate sobre impactos em FIDCs e no crédito privado.
+- REFORMA TRIBUTÁRIA: CNI aponta que 8 em cada 10 empresas industriais defendem
+  adiamento da reforma. Transição para CBS/IBS em 2027 exige adaptação.
+- ESCALA 5x2 / FIM DA 6x1: PGR defende que o STF adie o início da redução da
+  jornada para dar tempo de adaptação às empresas. Ministério do Trabalho
+  regulamenta a escala e o pagamento por hora, dia ou tarefa.
+- EMPREGO E RENDA: Estudo mostra que a classe média chegou a 42,8% na América
+  Latina. Queda do desemprego na região esconde deterioração de indicadores (OIT).
+- OUTROS: Caixa pode ter de gastar quase R$ 30 bi com o BRB; Senado aprovou
+  regulamentação do streaming com taxação de Netflix, Prime Video e HBO Max;
+  Brasil captou US$ 674 milhões com sua primeira emissão de "panda bonds" na China.
 
-3. MERCADOS E ATIVOS (FECHAMENTO DE 07/12/2026)
 --------------------------------------------------------------------------------
-- Ibovespa: 168.866,78 pontos (-0,83%; -1.417,70 pontos), quinta queda
-  consecutiva, acumulando perda superior a 5% no período. Máxima de 172.277,48
-  (+1,17%) e mínima de 168.363,23 (-1,13%). Volume entre R$ 18 bi (UOL/Estadão)
-  e R$ 26,3 bi (B3/Bora Investir), conforme a fonte. Em 2026, +4,8%; no mês,
-  -5,32% (UOL/Estadão, B3/Bora Investir, InfoMoney, 07/12).
-- Dólar comercial: R$ 5,6914 (-0,30%), após recuar mais de 1% na mínima
-  (R$ 5,6363) e devolver parte da queda com o detalhamento do pacote. PTAX de
-  venda: R$ 5,6706 (-0,40%; compra R$ 5,6700). Euro PTAX de venda: R$ 6,1617
-  (-0,18%; compra R$ 6,1605) (BCB, UOL/Estadão, G1, Agência Brasil, 07/12).
-- Bancos lideraram as perdas com a proposta de CSLL maior e a tributação de
-  títulos incentivados: o Índice Financeiro (IFNC) caiu cerca de 1,6%. ITUB4
-  R$ 39,79 (-2,50%), BBDC4 R$ 14,05 (-2,02%), BPAC11 -3,06% e BBAS3 R$ 15,04
-  (-1,89%); SANB11 foi exceção e subiu 0,70% (InfoMoney/Money Times/TradeMap).
-- Petroleiras e Vale contrariaram o índice: PETR4 R$ 42,18 (+0,96%) e PETR3
-  R$ 47,41 (+0,68%), apesar da queda do petróleo; VALE3 R$ 58,31 (-0,15%), com
-  o minério de ferro em queda na China (Money Times/InfoMoney, 07/12).
-- Maiores altas: NATU3 +6,48% (R$ 4,27), BRAV3 +2,13%, TIMS3 +1,68%, RADL3
-  +1,45% e BEEF3 +1,33%. Maiores baixas: MGLU3 -12,60% (R$ 8,67), CSMG3 -4,09%,
-  RAIL3 -4,02%, PRIO3 -3,80% e TEND3 -3,49% (B3/Bora Investir, InfoMoney, 07/12).
-- Juros futuros (DIs) e câmbio seguem sensíveis ao noticiário fiscal; a agenda da
-  semana concentra Focus (já divulgado), Copom (08-09/12), Fed (09/12), fluxo
-  cambial (09/12) e o IPCA de novembro/IBC-Br (11/12).
+3. EMPRESAS E NEGÓCIOS
+--------------------------------------------------------------------------------
+- RAÍZEN: Ometto fica fora do conselho após 15 anos e não participa do aumento
+  de capital. Plano de recuperação extrajudicial prevê cerca de R$ 40 bi em nova
+  dívida; empresa iniciou venda da distribuição de combustíveis (pode render até
+  R$ 51 bi).
+- CAIXA / BRB: possível custo de quase R$ 30 bi; hackers invadiram sistemas da
+  Caixa e transferiram R$ 140 milhões via Pix (notícia em destaque).
+- ONCOCLÍNICAS x UNIMED: empresa notificou a Unimed por dívida de R$ 92 milhões
+  e ameaça romper contrato; passivo se aproxima de R$ 1 bi.
+- MERCADO LIVRE: provisiona mais de R$ 3 bi em disputa tributária de R$ 3,4 bi
+  com a Receita; alerta que o imposto Cide-Digital pode encarecer compras.
+- ITAÚ: obteve aval de agência dos EUA para operar como banco completo no país,
+  aguardando aprovação do Fed.
+- GLOBO: reestruturação põe nota de crédito em teste após margem de 4% no 3T.
+- CSN: contrata assessores para negociar dívidas e obter waiver com credores.
+- JBS: prepara transição sem mudança de estratégia, com foco em dobrar a aposta
+  em proteína; JBS e National Beef (MBRF) são alvo de nova investigação nos EUA.
+- MUBADALA: conselho da Kepler Weber recomenda rejeitar oferta de aquisição por
+  considerar o preço baixo. Grupo amplia presença no Brasil (do Burger King a silos).
+- NUBANK: Vélez admite convite de Milei, mas banco ainda avalia entrada na
+  Argentina; CEO diz que a empresa é "cada vez menos um banco brasileiro".
+- FUSÕES E AQUISIÇÕES: Panco assina compra da Nutrella (Bimbo); fusão de
+  ex-empresas de Queiroz Galvão e Odebrecht cria a 3ª maior operadora de sondas
+  do mundo; Gestora Geribá articula compra da Océane Beauty; Joesley e Wesley
+  Batista entram como sócios da TMC no rádio.
+- ENERGIA/INFRAESTRUTURA: Porto de Santos cria regras para abastecimento de
+  navios com etanol; Lucena Infraestrutura leva concessão da Rota do Pequi;
+  Tribunal de MG suspende dois dos maiores projetos de terras raras do país (R$ 5 bi).
+- MINÉRIOS E COMMODITIES: corrida global por terras raras ganha destaque (ETF
+  RARA11 na B3); Brasil pode ter safra recorde de café, mas estoques baixos
+  mantêm mercado volátil; Bunge encerra trading de açúcar após vender usinas.
 
-4. ECONOMIA BRASILEIRA E INDICADORES
 --------------------------------------------------------------------------------
-- PIB do 3º trimestre de 2026 caiu 0,4% ante o 2º tri (primeira queda trimestral
-  desde 2021); em 12 meses, alta de 2,0%; ante igual período de 2025, +1,1%.
-  Serviços caíram além do esperado; agro e indústria cresceram.
-- Produção industrial de outubro recuou 0,2%.
-- Balança comercial de novembro: superávit de US$ 7,66 bi, o segundo maior para
-  o mês na série histórica e 33% acima de novembro de 2025. Exportações
-  cresceram 24%; o saldo anual acumula US$ 78,5 bi.
-- OCDE reduziu a projeção de crescimento do Brasil para 1,6% em 2027 (1,8% em
-  2026), citando juros altos, inflação e dificuldades fiscais.
-- Governo acelera a compra de alimentos para conter risco de alta de preços
-  associado ao El Niño (Brasil 247, 07/12).
-- Reforma tributária: CBS já é obrigatória na nota; pesquisa aponta que apenas
-  17% dos escritórios estão preparados. ITCMD muda em 2027 e seis estados ainda
-  não atualizaram alíquotas.
-- IR sobre dividendos: investidores devem se preparar para a tributação a partir
-  de 2027. Escala 5x2 e fim da escala 6x1 seguem no radar de custos e inflação.
-- Pix: processos de mecanismo de devolução mais que dobraram em 2026.
+4. MERCADOS GLOBAIS E INTERNACIONAIS
+--------------------------------------------------------------------------------
+- FED: elevou juros em 0,25 p.p. e sinalizou mais dois aumentos em 2027; decisão
+  pressiona ativos globais e o câmbio em mercados emergentes.
+- IA E TECNOLOGIA: forte volatilidade. Dúvidas sobre a sustentabilidade dos
+  investimentos em IA derrubaram bolsas; Nvidia segue no centro das atenções
+  (crise e depoimento de Jensen Huang no Congresso dos EUA). OpenAI anunciou o
+  GPT-6.3 "Astra" após recepção morna do modelo anterior; notícia de estagnação
+  da receita da OpenAI reacendeu temores no setor.
+- DÍVIDA GLOBAL: chega a US$ 372 trilhões, com 2027 acendendo alerta por
+  vencimentos recordes.
+- EMERGENTES: Real e moedas da América Latina lideram recuperação frente ao
+  dólar; títulos de mercados emergentes mostram resiliência e viram refúgio.
+  O dólar em 2027 dependerá do Fed, da situação fiscal e do risco global (UBS).
+- ISRAEL: Eisenkot assume o governo e encerra a trajetória de Netanyahu no poder;
+  novo premiê promete ampliar o efetivo militar.
+- RÚSSIA/UCRÂNIA: Trump afirma que Putin concordou por telefone com cessar-fogo
+  durante as festas de fim de ano.
+- VENEZUELA: títulos sobem 70%, mas incertezas sobre dívida de US$ 238 bi
+  limitam ganhos; país retoma acesso a empréstimos do BID após quitar US$ 2,87 bi.
+- COMÉRCIO: Lula avalia pressionar Trump diante de impasse nas negociações,
+  incluindo tributação de exportações de terras raras e a Lei da Reciprocidade.
+  Embraer tem 80% do mercado de aeronaves regionais nos EUA e é ameaçada por tarifas.
+- CIBERSEGURANÇA: Maryland (EUA) decreta emergência inédita após ataques a
+  sistemas de seguro-desemprego; onda de ciberataques afeta operações de empresas
+  e suspende o maior IPO do ano no Japão. Bill Gates prevê ataques "toda semana"
+  com o avanço da IA.
 
-5. EMPRESAS E NEGÓCIOS
 --------------------------------------------------------------------------------
-- Bancos: a proposta de elevar a CSLL de 20% para 25% atingiu em cheio Itaú,
-  Bradesco, Banco do Brasil, BTG Pactual e demais instituições, com potencial de
-  reduzir lucro líquido e dividendos. O setor sinaliza que o custo do crédito
-  pode subir; é o principal risco novo do pacote para o setor financeiro.
-- Agro: a alíquota mínima de 10% de IRPF para produtores com renda acima de
-  R$ 600 mil pode afetar empresas e produtores do agronegócio; o setor também
-  monitora tarifas externas e o risco climático do El Niño.
-- Petrobras: PETR4 subiu 0,96% e destoou do petróleo em queda. Hoje é a data com
-  do provento extraordinário: a ação passa a operar ex-direito em 08/12, com
-  pagamento em 23/12.
-- Vale: VALE3 recuou 0,15%, pressionada pelo minério de ferro mais fraco na
-  China; a companhia mantém a tese de maior participação de metais básicos na
-  geração de caixa no médio e longo prazo.
-- Varejo: Magazine Luiza (MGLU3) tombou 12,60% e foi a ação mais negociada do
-  dia; Azzas 2154 (AZZA3) caiu 1,38% com a cisão parcial em andamento.
-- Natura (NATU3) liderou as altas (+6,48%); RD Saúde (RADL3) subiu 1,45% com
-  anúncio de abertura de farmácias.
-- Caso Master/FGC: relatório da PF teria omitido voto de Alexandre de Moraes
-  favorável a Vorcaro (Brasil 247, 07/12); o caso segue no radar de bancos e do
-  BRB. O BC liquidou extrajudicialmente instituições do conglomerado BMP.
-- Casas Bahia: herdeiro prepara ação contra os filhos em disputa envolvendo
-  R$ 197 milhões (Brasil 247, 07/12).
-- JBS/MBRF: Joesley Batista vê oportunidade no Sudeste Asiático e planos na
-  Indonésia; lucro afetado por cotas da China (04/12).
-- Embraer: queda de braço com acionistas por bônus de executivos; 80% do mercado
-  de aeronaves regionais nos EUA e risco de novas tarifas (04/12).
-- Grupo Porto quer desfazer sociedade com a Oncoclínicas via arbitragem (04/12).
-- Leilão de baterias contrata mais 24 projetos e prevê R$ 14,91 bi em
-  investimentos (04/12). Ipiranga conquista terminais na Ferrovia Norte-Sul.
+5. TECNOLOGIA, STARTUPS E CRIPTO
+--------------------------------------------------------------------------------
+- CRIPTO: Bitcoin tem semana de perdas e fica longe dos US$ 50 mil; queda de 68%
+  marca o bear market mais longo da história da moeda. Avanços da IA em
+  criptografia despertam temor de colapso do bitcoin. Stablecoins avançam em
+  pagamentos internacionais e reforçam demanda por dólar. CMN proíbe derivativos
+  ligados a eventos.
+- STARTUPS: DeepSeek mira IPO de US$ 250 bi após desafiar gigantes com modelos
+  de baixo custo; Anthropic atrai mais demanda de varejo que SpaceX em seu IPO;
+  startup brasileira que chamou atenção da OpenAI já resolve 82% dos atendimentos
+  sem humanos; Decade chega a R$ 25 bi monitorados e abre execução de ordens com
+  IA via BTG Pactual.
+- IA CORPORATIVA: BlackRock vê Brasil e América Latina com papel relevante em IA
+  mesmo sem chips ou modelos próprios (hub de data centers). Goldman Sachs avalia
+  reduzir contratação de juniores com mais IA. XP lança ferramenta de IA para
+  investidores. Meta lança o agente "Muse" no Brasil.
+- DATA CENTERS: EUA resistem a que empresas construam data centers no exterior;
+  Brasil busca atrair investimentos na contramão dessa resistência.
+- SEMICONDUTORES: SK Hynix cai 13%, com ações se comportando como "fichas de
+  cassino" nos pregões pós-IPO.
 
-6. TECNOLOGIA, IA E CRIPTO (CONTEXTO)
 --------------------------------------------------------------------------------
-- A Cide sobre big techs entrou no pacote fiscal, com arrecadação estimada em
-  R$ 7 bi em 2027; a medida contraria interesses de empresas americanas e pode
-  gerar ruído comercial com os EUA (O Globo/BBC, 07/12).
-- Nvidia: pressão após audiência de Jensen Huang no Congresso dos EUA e suspeitas
-  de contrabando de chips; chips Blackwell apareceram em data center chinês.
-- OpenAI: notícia de estagnação da receita reacendeu temores sobre o setor de IA.
-- Anthropic: após IPO recorde de US$ 107,3 bi, passou a integrar o Nasdaq-100,
-  com desempenho volátil. SpaceX concluiu emissão de títulos de US$ 32 bi.
-- Criptografia pós-quântica: transição pode levar até 10 anos; criptomoedas
-  caíram após apelo dos EUA por criptografia avançada.
-- ByteDance enfrenta obstáculos para instalar data center no Brasil; Câmara
-  aprovou PL de concorrência de big techs (vai ao Senado).
-- Meta lança agente de IA "Muse" no Brasil; Samsung prepara robô humanoide para
-  a CES de janeiro. CMN proíbe derivativos ligados a eventos.
+6. AGRO
+--------------------------------------------------------------------------------
+- Brasil perde fôlego no mercado global de carne bovina enquanto Uruguai, México
+  e Paraguai avançam; exportações brasileiras devem recuar 1,2% em 2027.
+- UE vota a favor de manter proibição de importação de aves do Brasil.
+- Governo e produtores acusam Macron de desinformação ao chamar a carne
+  brasileira de "dopada".
+- Nova tarifa dos EUA sobre o açúcar brasileiro ameaça elevar preços internacionais.
+- Eventos climáticos extremos levam a agricultura do Rio Grande do Sul ao limite;
+  chuvas intensas prejudicam perspectivas para o café arábica em Minas Gerais.
 
-7. INTERNACIONAL E GEOPOLÍTICA
 --------------------------------------------------------------------------------
-- EUA: Dow Jones 50.420,61 (-0,67%) e Nasdaq 23.826,04 (-1,49%). O Fed decide
-  juros em 09/12 e deve manter postura restritiva; Treasury de 10 anos segue
-  elevado (UOL/Estadão, 07/12).
-- Petróleo: Brent US$ 89,89 (-1,90%) e WTI US$ 81,59 (-1,88%), com temor de
-  excesso de oferta prevalecendo sobre as tensões no Oriente Médio (Agência
-  Brasil, 07/12).
-- Oriente Médio: tensões no Estreito de Ormuz e relatos de petroleiros atingidos
-  por minas mantêm prêmio de risco no petróleo. Força de paz apoiada pelos EUA
-  deve entrar em Gaza em até 60 dias.
-- Israel: Eisenkot anuncia novo governo e encerra a era Netanyahu (06/12).
-- China: Xi Jinping define prioridades econômicas para 2027 e reforça combate à
-  corrupção (Brasil 247, 07/12).
-- Argentina: Milei volta a atacar Lula e associa o brasileiro a atentados no
-  país (06/12). Lula defende acordos fora do Mercosul e maior controle
-  alfandegário.
+7. DESTAQUES DE COMPORTAMENTO E CONSUMO (contexto econômico)
+--------------------------------------------------------------------------------
+- Indústria precisa adaptar produtos a uma ceia de Natal mais cara e menor;
+  panetone mais caro é aposta para enfrentar crescimento modesto.
+- Perfumaria árabe cresce 64% no país no semestre e expõe mercado ilegal de R$ 386 mi.
+- Riqueza de bilionários brasileiros cresce 55%; país passa de 47 para 61
+  bilionários, consolidando liderança regional em número de grandes fortunas (UBS).
+- Montadoras e sindicato se unem contra o avanço de carros chineses no Brasil.
+- Netflix supera Fox e conquista direitos de transmissão da Copa do Mundo
+  masculina nos EUA (2030 e 2034), em acordo estimado entre US$ 3,5 bi e US$ 4 bi.
+- Pane no controle aéreo dos EUA expõe limites de uma rede que já operava acima
+  da capacidade.
 
-8. AGRO
 --------------------------------------------------------------------------------
-- O pacote fiscal de hoje inclui IR mínimo de 10% para produtores rurais com
-  rendimento anual acima de R$ 600 mil, tema que pode pesar sobre o agronegócio
-  e que já foi rejeitado pelo Congresso em rodadas anteriores.
-- A cobrança de IOF sobre LCA, CRA e debêntures incentivadas mexe com o
-  financiamento do setor e com a atratividade desses papéis para o investidor.
-- Nova tarifa dos EUA sobre o açúcar brasileiro ameaça elevar preços
-  internacionais. Citi prevê forte queda do café com aumento da oferta do Brasil
-  e do Vietnã. Preços do whey despencam com alternativas proteicas.
-- Tereos enxuga trading na Europa e transfere atividades ao Brasil. Amaggi adota
-  biodiesel no transporte de soja pela Amazônia; Kepler Weber vê demanda por
-  armazenagem em alta. Governo e produtores rebatem Macron sobre a carne
-  brasileira.
-
-9. DESTAQUES DE COMPORTAMENTO E ESTILO DE VIDA (CONTEXTO)
+8. SÍNTESE E PONTOS DE ATENÇÃO
 --------------------------------------------------------------------------------
-- Warren Buffett morreu aos 96 anos; fortuna de mais de US$ 150 bi ficará com os
-  três filhos. Lições sobre juros compostos, foco e humildade dominam as colunas.
-- Fundador da Zara (Amancio Ortega) supera Bernard Arnault (LVMH) no ranking de
-  bilionários. Bombardier Global 8000 bate recorde de velocidade civil desde o
-  Concorde. Classe média sobe a 42,8% na América Latina; Noruega lidera ranking
-  de melhores países para se aposentar (Brasil é o 41º).
+1) O mercado brasileiro vive um "alívio cauteloso": a escolha de Trabuco para a
+   Fazenda e a aprovação do ajuste fiscal melhoraram o humor, mas a trajetória da
+   dívida e o corte efetivo de gastos seguem como principais riscos.
+2) A inflação acima da meta e a atividade fraca colocam o BC em compasso de
+   espera, com debate sobre quando começará o ciclo de corte da Selic.
+3) A taxação de LCI/LCA/CRI/CRA muda a lógica da renda fixa isenta e deve
+   redirecionar recursos no início de 2027.
+4) O cenário externo é dominado pela volatilidade da IA (Nvidia, OpenAI), pela
+   alta de juros do Fed e pelo endividamento global recorde — fatores que afetam
+   diretamente o câmbio e os fluxos para emergentes.
+5) No radar corporativo: reestruturações (Raízen, Globo, CSN), disputas
+   tributárias (Mercado Livre) e consolidação (Mubadala/Kepler Weber, Panco/Nutrella).
+6) Riscos crescentes de cibersegurança e o avanço da IA sobre empregos e
+   criptografia aparecem como temas transversais em todas as fontes.
 
 ================================================================================
-SÍNTESE DO DIA
---------------------------------------------------------------------------------
-O governo detalhou a segunda etapa do pacote fiscal, com impacto estimado de
-R$ 78,4 bi em 2027 (R$ 297,8 bi até 2030) na PEC e R$ 161,2 bi em 2027 quando
-somada à primeira etapa. O texto combina trava de despesas de 1,8% atrelada à
-dívida, corte de 30% de emendas e fundos e medidas de receita: CSLL dos bancos
-de 20% para 25%, IR mínimo de 10% sobre a renda agrícola, Cide das big techs e
-IOF sobre LCI/LCA/CRI/CRA e debêntures incentivadas. Lula preservou pisos de
-saúde e educação, salário mínimo e BPC, o que parte do mercado viu como ajuste
-aquém do necessário. O Ibovespa, que subia 1,17% na máxima, virou e fechou em
-168.866,78 pontos (-0,83%, quinta queda seguida), com os bancos entre as maiores
-perdas, enquanto Petrobras e Vale limitaram o tombo. O dólar caiu a R$ 5,6914
-(-0,30%; PTAX R$ 5,6706, -0,40%). O Focus elevou o IPCA de 2027 para 5,32% e
-cortou o PIB de 2027 para 0,71%, mantendo a Selic em 13,75% em 2026. A semana
-ainda traz o Copom (decisão em 09/12) e o Fed (09/12). O cenário recomenda
-cautela, seletividade e atenção à tramitação e à possível desidratação do pacote
-fiscal antes do recesso.
+Observação: resumo elaborado a partir das manchetes e textos disponíveis nas
+páginas iniciais dos cinco veículos na data indicada. Valores de mercado são
+referenciais e podem variar ao longo do pregão. Este material é informativo e
+não constitui recomendação de investimento.
 ================================================================================
