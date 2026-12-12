@@ -1,229 +1,261 @@
 CASAS DE ANÁLISE - CONSOLIDADO DE RECOMENDAÇÕES, VISÕES E CONSENSOS
-Data e horário da atualização: 2026-12-11 21:36:08 UTC (18:36:08 BRT)
-Janela priorizada: últimos 30 dias (11/11/2026 a 11/12/2026), com foco em carteiras/relatórios de dezembro/2026 e notas públicas até 10/12/2026.
-Fonte-método: consolidação a partir de páginas/relatórios públicos das casas e cobertura jornalística (Bloomberg Línea, InfoMoney, Estadão/E-Investidor, Exame, Money Times, ADVFN, Valor Investe, Suno, Reuters/UOL, CNN, VEJA, Boletim Nacional, sites institucionais). Contexto de mercado: INVEST.txt, BESST.txt, dolar.txt e hoje.txt (apenas contexto; não são fonte primária de recomendação das casas).
+Data e horário da atualização: 2026-12-12 08:39 BRT (2026-12-12 11:39 UTC)
+Janela priorizada: últimos 30 dias (12/11/2026 a 12/12/2026), com foco em carteiras/relatórios de dezembro/2026 e notas públicas até 11/12/2026. Como 12/12/2026 é sábado (B3 fechada), não há publicação de carteira nova neste dia; a última leva relevante é de 07-11/12/2026.
+Fonte-método: consolidação a partir de relatórios/páginas públicas das casas e cobertura jornalística (Bloomberg Línea, UOL, InfoMoney, Estadão/E-Investidor, Money Times, Exame, Valor Investe, ADVFN, VEJA, SpaceMoney, Suno, Reuters, Investing, BPMoney, AINewz, Portal do Safra/O Especialista). Contexto de mercado: INVEST.txt, BESST.txt, dolar.txt e hoje.txt (apenas contexto; não são fonte primária de recomendação das casas).
 
 AVISOS IMPORTANTES
 - Este arquivo substitui integralmente a versão anterior (não é acréscimo histórico).
 - Não é recomendação personalizada de investimento. Objetivo informativo: mostrar o que as casas publicaram e onde há convergência/divergência.
 - "Consenso efetivo" = tema/ativo aparece em >=3 casas/carteiras independentes com sinal semelhante OU é sustentado por relatório explícito convergente. Opinião de 1-2 casas = visão isolada/divergência.
-- Contagens/rankings (Bloomberg Línea, InfoMoney, Exame, ADVFN, Valor) usam cestas e metodologias diferentes; NÃO somar.
+- Contagens/rankings (UOL, Money Times, InfoMoney, Bloomberg Línea, Exame, Valor) usam cestas e metodologias diferentes; NÃO somar.
 - Onde não houve carteira mensal pública no mesmo formato, a análise usa relatórios/visões públicas recentes e isso é explicitado. Sem fonte verificável = não atribuir opinião.
+- Destaques novos desta atualização (vs. 11/12): (i) EMBJ3 consolidou-se como a ação nº 1 em três levantamentos independentes (UOL 10/12, Money Times 07/12, Bloomberg 04/12); (ii) Santander elevou JBS para outperform e chamou MBRF de favorita em proteínas (11/12); (iii) XP revisou utilities (ISAE4 para compra; lista preferida com SBSP3/ENEV3/EQTL3/PASS3/ISAE4/ORVR3) e reiterou compra em varejo (LREN3/CEAB3/RIAA3) em 11/12; (iv) Bradesco BBI detalhou corte de projeções para bancos (08/12), com BBAS3 ainda mais penalizado; (v) Safra cortou ~20% do lucro de utilities para 2027 e rebaixou TAEE11/SAPR11 (04/12); (vi) J.P. Morgan publicou o "LatAm Equity Year Ahead: Stocks for 2027" (10/12), com alvo de 200 mil pontos no Ibovespa.
 
 CONTEXTO DE MERCADO (para leitura das recomendações)
-- Fechamento B3 09/12/2026: Ibovespa 168.112,33 (+0,23%) após 6 quedas; dólar comercial R$ 5,6867 (-0,66%) (INVEST/dolar/hoje, base 09/12).
-- Super Quarta 09/12: Copom manteve Selic em 13,75% a.a. (comunicação cautelosa; projeções de inflação elevadas); Fed elevou juros em 0,25 p.p. (faixa 4,00%-4,25%) e sinalizou aperto adicional em 2027 (cobertura Reuters/CNN/InfoMoney/UOL 09/12).
-- Risco doméstico dominante: pacote fiscal (PEC/PL/decreto) e proposta de elevar CSLL de bancos de 20% para 25%; mercado quer medidas concretas de consolidação fiscal ("efeito Trabuco" ainda em avaliação). Fontes: Bloomberg Línea 04/12; Exame 02/12; comentários BTG/XP/Safra/Genial; INVEST.txt.
+- Fechamento B3 11/12/2026: Ibovespa 165.174,38 pts (-0,24% / -391,62 pts vs 10/12); dólar comercial ~R$ 5,78 (PTAX 11/12 R$ 5,7407) (INVEST/dolar/STATUS, base 11/12).
+- Super Quarta 09/12: Copom manteve Selic em 13,75% a.a.; Fed elevou juros em 0,25 p.p. (faixa 4,00%-4,25%) e sinalizou aperto adicional em 2027 (Reuters/CNN/InfoMoney/UOL).
+- Fiscal: emenda constitucional do pacote fiscal promulgada; CSLL dos bancos proposta de 20% para 25%; mercado cobra corte efetivo de gastos e questiona a trajetória da dívida. A indicação de Luiz Carlos Trabuco para a Fazenda (a partir de 2027) trouxe alívio e "benefício da dúvida", mas execução segue em aberto (INVEST.txt; Bloomberg Línea 04/12; Exame 02/12).
+- Inflação/atividade: IPCA de novembro acima da meta (alimentos e bebidas); IBC-Br de outubro +0,1%; leitura de inflação alta com atividade fraca (INVEST.txt, 12/12).
 
 RESPOSTA DIRETA (O QUE COMPRAR - SÍNTESE DAS CASAS, NÃO INDIVIDUALIZADA)
-1) Consenso mais forte (compra/overweight recorrente): ITUB4 (Itaú Unibanco) — BTG 10SIM, XP Top Ações, BB 5+/Fundamentalista, Genial Top Ações (maior peso), Santander Dividendos, Ágora Dividendos; Blue3 Stock Guide (05/12/2026) destaca ITUB4 como Compra (nota 7,5; lista completa parcial). Tese: qualidade, previsibilidade, ROE/capital. Ressalva: risco de CSLL maior para bancos.
-2) Consenso alto: SBSP3 (Sabesp) — Itaú BBA Top 5, Ágora Top 10, XP Top Ações, Genial Top Ações, Bradesco BBI ideias 2027; aparece em múltiplos rankings de dezembro. Divergência pontual: BTG removeu da 10SIM (trocou por EQTL3), mas manteve tese defensiva via utilities.
-3) Consenso alto: EMBJ3 (Embraer) — BTG, Itaú BBA, XP, BB, Genial, Ágora (carteira arrojada) e BBI positivo. Tese: carteira de pedidos/execução/receita dolarizada. Ressalva: sensível a câmbio/ciclo global.
-4) Consenso alto em energia/infra defensiva: AXIA3 (Axia), ISAE4, CPLE3, ALUP/EQTL (conforme carteira). AXIA3 aparece em Ágora, XP, BB e citações de mercado; Santander removeu AXIA3 dos dividendos por preço spot de energia (divergência tática, não estrutural).
-5) Dividendos recorrentes: VIVT3, ALOS3, CPLE3, ISAE4, GGBR4, ITUB4, PETR4/PETR3 (com polarização). Seleção depende de objetivo (renda vs total return) e tolerância a risco fiscal/regulatório/commodity.
-6) Cautela comum: após "efeito Trabuco", casas aumentaram seletivamente domésticos/qualidade, mas reduziram parte da exposição cambial (BTG, XP, Safra, Genial). Juros altos (Selic 13,75%) sustentam renda fixa e exigem seletividade em ações.
-7) Não existe "uma ação única" para todos. Para perfil conservador/renda: preferência por elétricas/transmissão/saneamento/telecom com caixa previsível (ex.: ISAE4, CPLE3, VIVT3, SBSP3/ALUP conforme carteira). Para perfil moderado: combinar qualidade doméstica + banco sólido + 1-2 exportadoras (ITUB4/SBSP3/EMBJ3/AXIA/CPLE).
+1) Consenso mais forte (compra/overweight recorrente): EMBJ3 (Embraer) — lidera os três principais levantamentos de dezembro (UOL 10/12: 8 indicações; Money Times 07/12: 11; Bloomberg 04/12: 9). Aparece em BTG, Itaú BBA, XP, BB, Genial, Ágora (arrojada), BBI e Santander. Tese: carteira de pedidos/entregas recordes, execução e receita dolarizada. Ressalvas: ciclo global/câmbio; Blue3 (relatório detalhado de 24/10) e a lista de J.P. Morgan não a têm como destaque.
+2) Consenso alto: ITUB4 (Itaú Unibanco) — BTG 10SIM (15%, maior peso), XP Top Ações, BB 5+/Fundamentalista, Genial Top Ações (maior posição e top pick entre bancos), Santander Dividendos, Ágora Dividendos, BBI "melhores ideias 2027" (banco defensivo preferido). Ressalva comum: risco de CSLL maior e ciclo de crédito mais fraco em 2027.
+3) Consenso alto e crescente: RDOR3 (Rede D'Or) — Itaú BBA Top 5, XP Top Ações, BTG 10SIM, BBI (saúde), Santander Ibovespa+, J.P. Morgan (favorita, TP R$ 53). Tese: hospitais + SulAmérica, perfil defensivo e crescimento.
+4) Consenso alto: SBSP3 (Sabesp) — Itaú BBA Top 5, XP (utilities preferidas), Ágora Top 10, Genial Top Ações, BBI, Santander Ibovespa+, J.P. Morgan (TP R$ 36). Contraponto: BTG removeu da 10SIM (trocou por EQTL3); Blue3 (24/10) a classificava como neutra.
+5) Consenso em ascensão: EQTL3 (Equatorial) — BTG 10SIM, Safra Top 10, XP (utilities preferidas); 5-6 indicações nos levantamentos. Prio3 também ganhou força: Itaú BBA Top 5, XP, Genial, BBI (compra, TP R$ 69) e J.P. Morgan (favorita, TP R$ 71).
+6) Bancos/qualidade além do Itaú: BPAC11 é o nome financeiro preferido de J.P. Morgan (TP R$ 65), Ágora (Top 10), Genial, BB Fundamentalista, Santander Dividendos e BBI (dono da tese); BBDC3 voltou na Genial. Cautela forte com BBAS3 (J.P. Morgan underweight TP R$ 23; BBI neutro TP R$ 16 com corte de 65% no lucro 2027).
+7) Renda/dividendos recorrentes: CPLE3, ISAE4, ALOS3, VIVT3, PETR4/PETR3 (polarizada) e TIMS3. Em proteínas/exportação, JBS (JBSS32) virou nome em alta: BBI, J.P. Morgan (top pick) e Santander (upgrade para outperform em 11/12).
+8) Postura tática: após o "efeito Trabuco", casas aumentaram seletivamente risco doméstico e reduziram exposição cambial (BTG 35%→20%; Genial 44%→32%), mantendo quality/dividendos. Juros altos (Selic 13,75%) sustentam renda fixa e pedem seletividade em ações.
+9) Não existe "uma ação única". Para perfil conservador/renda, o foco segue em elétricas/transmissão/saneamento/telecom de caixa previsível (ISAE4, CMIG4, PSSA3 são o trio do hoje.txt; CPLE3/VIVT3/ALOS3 nas carteiras de dividendos). Para perfil moderado, o eixo de maior consenso é EMBJ3 + ITUB4 + RDOR3 + SBSP3, com complementos EQTL3/PRIO3/BPAC11/JBS.
 
 ========================================
 1) ANÁLISE INDIVIDUAL POR CASA
 ========================================
 
 1. BTG Pactual
-- Atualização recente (últimos 30 dias): 10SIM dezembro/2026 publicada 01/12/2026 (PDF). Cobertura: Estadão 01/12/2026; Monitor do Mercado 02/12/2026; Money Times 02-06/12/2026; TradeNews 03/12/2026.
-- Recomendação/visão: aumento de risco "com cautela" após indicação de Trabuco; quer medidas fiscais concretas antes de ficar mais otimista.
+- Atualização recente (últimos 30 dias): 10SIM dezembro/2026 publicada 01/12/2026 (PDF). Cobertura: Estadão 01-02/12/2026; SpaceMoney 02/12/2026; Bloomberg Línea 04/12/2026; Money Times 02-06/12/2026.
+- Recomendação/visão: aumento de risco "com cautela" após a indicação de Trabuco; quer medidas fiscais concretas antes de ficar mais otimista.
 - Carteira 10SIM (dez/2026): ITUB4 15%; RDOR3 10%; EMBJ3 10%; ENEV3 10%; GGBR4 10%; EQTL3 10%; MOTV3 10%; UGPA3 10%; PASS3 5%; ALOS3 10%.
-- Mudanças 10SIM: saíram PETR4, SBSP3, TIMS3, CXSE3; entraram ITUB4, EQTL3, PASS3, ALOS3. Exposição cambial caiu de 35% para 20%; bancos voltaram com 15%.
-- Outras carteiras (dez/2026): Dividendos incluiu CYRE3, PSSA3, GGBR4, B3SA3; saiu ALOS3/CXSE3/VALE3; reduziu ITUB4/PETR4 e elevou AXIA3 (BTG content/Estadão). Small Caps entrou IRBR3 e SAPR11; saiu BMOB3 e OPCT3 (Money Times 06/12).
+- Mudanças 10SIM: saíram PETR4, SBSP3, TIMS3 e CXSE3; entraram ITUB4 (maior peso), EQTL3, PASS3 e ALOS3. Exposição cambial caiu de 35% para 20% (mantendo EMBJ3 e GGBR4); serviços básicos/concessões subiram de 40% para 45%; papéis de dividendo caíram de 25% para 20% (ALOS3/UGPA3).
+- Argumentos: Itaú a 8,5x lucro 2027, geração de capital e provisões; Equatorial com TIR real ~12,6% (vs. Sabesp ~9,3%); Compass com TIR ~15%; Allos com TIR ~13% e DY projetado ~12% em 2027.
+- Outras carteiras (dez/2026): Dividendos incluiu CYRE3, PSSA3, GGBR4 e B3SA3; saiu ALOS3/CXSE3/VALE3; reduziu ITUB4/PETR4 e elevou AXIA3. Small Caps entrou IRBR3 e SAPR11; saiu BMOB3 e OPCT3 (Money Times 06/12).
 - Leitura: qualidade doméstica + serviços básicos + seletividade em exportadoras (EMBJ3/GGBR4).
-- Fontes/data: https://content.btgpactual.com/research/files/file/2026-12-01T082614.182_BTG%2010SIM%20DEZ26.pdf (01/12/2026); https://content.btgpactual.com/research/home/carteira-recomendada/6b0eb005aafdf7145891b383/Dividendos-Dezembro-26 ; https://www.estadao.com.br/einvestidor/onde-investir/btg-supera-ibovespa-tira-petrobras-da-carteira-e-aumenta-risco-veja-as-novas-apostas-para-dezembro/ (01/12/2026); https://monitordomercado.com.br/noticias/439413-btg-troca-petrobras-por-itau-na-carteira-recomendada-apos-anuncio-de-trabuco (02/12/2026).
+- Fontes/data: https://content.btgpactual.com/research/files/file/2026-12-01T082614.182_BTG%2010SIM%20DEZ26.pdf (01/12/2026); https://www.estadao.com.br/einvestidor/onde-investir/btg-supera-ibovespa-tira-petrobras-da-carteira-e-aumenta-risco-veja-as-novas-apostas-para-dezembro/ (01/12/2026); https://www.spacemoney.com.br/investimentos/carteiras-recomendadas/carteira-recomendada-btg-dezembro-itau-petrobras/ (02/12/2026).
 
 2. Itaú BBA
-- Atualização recente: carteiras dezembro/2026 publicadas início de 12/2026 (Itaú Investimentos/Ion). Cobertura: Estadão 01/12/2026; InfoMoney 02/12/2026; Bloomberg Línea 04/12/2026.
-- Top 5 (dez/2026): EMBJ3, XPBR31, RDOR3, SBSP3, PRIO3 (20% cada). Entraram RDOR3 e PRIO3; saíram WEGE3 e PETR4.
-- Dividendos (dez/2026): TIMS3, ALOS3, CPLE3, GGBR4, XPBR31 (20% cada). Entrou CPLE3 (no lugar de CPFE3) e XPBR31 (no lugar de PETR4).
-- Visão: cautela com fiscal/juros, mas foco em qualidade e gatilhos específicos (PRIO flexibilidade/dividendo potencial; RDOR defensiva/execução; Copel leilão de capacidade).
-- Desempenho reportado: Top 5 +9% em nov vs Ibovespa +6,2% (Itaú/Estadão).
-- Fontes/data: https://www.itau.com.br/investimentos/carteiras-recomendadas/carteira-top-5-dezembro-2026 (atualização 30/11-03/12/2026); https://www.itau.com.br/investimentos/carteiras-recomendadas/carteira-dividendos-dezembro-2026/ (03/12/2026); https://www.estadao.com.br/einvestidor/onde-investir/carteira-de-dezembro-itau-bba-troca-petrobras-por-rival-que-pode-estrear-nos-dividendos-em-2026 (01/12/2026).
+- Atualização recente: carteiras dezembro/2026 publicadas início de 12/2026; relatório "Onde Investir 2027" em 19/11/2026 (Valor/Estadão). Cobertura: Estadão 01/12/2026; InfoMoney 02/12/2026; Bloomberg Línea 04/12/2026.
+- Top 5 (dez/2026, 20% cada): EMBJ3, XPBR31, RDOR3, SBSP3, PRIO3. Entraram RDOR3 e PRIO3; saíram WEGE3 e PETR4.
+- Dividendos (dez/2026, 20% cada): TIMS3, ALOS3, CPLE3, GGBR4, XPBR31. Entrou CPLE3 (no lugar de CPFE3) e XPBR31 (no lugar de PETR4).
+- Visão macro (2027): rebaixou ações brasileiras de overweight para neutro (19/11), projetando Ibovespa a 195 mil pontos no fim de 2027 (potencial ~+14%; ~+20% com dividendos de ~6%). Premissas: PIB +0,5%, IPCA 6,1%, Selic estável em 13,75%, dólar mais forte.
+- Brazil Buy List (2027): CPLE3 (substituiu AXIA3), SBSP3, CPFE3, MULT3, PETR4, EMBJ3, WEGE3, RDOR3, XPBR31 e CURY3 — foco em energia/saneamento, saúde, exportadoras e shoppings.
+- Tese por ativo: PRIO3 (Wahoo/Peregrino, dividendos já no 4T26); RDOR3 (saúde defensiva, integração SulAmérica); Copel (leilão de reserva de capacidade de até 9 GW); XPBR31 (DY estimado de 8%-9% em 2027).
+- Desempenho reportado: Top 5 +9% em nov vs. Ibovespa +6,2%; Dividendos +7,7% em nov.
+- Fontes/data: https://www.estadao.com.br/einvestidor/onde-investir/carteira-de-dezembro-itau-bba-troca-petrobras-por-rival-que-pode-estrear-nos-dividendos-em-2026/ (01/12/2026); https://valor.globo.com/financas/noticia/2026/11/19/ita-bba-rebaixa-aes-brasileiras-e-projeta-ibovespa-a-195-mil-pontos-em-2027.ghtml (19/11/2026); https://www.estadao.com.br/einvestidor/cenarios-e-mercado/itau-bba-projeta-que-bolsa-valorize-14-ate-o-final-de-2027-mas-mantem-cautela/ (19/11/2026).
 
 3. Bradesco BBI / Ágora Investimentos
-- Atualização recente: Ágora Top 10 e Dividendos para dezembro/2026 (fim nov/início dez); BBI com relatórios/visões dez (PRIO, bancos, "melhores ideias 2027"). Cobertura: VEJA 01/12/2026; Money Times 30/11/2026; ADVFN 04/12/2026; InfoMoney 01/12/2026.
-- Ágora Top 10 (dez/2026, 10% cada): AXIA3, BPAC11, CSMG3, CXSE3, ISAE4, PETR4, SBSP3, VALE3, VBBR3, VIVT3. Mudança: saiu B3SA3, entrou BPAC11.
-- Ágora Dividendos (dez/2026, 20% cada): CSMG3, CXSE3, ISAE4, ITUB4, VIVT3. Sem troca no mês; DY médio estimado ~8,6% (Ágora/VEJA).
+- Atualização recente: Ágora Top 10 e Dividendos para dezembro/2026 (30/11-01/12); BBI com "melhores ideias 2027" (01/12), upgrade de PRIO (30/11) e revisão de bancos (08/12). Cobertura: VEJA 01/12; Money Times 30/11 e 02/12; ADVFN 04/12; InfoMoney 01/12 e 08/12; AINewz 30/11.
+- Ágora Top 10 (dez/2026, 10% cada): AXIA3, BPAC11, CSMG3, CXSE3, ISAE4, PETR4, SBSP3, VALE3, VBBR3, VIVT3. Mudança: saiu B3SA3, entrou BPAC11. Detalhe: CXSE3, ISAE4 e VIVT3 têm recomendação individual neutra; as outras sete, compra.
+- Ágora Dividendos (dez/2026, 20% cada): CSMG3, CXSE3, ISAE4, ITUB4, VIVT3. Sem troca no mês; DY médio estimado ~8,6%.
 - Ágora Arrojada (ADVFN 04/12): SBSP3, EMBJ3, UGPA3, RDOR3, GGBR4 (20% cada).
-- Bradesco BBI (visões/relatórios recentes): Brasil overweight no fim de nov ("choque de credibilidade/Trabuco") e "melhores ideias 2027" (01/12). Large caps citadas: ITUB4, VBBR3, SUZB3, SBSP3, EMBJ3, WEGE3, JBS/JBSS32, SMFT3, TOTS3, RADL3, YDUQ3, ALOS3. Mid caps: OPCT3, ORVR3, INTB3, TTEN3, QUAL3, VTRU, DIRR3 (InfoMoney/SpaceMoney 01/12). PRIO3 elevada a compra/outperform (30/11). Bancos: ITUB4 preferido; cautela com BBAS3 (corte forte de lucro 2027) e ajuste em SANB11 (cobertura mercado). Não há Top 10 mensal BBI no mesmo formato das corretoras.
-- Fontes/data: https://veja.abril.com.br/coluna/macro-intelligence/onde-investir-em-dezembro-agora-seleciona-10-acoes-e-outras-5-com-foco-em-dividendos/ (01/12/2026); https://www.moneytimes.com.br/agora-escolhe-petrobras-petr4-vale-vale3-e-mais-8-acoes-para-dezembro-veja-carteira-recomendada/ (30/11/2026); https://www.infomoney.com.br/mercados/de-itau-a-weg-as-acoes-favoritas-do-bradesco-bbi-para-o-primeiro-semestre-de-2027/ (01/12/2026); https://br.advfn.com/jornal/2026/12/carteiras-recomendadas-de-acoes-para-dezembro-2026-e-ranking (04/12/2026); https://conteudo.agorainvestimentos.com.br/carteiras-recomendadas.
+- Bradesco BBI - "melhores ideias 2027" (01/12): overweight para Brasil e Chile; vê ~20% de valorização para as bolsas da região e "choque de credibilidade" com o novo ministro da Fazenda. Large caps: ITUB4, VBBR3, SUZB3, SBSP3, EMBJ3, WEGE3, JBS/JBSS32, SMFT3, TOTS3, RADL3, YDUQ3, ALOS3. Mid caps: OPCT3, ORVR3, INTB3, TTEN3, QUAL3, VTRU3, DIRR3. ITUB4 é o banco defensivo preferido (ROE 23%, 8,2x lucro, dividendos extraordinários); EMBJ3 é a aposta industrial; SUZB3, a exportadora; JBS, a de alimentos.
+- BBI - PRIO3 (30/11): elevou de neutra para compra, preço-alvo R$ 69 (fim de 2027), retorno total ~22% e DY ~17%; produção média de 208 mil bpd em 2027 (+18%). Substituiu PETR4 na lista de preferências (a estatal segue com recomendação de compra).
+- BBI - bancos (08/12): visão conservadora para o crédito em 2027; cortou lucro 2027 do ITUB4 em 3% (para R$ 52,1 bi), mas manteve outperform e TP R$ 45 (~13% de potencial), com DY ~9%. BBAS3: corte de 65% no lucro 2027 (para R$ 9,1 bi), ROE projetado de 4,8%, payout zero em 2027, TP reduzido de R$ 20 para R$ 16, recomendação neutra. SANB11: corte de 9% no lucro 2027 (R$ 13,2 bi), neutro, TP de R$ 27 para R$ 25. ITSA4: outperform, TP R$ 15,50.
+- Fontes/data: https://veja.abril.com.br/coluna/macro-intelligence/onde-investir-em-dezembro-agora-seleciona-10-acoes-e-outras-5-com-foco-em-dividendos/ (01/12/2026); https://www.infomoney.com.br/mercados/de-itau-a-weg-as-acoes-favoritas-do-bradesco-bbi-para-o-primeiro-semestre-de-2027/ (01/12/2026); https://ainewz.com.br/news/bradesco-bbi-eleva-recomendacao-da-prio-e-agora-atualiza-carteira-recomendada-dd17c61e87672b5bd48395220a516db7 (30/11/2026); https://www.infomoney.com.br/mercados/bradesco-bbi-corta-projecoes-para-bancoes-e-mantem-itau-como-favorito-para-2027/ (08/12/2026).
 
 4. XP Investimentos
-- Atualização recente: carteiras dezembro/2026 (Top Ações, Dividendos/Top Dividendos Plus, Top Small Caps). Cobertura: Melhor Investimento 04/12/2026; TradeNews 03/12/2026; Valor Investe 09/12/2026; Reuters/UOL 08/12/2026.
-- Top Ações (dez/2026, 16 nomes): EMBJ3 10%, SBSP3 10%, AXIA3 7,5%, ITUB4 7,5%, JBSS32 7,5%, RDOR3 7,5%, CXSE3 5%, CURY3 5%, ENEV3 5%, GGBR4 5%, IGTI11 5%, MOTV3 5%, PETR4 5%, PRIO3 5%, TOTS3 5%, WEGE3 5%. Mudanças: entrou MOTV3 e ENEV3; reduziu PETR4 (10%->5%); saiu VALE3.
-- Top Dividendos (dez/2026): ajustes reportados (aumentou VIVT3 e B3SA3; reduziu PETR4 e ALOS3) — XP/Valor Investe/TradeNews. Reuters/UOL 08/12 cita seleção com PETR4, PRIO3, VALE3, VIVT3, ALOS3, CSMG3, AXIA3, CPLE3, ITUB4, B3SA3, CXSE3 (fala/reportagem; pode variar por versão da carteira). ADVFN 04/12 mostra recorte CPLE3, VBBR3, ITUB4, VIVA3, POMO4. Observação: XP tem múltiplas carteiras de dividendos; usar como visão direcional.
+- Atualização recente: carteiras dezembro/2026 (Top Ações, Top Dividendos, Top Small Caps) e "Onde Investir 2027" (08/12); revisão de utilities (09/12) e de varejo (11/12). Cobertura: Valor Investe 09/12; Estadão 08/12 e 11/12; InfoMoney 09/12 e 11/12; VEJA 09/12; Reuters/UOL 08/12.
+- Top Ações (dez/2026, 16 nomes): EMBJ3 10%, SBSP3 10%, AXIA3 7,5%, ITUB4 7,5%, JBSS32 7,5%, RDOR3 7,5%, CXSE3 5%, CURY3 5%, ENEV3 5%, GGBR4 5%, IGTI11 5%, MOTV3 5%, PETR4 5%, PRIO3 5%, TOTS3 5%, WEGE3 5%. Mudanças: entraram MOTV3 e ENEV3; PETR4 caiu de 10% para 5%; saiu VALE3.
+- Top Dividendos (dez/2026): ajustes reportados (aumentou VIVT3 e B3SA3; reduziu PETR4 e ALOS3). Reuters/UOL 08/12 cita seleção com PETR4, PRIO3, VALE3, VIVT3, ALOS3, CSMG3, AXIA3, CPLE3, ITUB4, B3SA3, CXSE3; ADVFN 04/12 mostra recorte CPLE3, VBBR3, ITUB4, VIVA3, POMO4. Observação: XP mantém múltiplas versões; usar como visão direcional.
 - Small Caps (dez/2026): aumentou TUPY3, BMOB3, ORVR3; reduziu SLCE3; removeu BRBI11.
-- Visão: 2026 desafiador, mas juros podem cair com melhora fiscal; prefere qualidade, balanço sólido, dividendos e aumento gradual de domésticos; Ibovespa pode buscar patamares maiores em 2027 em cenário-base (Valor Investe 09/12). Ferreira (08/12): manter investido, foco em baixa dívida/previsibilidade/proteção à inflação.
-- Fontes/data: https://conteudos.xpi.com.br/acoes/carteiras/top-acoes-xp-dezembro-2026 (01/12/2026); https://conteudos.xpi.com.br/acoes/carteiras/top-dividendos-xp-dezembro-2026 (01/12/2026); https://conteudos.xpi.com.br/acoes/carteiras/top-small-caps-xp-dezembro-2026 (01/12/2026); https://economia.uol.com.br/noticias/reuters/2026/12/08/xp-ve-cenario-desafiador-em-2027-para-ibovespa-com-risco-de-revisao-de-lucros-de-ate-15.htm (08/12/2026); https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/09/estrangeiros-so-tiram-dinheiro-da-bolsa-em-dezembro-mas-xp-ve-ibovespa-a-205-mil-pontos.ghtml (09/12/2026).
+- Visão macro (Onde Investir 2027, 08/12): neutra para a Bolsa; Ibovespa a 205 mil no fim de 2027 no cenário-base (otimista 240 mil; pessimista 152 mil), com juro real de 7,4% e P/L 9,5x. Corte da projeção de PIB 2027 para 0,3% e risco de revisão para baixo de 13%-15% nos lucros. Ferreira (08/12): "quem esperar o cenário melhorar vai comprar no preço errado"; foco em previsibilidade, baixa dívida e dividendos.
+- Utilities (09/12): elevou ISAE4 de neutra para compra (TP R$ 31,20; DY ~7,6% em 2027) e CPFE3 de venda para neutra (TP R$ 44,30). Lista preferida do setor: SBSP3, ENEV3, EQTL3, PASS3, ISAE4, ORVR3. AXIA3, Energisa, Copasa e Light saíram da lista de preferidas (sem implicar necessariamente mudança de rating).
+- Varejo (11/12): reiterou compra para LREN3 (TP R$ 15), CEAB3 (TP R$ 13) e RIAA3 (TP R$ 9,50), apesar de cortes de 7%-14% no lucro 2027; vê desconto excessivo, mas cautela com consumo e escala 6x1.
+- Fontes/data: https://conteudos.xpi.com.br/acoes/carteiras/top-acoes-xp-dezembro-2026 (01/12/2026); https://www.estadao.com.br/einvestidor/onde-investir/xp-projeta-ibovespa-aos-205-mil-pontos-em-2027-mas-mantem-cautela-com-a-bolsa/ (08/12/2026); https://veja.abril.com.br/coluna/macro-intelligence/xp-reve-estrategia-para-o-setor-de-energia-e-saneamento-veja-as-acoes-preferidas/ (09/12/2026); https://www.infomoney.com.br/mercados/xp-ve-desconto-excessivo-em-renner-ca-e-riachuelo-e-reitera-compra-para-acoes/ (11/12/2026); https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/09/estrangeiros-so-tiram-dinheiro-da-bolsa-em-dezembro-mas-xp-ve-ibovespa-a-205-mil-pontos.ghtml (09/12/2026).
 
 5. Safra
-- Atualização recente: Top 10 Ações e Dividendos dezembro/2026. Cobertura: O Especialista 01/12/2026; Money Times 03/12/2026; Boletim Nacional 03/12/2026.
-- Top 10 Ações (dez/2026): ITSA4 15%, IGTI11 12%, VALE3 10%, PETR4 10%, SAUD3 10%, ALUP11 10%, EQTL3 10%, WEGE3 8%, RENT3 8%, PSSA3 7%. Mudanças: entraram RENT3, ALUP11, SAUD3, PSSA3; saíram TIMS3, ENEV3, SUZB3, CXSE3. Reduziu exposição dolarizada (WEGE3 menor) e elevou beta para 1,00.
-- Dividendos (dez/2026, 10% cada): TIMS3, PETR4, SAUD3, PSSA3, ITSA4, ALOS3, VALE3, ALUP11, CPFE3, CPLE3. Entraram ALUP11 e PSSA3; saíram TAEE11 e CXSE3. DY estimado ~8,7%.
-- Visão: efeito Trabuco reprecificou ativos locais; carteira busca capturar melhora de percepção fiscal/doméstica sem abandonar geradoras de caixa/dividendos.
-- Fontes/data: https://oespecialista.safra.com.br/efeito-trabuco-carteira-safra-acoes-dezembro-2026/ (01/12/2026); https://www.moneytimes.com.br/adeus-taesa-taee11-e-caixa-seguridade-cxse3-safra-tira-dupla-da-carteira-de-dividendos-veja-quais-entraram-rnda/ (03/12/2026); https://www.safra.com.br/investimentos/renda-variavel/carteiras-recomendadas.htm.
+- Atualização recente: Top 10 Ações e Dividendos dezembro/2026 (01/12); revisão do setor elétrico para 2027 (04/12). Cobertura: O Especialista 01/12; Money Times 03/12; Exame 04/12; UOL 10/12.
+- Top 10 Ações (dez/2026): ITSA4 15%, IGTI11 12%, VALE3 10%, PETR4 10%, SAUD3 10%, ALUP11 10%, EQTL3 10%, WEGE3 8%, RENT3 8%, PSSA3 7%. Mudanças: entraram RENT3, ALUP11, SAUD3 e PSSA3; saíram TIMS3, ENEV3, SUZB3 e CXSE3. Reduziu WEGE3 e elevou o beta para 1,00.
+- Dividendos (dez/2026, 10% cada): TIMS3, PETR4, SAUD3, PSSA3, ITSA4, ALOS3, VALE3, ALUP11, CPFE3, CPLE3. Entraram ALUP11 e PSSA3; saíram TAEE11 e CXSE3. DY estimado ~8,7%. Alupar é a principal aposta em transmissão (expansão LatAm e receita dolarizada que pode ir de ~5% para ~20% até 2029-2030); Porto entrou por múltiplos atrativos e menor exposição ao crédito.
+- Setor elétrico (04/12): cortou ~20% das estimativas de lucro de utilities para 2027 e reduziu a projeção de dividend yield médio de 5% para 4%; rebaixou TAEE11 e SAPR11 de neutra para underperform; mantém SBSP3 e ALUP11 como preferidas.
+- Visão: o efeito Trabuco reprecificou os ativos locais; carteira busca capturar melhora de percepção fiscal/doméstica sem abandonar geradoras de caixa/dividendos.
+- Fontes/data: https://oespecialista.safra.com.br/efeito-trabuco-carteira-safra-acoes-dezembro-2026/ (01/12/2026); https://oespecialista.safra.com.br/safra-carteira-dividendos-dezembro-2026/ (01/12/2026); https://exame.com/invest/mercados/eletricas-vao-lucrar-menos-em-2027-qual-o-plano-b-de-quem-vive-de-dividendos/ (04/12/2026); https://www.moneytimes.com.br/adeus-taesa-taee11-e-caixa-seguridade-cxse3-safra-tira-dupla-da-carteira-de-dividendos-veja-quais-entraram-rnda/ (03/12/2026).
 
 6. BB Investimentos
-- Atualização recente: carteiras dezembro/2026 (Fundamentalista e 5+). Cobertura: Investalk BB 01/12/2026; Estadão 02/12/2026; ADVFN 04/12/2026.
-- Carteira 5+ (dez/2026, 20% cada): CURY3, EMBJ3, ITUB4, PETR4, VBBR3. Entraram CURY3 e EMBJ3; saíram CXSE3 e VALE3.
-- Carteira Fundamentalista (dez/2026): BPAC11, AXIA3, GGBR4, EMBJ3, ITUB4, PETR4, CURY3, WEGE3, VALE3, VBBR3 (composição reportada por ADVFN/Estadão; pesos conforme metodologia da casa).
-- Carteira Dividendos (referência trimestral no período, conforme cobertura): ABEV3, ALOS3, B3SA3, DIRR3, ISAE4, PETR4, SAUD3, TAEE11, TIMS3, UGPA3 (ADVFN 06/12). Observação: BB também mantém portfólio de dividendos no Investalk; composição pode variar por atualização trimestral.
-- Visão: qualidade (ITUB4) + commodities/exportação seletiva (PETR4/VALE3/EMBJ3) + nomes domésticos (CURY3/VBBR3), com disciplina fundamentalista.
-- Fontes/data: https://investalk.bb.com.br/noticias/onde-investir/carteira-5-dezembro-26 (01/12/2026); https://investalk.bb.com.br/noticias/onde-investir/carteira-fundamentalista-dezembro-26 (30/11-01/12/2026); https://investalk.bb.com.br/noticias/onde-investir/carteiras-acoes-dezembro-26 (30/11/2026); https://br.advfn.com/jornal/2026/12/carteiras-de-dividendos-para-o-mes-de-dezembro-de-2026-e-r (06/12/2026).
+- Atualização recente: carteiras dezembro/2026 (5+, Fundamentalista e Dividendos). Cobertura: Estadão 02/12; Money Times 02/12; ADVFN 04/12 e 06/12.
+- Carteira 5+ (dez/2026, 20% cada): CURY3, EMBJ3, ITUB4, PETR4, VBBR3. Entraram CURY3 e EMBJ3; saíram CXSE3 e VALE3. Desempenho 2026 até novembro: -3,97% vs. Ibovespa +10,69%.
+- Carteira Fundamentalista (dez/2026): BPAC11, AXIA3, GGBR4, EMBJ3, ITUB4, PETR4, CURY3, WEGE3, VALE3, VBBR3.
+- Carteira Dividendos (dez/2026 a fev/2027, 10% cada): ABEV3, ALOS3, B3SA3, DIRR3, ISAE4, PETR4, SAUD3, TAEE11, TIMS3, UGPA3. DY médio esperado de 8,3% (PETR4 lidera com 13,6%). Entraram ISAE4, SAUD3, TAEE11 e UGPA3; saíram ABCB4, POMO4, AXIA3 e VBBR3. Em novembro, a carteira subiu 12,92% vs. IDIV +7,28%; no ano, +7,53% vs. IDIV +9,46%.
+- Visão: qualidade (ITUB4) + commodities/exportação seletiva (PETR4/VALE3/EMBJ3) + nomes domésticos (CURY3/VBBR3), com disciplina fundamentalista. Embraer é destacada por entregas, carteira de pedidos e receitas/margens.
+- Fontes/data: https://www.estadao.com.br/einvestidor/onde-investir/itau-petrobras-e-mais-2-acoes-sao-as-preferidas-de-5-casas-veja-as-recomendacoes-para-dezembro/ (02/12/2026); https://www.moneytimes.com.br/dividendos-de-ate-136-bb-troca-quatro-acoes-da-carteira-e-reforca-aposta-em-eletricas-jcav/ (02/12/2026); https://br.advfn.com/jornal/2026/12/carteiras-de-dividendos-para-o-mes-de-dezembro-de-2026-e-r (06/12/2026).
 
 7. Santander Corretora
-- Atualização recente: carteira de dividendos dezembro/2026 (mudança divulgada 02/12/2026); hub de carteiras mensais ativo. Cobertura: Money Times 02/12/2026; Boletim Nacional 02/12/2026.
+- Atualização recente: carteira de dividendos dezembro/2026 (02/12); carteira Ibovespa+ de dezembro (Bloomberg 04/12); relatório de proteínas com upgrade de JBS (11/12). Cobertura: Money Times 02/12 e 11/12; Bloomberg Línea 04/12; InfoMoney 11/12.
 - Dividendos (dez/2026): PETR3 12% (DY proj. 2027 14,94%), BPAC11 11% (3,57%), ITUB4 11% (7,71%), VALE3 11% (6,83%), VIVT3 10% (9,04%), ISAE4 10% (6,76%), ALOS3 9% (11,64%), CPLE3 9% (4,59%), CURY3 9% (11,42%), VBBR3 8% (7,67%). Mudança: saiu AXIA3 e entrou ISAE4.
-- Motivo da troca: visão construtiva de longo prazo para Axia, mas cautela tática por preços spot/hidrologia pressionando contratos e estimativas 2027.
-- Outras carteiras (Ibovespa+, Small Caps, Valor): existem no hub; composição nominal completa varia por PDF mensal. Não extrapolar nomes não confirmados nesta coleta.
-- Fontes/data: https://www.moneytimes.com.br/apesar-de-visao-construtiva-santander-substitui-axia-axia3-por-outra-companhia-do-setor-na-carteira-de-dividendos-mlem (02/12/2026); https://boletimnacional.com.br/2026/12/02/santander-muda-estrategia-na-carteira-de-dividendos-para-dezembro-de-2026/ (02/12/2026); https://investimentos.santander.com.br/corretora/lp-carteiras-recomendadas ; https://investimentos.santander.com.br/materiais/relatorios/Carteira-Dividendos.pdf.
+- Motivo da troca: visão construtiva de longo prazo para Axia, mas cautela tática por preços spot/hidrologia pressionando contratos e estimativas de 2027; ISA tem caixa estável, receita protegida pela inflação e possível gatilho com a Sefaz-SP.
+- Ibovespa+ (dez/2026): BBDC4, EMBJ3, ENEV3, ITUB4, MOTV3, MULT3, PETR3, RDOR3, SBSP3, TIMS3, VALE3 (11 nomes).
+- Proteínas (11/12): elevou JBS (JBSS32) de neutro para outperform, TP passando de US$ 15 para US$ 19,50 (potencial ~49%; ~54% com dividendos); MBRF3 é a principal escolha do setor, TP R$ 26 e retorno total de 54%; Minerva (BEEF3) segue neutra.
+- Fontes/data: https://www.moneytimes.com.br/apesar-de-visao-construtiva-santander-substitui-axia-axia3-por-outra-companhia-do-setor-na-carteira-de-dividendos-mlem/ (02/12/2026); https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/ (11/12/2026); https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos/ (04/12/2026).
 
 8. Genial Investimentos
-- Atualização recente: carteiras dezembro/2026 publicadas 30/11/2026. Cobertura: Genial Analisa; Bloomberg Línea 04/12/2026; Suno 01/12/2026.
-- Ibovespa 10+ (dez/2026): entraram AUAU3, IRBR3, MOTV3, RAIL3, TUPY3, UGPA3; saíram BBSE3, MILS3, SMTO3, GGBR4, TGMA3, PETR4. Mantidas no portfólio reportado: CXSE3, EMBJ3, FLRY3, SUZB3 (Genial/Bloomberg).
-- Top Ações (dez/2026): ITUB4 12%, BPAC11 9%, BBDC3 9%, SBSP3 7%, CSMG3 6%, ISAE4 6%, ALUP11 6%, MBRF3 7%, PRIO3 6%, GGBR4 6%, SUZB3 5%, SMFT3 7%, RADL3 6%, EMBJ3 8%. Entraram BBDC3, SBSP3, GGBR4, RADL3; saíram BBSE3, VALE3, SLCE3, WEGE3, MULT3. Exposição a dólar caiu 44%->32%; financeiro subiu 25%->30%.
-- Visão: "menos dólar, mais doméstico"; Brasil como trade de juros se ajuste fiscal crível; execução/Trabuco ainda é risco.
-- Fontes/data: https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/renda-variavel/carteira-recomendada-de-acoes-dezembro-de-2026 (30/11/2026); https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico (30/11/2026); https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos (04/12/2026).
+- Atualização recente: carteiras dezembro/2026 publicadas 30/11/2026. Cobertura: Genial Analisa; Bloomberg Línea 04/12; Valor Investe 02/12; UOL 10/12.
+- Top Ações (dez/2026, 14 ações): ITUB4 12%, BPAC11 9%, BBDC3 9%, SBSP3 7%, CSMG3 6%, ISAE4 6%, ALUP11 6%, MBRF3 7%, PRIO3 6%, GGBR4 6%, SUZB3 5%, SMFT3 7%, RADL3 6%, EMBJ3 8%. Entraram BBDC3, SBSP3, GGBR4 e RADL3; saíram BBSE3, VALE3, SLCE3, WEGE3 e MULT3. Exposição a dólar caiu de 44% para 32%; financeiro subiu de 25% para 30%. ITUB4 segue como maior posição e top pick entre bancos; BPAC11 sobe por rentabilidade/crescimento.
+- Ibovespa 10+ (dez/2026): AUAU3, CXSE3, EMBJ3, FLRY3, IRBR3, MOTV3, RAIL3, SUZB3, TUPY3, UGPA3. A Bloomberg destaca a entrada de MOTV3 e RAIL3 no lugar de GGBR4 e PETR4 (rotação para concessões/infraestrutura e consumo, com menos dólar).
+- Visão: "menos dólar, mais doméstico"; Brasil como trade de juros caso o ajuste fiscal seja crível; execução/Trabuco ainda é risco.
+- Fontes/data: https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico/ (30/11/2026); https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos/ (04/12/2026).
 
 9. J.P. Morgan
-- Atualização recente: rebaixou Brasil de overweight para neutra no portfólio de mercados emergentes (2027 Year Ahead Outlook, 02/12/2026). Notas/entrevistas até 09-10/12/2026.
-- Recomendação/visão: NEUTRO para Brasil (antes overweight). Motivos: Selic pode ficar em 13,75% até fim de 2027, crescimento mais fraco, inflação persistente, lucros em 1 dígito, P/L abaixo da média; petróleo mais baixo pesa; fluxo global pode favorecer IA em vez de LatAm. Upside exigiria ajuste fiscal crível.
-- América Latina: elevou México para overweight. LatAm pode performar abaixo de emergentes.
-- Brasil (tático/cenários): em relatório de cenário, JPM projeta Ibovespa em ~200-210 mil no fim de 2027 (cenário-base em leituras públicas) apesar de visão cautelosa. Citações defensivas/setoriais variam por relatório; não há carteira mensal pública brasileira comparável às corretoras locais.
-- Fontes/data: https://economia.uol.com.br/noticias/reuters/2026/12/02/jpmorgan-reduz-classificacao-de-acoes-do-brasil-para-neutra-em-portfolio-para-emergentes.htm (02/12/2026); https://www.infomoney.com.br/mercados/jpmorgan-reduz-classificacao-de-acoes-do-brasil-a-neutra-em-portfolio-de-emergentes/ (02/12/2026); https://www.cnnbrasil.com.br/economia/money/macroeconomia/jp-morgan-reduz-classificacao-de-acoes-do-brasil-entre-emergentes (02/12/2026); https://exame.com/invest/mercados/jpmorgan-preve-ibovespa-a-210-mil-pontos-em-2027-apesar-de-macro-desafiador/ (09/12/2026); https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/ (10/12/2026).
+- Atualização recente: rebaixou Brasil de overweight para neutro no portfólio de emergentes (2027 Year Ahead Outlook, 02/12/2026) e publicou o "LatAm Equity Year Ahead: Stocks for 2027" (10/12/2026); reiterou a visão neutra em 11/12.
+- Recomendação/visão macro: NEUTRO para Brasil. Motivos: Selic possivelmente em 13,75% até o fim de 2027, crescimento fraco (PIB +0,6% em 2027, após +1,5% em 2026), inflação persistente (IPCA de 5,2% para 5,5%), lucros em um dígito e P/L abaixo da média; petróleo mais baixo; fluxo global pode favorecer IA em vez de LatAm. Dívida bruta projetada em 84% (2026), 88% (2027) e 92% (2028) do PIB. Upside exigiria ajuste fiscal crível.
+- Ibovespa: 200 mil pontos no fim de 2027 no cenário-base (+18,4% sobre ~168,9 mil); otimista 220 mil; pessimista 150 mil. Primeiro semestre de 2027 tende a ser o mais difícil (juros altos nos EUA, dólar forte).
+- Ações preferidas para 2027: JBS (BDR JBSS32, TP US$ 17), BTG Pactual (BPAC11, TP R$ 65), WEG (WEGE3, TP R$ 66), Cury (CURY3, TP R$ 48), Rumo (RAIL3, TP R$ 21), PRIO (PRIO3, TP R$ 71), Rede D'Or (RDOR3, TP R$ 53), RD Saúde (RADL3, TP R$ 23,50), Sabesp (SBSP3, TP R$ 36), Suzano (SUZB3, TP R$ 66); cita ainda Multiplan (MULT3, R$ 40), SLC Agrícola (SLCE3, R$ 23), Totvs (TOTS3, R$ 53) e Yduqs (YDUQ3, R$ 13).
+- Menos preferidas: Banco do Brasil (BBAS3, underweight, TP R$ 23), BB Seguridade (BBSE3, TP R$ 33), CSN Mineração (CMIN3), Randoncorp (RAPT4), São Martinho (SMTO3, R$ 16), Fleury (FLRY3, R$ 18), M. Dias Branco (MDIA3, R$ 16), Engie Brasil (EGIE3, R$ 32), Pague Menos (PGMN3), PetroReconcavo (RECV3, R$ 12) e Ânima (ANIM3).
+- Observação: não há carteira mensal brasileira pública comparável às corretoras locais; a leitura é de estratégia/ano à frente.
+- Fontes/data: https://economia.uol.com.br/noticias/reuters/2026/12/02/jpmorgan-reduz-classificacao-de-acoes-do-brasil-para-neutra-em-portfolio-para-emergentes.htm (02/12/2026); https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/ (10/12/2026); https://economia.uol.com.br/noticias/redacao/2026/12/11/jpmorgan-ve-2027-dificil-para-bolsa-brasileira-e-cobra-avanco-fiscal.ghtm (11/12/2026); https://exame.com/invest/mercados/jpmorgan-preve-ibovespa-a-210-mil-pontos-em-2027-apesar-de-macro-desafiador/ (09/12/2026).
 
 10. Blue3 Research
-- Atualização recente: Stock Guide público de 05/12/2026 (páginas Blue3). Cobertura ampla da B3 (107/111 citadas na página); não é carteira "Top 10" mensal no mesmo formato das corretoras.
-- Recomendações/visão publicamente visível (recorte): ITUB4 aparece como Compra (nota 7,5) no destaque público. A página informa 20 compras, 86 neutras e 5 vendas no universo, mas a lista nominal completa não foi capturada integralmente nesta coleta pública.
-- Interpretação: viés fundamentalista/valuation (nota, preço-alvo, upside). Útil como filtro de qualidade; não usar como lista tática mensal completa sem abrir o relatório/app.
-- Status: PARCIAL (lista completa nominal não capturada). Não atribuir compra/venda nominal além do destaque público verificado.
-- Fontes/data: https://stockguide-v2.blue3research.com.br/ (acessado 11/12/2026; referência Stock Guide 05/12/2026); https://stockguide.blue3research.com.br/ ; histórico público PDF: https://47364075.fs1.hubspotusercontent-na1.net/hubfs/47364075/Aquisi%C3%A7%C3%A3o%20Blue3/Stock%20Guide.pdf.
+- Atualização recente: Stock Guide público de 05/12/2026 (universo de 111 ações da B3). O acesso completo (lista nominal, nota e preço-alvo de cada papel) é restrito ao app/relatório; a página pública informa apenas a contagem agregada (20 em compra, 86 neutras, 5 em venda).
+- Carteira Perspectiva: carteira de 10 ações brasileiras, revisão mensal, estratégia de médio/longo prazo baseada em análise técnica; composição nominal atual não é pública sem login. Status: PARCIAL.
+- Recorte verificado (relatório detalhado público de 24/10/2026, FORA da janela de 30 dias; pode ter mudado até 05/12): ITUB4 Compra (nota de recomendação 7,0; qualidade 10,0), BPAC11 Compra (7,0), CXSE3 Compra (6,5), PRIO3 Compra (7,0), RDOR3 Compra (7,0), CURY3 Compra, IGTI11 Compra, MULT3 Compra, VIVT3 Compra, RENT3 Compra; EMBJ3 Neutra (nota de recomendação 4,0), SBSP3 Neutra, PETR4 Neutra, VALE3 Neutra, AXIA3 Neutra, ISAE4 Neutra.
+- Interpretação: viés fundamentalista/valuation (nota, preço-alvo, upside) e de qualidade. Útil como filtro; não usar como lista tática mensal completa sem abrir o relatório/app. Ponto de atenção: a Blue3 (24/10) classificava EMBJ3 como neutra, na contramão do forte consenso de compra das demais casas — evidência de que o consenso não é unânime.
+- Status: PARCIAL (lista nominal completa de 05/12 não capturada). Não atribuir compra/venda nominal atual além do que está publicamente verificado.
+- Fontes/data: https://stockguide.blue3research.com.br/ (Stock Guide 05/12/2026; acessado 12/12/2026); https://stockguide-v2.blue3research.com.br/ (05/12/2026); https://47364075.fs1.hubspotusercontent-na1.net/hubfs/47364075/Aquisi%C3%A7%C3%A3o%20Blue3/Stock%20Guide.pdf (relatório detalhado de 24/10/2026); https://acessoapp.blue3research.com.br/ (Carteira Perspectiva).
 
 ========================================
 2) CONSENSOS IDENTIFICADOS (EFETIVOS)
 ========================================
 Critério: >=3 casas independentes com sinal convergente no período.
 
-A. Bancos de alta qualidade (com ressalva fiscal)
-- Consenso: ITUB4 é o nome bancário mais consensual (BTG, XP, BB, Genial, Santander, Ágora dividendos; Blue3 destaca compra no recorte público).
-- Tese: escala, ROE, provisões, previsibilidade.
-- Ressalva: proposta de CSLL maior (20%->25%) pode pressionar lucro/dividendos do setor.
+A. Embraer (EMBJ3) — o nome mais consensual de dezembro
+- Evidência: nº 1 no UOL (8 indicações em 11 casas), nº 1 no Money Times (11 em 15) e nº 1 na Bloomberg Línea (9 em 10). Presente em BTG, Itaú BBA, XP, BB (5+ e Fundamentalista), Genial, Ágora (arrojada), BBI e Santander.
+- Tese: entregas e carteira de pedidos em recorde, execução, receita dolarizada e catalisadores em aviação comercial/defesa/Eve.
+- Contrapontos: Blue3 (24/10) a classificava como neutra e a lista de J.P. Morgan para 2027 não a inclui entre as favoritas — o consenso é amplo, mas não unânime.
 
-B. Saneamento/infra defensiva doméstica
-- Consenso: SBSP3 forte em carteiras gerais (Itaú BBA, XP, Ágora, Genial, BBI ideias). Utilities/transmissão recorrentes: AXIA3, ISAE4, CPLE3, ALUP11, EQTL3, CSMG3.
-- Tese: previsibilidade regulatória/caixa; sensíveis a juros/regulação/hidrologia.
+B. Itaú Unibanco (ITUB4) — banco de qualidade mais recomendado
+- Evidência: aparece em quase todas as carteiras gerais e de dividendos (BTG 15%, XP, BB, Genial 12%, Santander, Ágora Dividendos, BBI, Blue3 no recorte antigo). 8 indicações no InfoMoney, 9 no Money Times e 7 no UOL.
+- Tese: escala, ROE ~22%-23%, provisões e previsibilidade; potencial de capital excedente/dividendos extraordinários.
+- Ressalva: proposta de CSLL maior (20%→25%) e ciclo de crédito mais fraco em 2027 (BBI cortou lucro 2027 em 3%, mas manteve outperform).
 
-C. Exportadora de qualidade (dólar seletivo, não "tudo dólar")
-- Consenso: EMBJ3 muito recorrente (BTG, Itaú BBA, XP, BB, Genial, Ágora arrojada, BBI).
-- Tese: backlog/execução/receita dolarizada.
-- Ressalva: dólar mais baixo reduz vento marginal; ciclo global importa.
+C. Rede D'Or (RDOR3) — consenso em alta
+- Evidência: Itaú BBA Top 5, XP Top Ações, BTG 10SIM, BBI (saúde), Santander Ibovespa+ e J.P. Morgan (favorita, TP R$ 53). 7-8 indicações nos levantamentos de dezembro.
+- Tese: plataforma hospitalar + SulAmérica, perfil defensivo, baixa sensibilidade ao ciclo e crescimento.
 
-D. Utilities/energia com tese de caixa/dividendo
-- Consenso: AXIA3 em carteiras de ações (Ágora, XP, BB); CPLE3/ISAE4 recorrentes em dividendos.
-- Tese: geração de caixa e ativos de qualidade.
-- Ressalva: spot de energia/hidrologia (Santander removeu AXIA3 dos dividendos).
+D. Sabesp (SBSP3) — saneamento/defensivo
+- Evidência: Itaú BBA Top 5, XP (utilities preferidas), Ágora Top 10, Genial Top Ações, BBI, Santander Ibovespa+ e J.P. Morgan (TP R$ 36). 6-8 indicações nos levantamentos.
+- Tese: eficiência operacional, execução de investimentos e remuneração regulatória.
+- Contrapontos: BTG removeu da 10SIM (realocação tática para EQTL3); Blue3 (24/10) neutra; valuation/P/VP alto e payout elevado exigem cautela (ver hoje.txt).
 
-E. Dividendos/cash-return em empresas maduras
-- Consenso: VIVT3, ALOS3, CPLE3, ISAE4, GGBR4, ITUB4 aparecem repetidamente.
+E. Utilities/energia com tese de caixa e dividendo
+- Consenso: AXIA3 (Ágora, XP Top Ações, BB Fundamentalista), ISAE4 (Ágora, Genial, BB Dividendos, Santander Dividendos), CPLE3 (Itaú Dividendos, Safra Dividendos, Santander Dividendos), ALUP11 (Safra Top 10/Dividendos, Genial), EQTL3 (BTG, Safra, XP).
+- Tese: geração de caixa, receita regulada/indexada e ativos de qualidade.
+- Ressalvas: spot de energia e hidrologia favorável pressionam preços (Santander tirou AXIA3 dos dividendos; XP tirou AXIA3 da lista de preferidas de utilities; Safra cortou ~20% do lucro do setor para 2027 e rebaixou TAEE11/SAPR11).
+
+F. Dividendos/cash-return em empresas maduras
+- Consenso: ALOS3, VIVT3, CPLE3, ISAE4, ITUB4, PETR4/PETR3 e TIMS3 aparecem repetidamente nas carteiras de dividendos.
 - Tese: previsibilidade de caixa/proventos.
-- Ressalva: dividend yield não elimina risco de ciclo, regulação ou balanço.
+- Ressalva: dividend yield alto não garante sustentabilidade; payout acima de 100% (SBSP3, VIVT3, ALOS3, CPLE3) pede checagem de caixa e capex.
 
-F. Postura tática de dezembro
-- Consenso: pós-Trabuco, aumento cauteloso de risco doméstico e redução parcial de exposição cambial (BTG, XP, Safra, Genial); foco em qualidade.
+G. Proteínas/exportação de alimentos ganhando espaço (novo)
+- Consenso emergente: JBS (JBSS32) citada por BBI, J.P. Morgan (top pick) e Santander (upgrade para outperform em 11/12); MBRF3 é favorita do Santander e aparece na Genial Top Ações.
+- Tese: recuperação das margens de carne bovina nos EUA, normalização do ciclo pecuário e desalavancagem.
+
+H. Postura tática de dezembro
+- Consenso: pós-Trabuco, aumento cauteloso de risco doméstico e redução parcial da exposição cambial (BTG 35%→20%; Genial 44%→32%; Safra reduziu WEGE3), com foco em qualidade, previsibilidade e dividendos.
 
 ========================================
 3) DIVERGÊNCIAS IDENTIFICADAS
 ========================================
-- Petrobras (PETR4/PETR3): dividida. Permanece em Ágora Top 10, BB 5+/Fundamentalista, XP (reduzida), Santander Dividendos (PETR3), Safra. Saiu/reduziu em BTG 10SIM, Itaú Top 5/Dividendos, Genial Ibovespa 10+. Motivo: balanço/dividendo vs risco político/commodity.
-- Vale (VALE3): mista. Mantida em Ágora/BB/Safra/Santander; removida/reduzida em XP, Genial Top Ações e BTG dividendos. Motivo: minério/China vs valuation/dividendo.
-- Bancos além de Itaú: BBDC3 voltou na Genial Top Ações; BPAC11 forte em dividendos/carteiras (Ágora/BB/Genial/Santander). BBAS3 com cautela (BBI cortou lucro 2027). Risco setorial comum: CSLL.
-- AXIA3: compra em carteiras de ações, mas Santander removeu de dividendos por preço spot de energia.
-- SBSP3: ampla preferência, mas BTG removeu da 10SIM de dezembro (realocação tática).
-- Small caps/cíclicas domésticas: Genial aumentou beta doméstico (AUAU3, TUPY3, SMFT3, RADL3); outras casas mais seletivas.
-- Visão macro: J.P. Morgan neutro para Brasil (02/12) vs tom seletivamente construtivo de casas locais pós-Trabuco.
+- Banco do Brasil (BBAS3): forte divergência negativa. J.P. Morgan recomenda underweight (TP R$ 23); Bradesco BBI manteve neutro, mas cortou o lucro 2027 em 65% (R$ 9,1 bi), com ROE de 4,8% e payout zero em 2027 (TP R$ 16). Ainda assim, BBAS3 aparecia em carteiras de dividendos de algumas casas no passado — hoje é o nome mais evitado entre os grandes bancos.
+- Embraer (EMBJ3): compra ampla (BTG, Itaú BBA, XP, BB, Genial, Ágora, BBI, Santander) vs. Blue3 (24/10) neutra e ausência na lista de favoritas do J.P. Morgan. A tese é consensual, mas não unânime.
+- Petrobras (PETR4/PETR3): dividida. Permanece em Ágora Top 10, BB 5+/Fundamentalista, Safra Top 10/Dividendos e Santander Dividendos (PETR3), mas saiu/reduziu em BTG 10SIM, Itaú Top 5/Dividendos, XP (10%→5%), Genial Ibovespa 10+ e BBI (preferência migrou para PRIO). J.P. Morgan não a inclui entre as favoritas. Motivo: balanço/dividendo vs. risco político/commodity e petróleo mais baixo.
+- Vale (VALE3): mista. Mantida em Ágora/BB/Safra/Santander; removida de XP e Genial Top Ações; reduzida na carteira de dividendos do BTG; fora da lista de favoritas do J.P. Morgan. Motivo: minério/China e valuation vs. dividendos.
+- Bancos — qual é o "top": BBI e Genial preferem ITUB4; J.P. Morgan prefere BPAC11 (TP R$ 65); Ágora escolheu BPAC11; BTG deu 15% ao ITUB4. O setor é consenso, mas o nome líder diverge.
+- Axia (AXIA3): compra em carteiras de ações (Ágora, XP Top Ações, BB Fundamentalista), mas Santander a retirou dos dividendos por preço spot/hidrologia e a XP a retirou da lista de preferidas de utilities (rating não necessariamente alterado).
+- Utilities/dividendos: Safra cortou o setor e rebaixou TAEE11/SAPR11 para underperform, enquanto BB e Santander ainda mantêm TAEE11 em carteiras de dividendos — divergência sobre sustentabilidade dos proventos.
+- Small caps/cíclicas domésticas: Genial aumentou beta doméstico (BBDC3, SBSP3, GGBR4, RADL3; AUAU3/TUPY3 no Ibovespa 10+); outras casas seguem mais seletivas.
+- Visão macro: J.P. Morgan (neutro, 200 mil), Itaú BBA (neutro, 195 mil) e XP (neutro, 205 mil) vs. Bradesco BBI (overweight Brasil/Chile, ~20% de potencial e "choque de credibilidade"). O consenso é de cautela, mas o BBI é o mais construtivo.
 
 ========================================
 4) ATIVOS E SETORES MAIS MENCIONADOS
 ========================================
-Ações mais recorrentes (carteiras gerais + dividendos; contagem qualitativa multi-fonte, sem somar rankings):
-- ITUB4: muito alta recorrência (top consenso).
+Ações mais recorrentes (contagem qualitativa multi-fonte, sem somar rankings):
+- EMBJ3: muito alta (nº 1 nos três principais levantamentos).
+- ITUB4: muito alta (presente em quase todas as carteiras; top pick bancário de BBI/Genial).
+- RDOR3: muito alta e crescendo.
 - SBSP3: muito alta.
-- EMBJ3: muito alta.
+- EQTL3: alta.
 - PETR4/PETR3: alta, porém polarizada.
-- AXIA3: alta.
-- GGBR4: alta.
-- CPLE3: alta.
-- VIVT3: alta.
-- ALOS3: alta.
-- ISAE4: média-alta.
-- RDOR3, VBBR3, CXSE3, EQTL3, PRIO3, WEGE3, VALE3, BPAC11: média.
+- BPAC11: alta (favorita do J.P. Morgan no financeiro; Ágora, Genial, BB, Santander, BBI).
+- ENEV3, MOTV3, PRIO3: alta/média-alta (ganho de espaço pós-Trabuco).
+- VALE3: média-alta, polarizada.
+- CPLE3, ISAE4, ALOS3, VIVT3: média-alta (dividendos/utilities).
+- JBS/JBSS32, MBRF3: média-alta e em alta (proteínas).
+- GGBR4, WEGE3, CURY3, MULT3, SUZB3, AXIA3, BBDC3: média.
 
 Setores mais mencionados:
-- Bancos/financeiros: ITUB4, BPAC11, BBDC3, BBAS3 (cautela), XPBR31.
-- Utilities/energia: AXIA3, CPLE3, ISAE4, ALUP11, EQTL3, ENEV3, CSMG3, TAEE11.
-- Saneamento: SBSP3, SAPR11/3, CSMG3.
-- Petróleo/gás/commodities: PETR4/PETR3, PRIO3, VALE3, GGBR4.
-- Saúde: RDOR3, FLRY3, RADL3, SAUD3.
-- Consumo/doméstico sensível a juros: CURY3, CYRE3, RENT3, SMFT3, LREN/MULTI (conforme casa).
-- Industrial/exportadora/defesa: EMBJ3, WEGE3.
+- Bancos/financeiros: ITUB4, BPAC11, BBDC3, BBAS3 (cautela), SANB11 (neutro), XPBR31.
+- Utilities/energia: AXIA3, CPLE3, ISAE4, ALUP11, EQTL3, ENEV3, CSMG3, CPFE3, TAEE11.
+- Saneamento: SBSP3, CSMG3, SAPR11/3.
+- Petróleo/gás/commodities: PETR4/PETR3, PRIO3, VALE3, GGBR4, SUZB3.
+- Saúde: RDOR3, RADL3, FLRY3, SAUD3.
+- Consumo/doméstico sensível a juros: CURY3, SMFT3, MULT3, LREN3/CEAB3/RIAA3 (XP), ALOS3.
+- Industrial/exportadora/defesa: EMBJ3, WEGE3, JBS.
+- Proteínas/agro: JBS, MBRF3, BEEF3, SLCE3.
 
 ========================================
 5) FONTES E DATAS
 ========================================
-Fontes institucionais/relatórios (verificadas em 11/12/2026):
+Fontes institucionais/relatórios:
 - BTG 10SIM (01/12/2026): https://content.btgpactual.com/research/files/file/2026-12-01T082614.182_BTG%2010SIM%20DEZ26.pdf
 - BTG Dividendos (dez/2026): https://content.btgpactual.com/research/home/carteira-recomendada/6b0eb005aafdf7145891b383/Dividendos-Dezembro-26
 - Itaú Top 5 (dez/2026): https://www.itau.com.br/investimentos/carteiras-recomendadas/carteira-top-5-dezembro-2026
-- Itaú Dividendos (03/12/2026): https://www.itau.com.br/investimentos/carteiras-recomendadas/carteira-dividendos-dezembro-2026/
-- Ágora carteiras: https://conteudo.agorainvestimentos.com.br/carteiras-recomendadas
+- Itaú Dividendos (dez/2026): https://www.itau.com.br/investimentos/carteiras-recomendadas/carteira-dividendos-dezembro-2026/
+- Itaú BBA Onde Investir 2027 (19/11/2026): https://valor.globo.com/financas/noticia/2026/11/19/ita-bba-rebaixa-aes-brasileiras-e-projeta-ibovespa-a-195-mil-pontos-em-2027.ghtml
+- Ágora carteiras (30/11-01/12/2026): https://conteudo.agorainvestimentos.com.br/carteiras-recomendadas
+- Bradesco BBI "melhores ideias 2027" (01/12/2026): https://www.infomoney.com.br/mercados/de-itau-a-weg-as-acoes-favoritas-do-bradesco-bbi-para-o-primeiro-semestre-de-2027/
+- Bradesco BBI / PRIO (30/11/2026): https://ainewz.com.br/news/bradesco-bbi-eleva-recomendacao-da-prio-e-agora-atualiza-carteira-recomendada-dd17c61e87672b5bd48395220a516db7
+- Bradesco BBI / bancos (08/12/2026): https://www.infomoney.com.br/mercados/bradesco-bbi-corta-projecoes-para-bancoes-e-mantem-itau-como-favorito-para-2027/
 - XP Top Ações (01/12/2026): https://conteudos.xpi.com.br/acoes/carteiras/top-acoes-xp-dezembro-2026
 - XP Top Dividendos (01/12/2026): https://conteudos.xpi.com.br/acoes/carteiras/top-dividendos-xp-dezembro-2026
-- XP Top Small Caps (01/12/2026): https://conteudos.xpi.com.br/acoes/carteiras/top-small-caps-xp-dezembro-2026
-- Safra carteiras: https://www.safra.com.br/investimentos/renda-variavel/carteiras-recomendadas.htm
-- Safra Top 10 (01/12/2026): https://oespecialista.safra.com.br/efeito-trabuco-carteira-safra-acoes-dezembro-2026/
-- BB 5+ (01/12/2026): https://investalk.bb.com.br/noticias/onde-investir/carteira-5-dezembro-26
-- BB Fundamentalista (30/11-01/12/2026): https://investalk.bb.com.br/noticias/onde-investir/carteira-fundamentalista-dezembro-26
-- Santander carteiras: https://investimentos.santander.com.br/corretora/lp-carteiras-recomendadas
-- Santander Dividendos PDF: https://investimentos.santander.com.br/materiais/relatorios/Carteira-Dividendos.pdf
-- Genial carteiras ações (30/11/2026): https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/renda-variavel/carteira-recomendada-de-acoes-dezembro-de-2026
-- Genial Top Ações (30/11/2026): https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico
-- Blue3 Stock Guide (05/12/2026, recorte público): https://stockguide-v2.blue3research.com.br/ ; https://stockguide.blue3research.com.br/
+- XP Onde Investir 2027 (08/12/2026): https://www.estadao.com.br/einvestidor/onde-investir/xp-projeta-ibovespa-aos-205-mil-pontos-em-2027-mas-mantem-cautela-com-a-bolsa/
+- XP utilities (09/12/2026): https://veja.abril.com.br/coluna/macro-intelligence/xp-reve-estrategia-para-o-setor-de-energia-e-saneamento-veja-as-acoes-preferidas/
+- XP varejo (11/12/2026): https://www.infomoney.com.br/mercados/xp-ve-desconto-excessivo-em-renner-ca-e-riachuelo-e-reitera-compra-para-acoes/
+- Safra Top 10 Ações (01/12/2026): https://oespecialista.safra.com.br/efeito-trabuco-carteira-safra-acoes-dezembro-2026/
+- Safra Dividendos (01/12/2026): https://oespecialista.safra.com.br/safra-carteira-dividendos-dezembro-2026/
+- Safra utilities 2027 (04/12/2026): https://exame.com/invest/mercados/eletricas-vao-lucrar-menos-em-2027-qual-o-plano-b-de-quem-vive-de-dividendos/
+- BB 5+ / Fundamentalista (30/11-02/12/2026): https://www.estadao.com.br/einvestidor/onde-investir/itau-petrobras-e-mais-2-acoes-sao-as-preferidas-de-5-casas-veja-as-recomendacoes-para-dezembro/
+- BB Dividendos (02/12/2026): https://www.moneytimes.com.br/dividendos-de-ate-136-bb-troca-quatro-acoes-da-carteira-e-reforca-aposta-em-eletricas-jcav/
+- Santander Dividendos (02/12/2026): https://www.moneytimes.com.br/apesar-de-visao-construtiva-santander-substitui-axia-axia3-por-outra-companhia-do-setor-na-carteira-de-dividendos-mlem/
+- Santander proteínas (11/12/2026): https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/
+- Genial Top Ações (30/11/2026): https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/top-acoes-genial/Carteira-Top-Acoes--Dezembro-2026-Menos-dolar-mais-domestico/
+- J.P. Morgan 2027 (02/12/2026): https://economia.uol.com.br/noticias/reuters/2026/12/02/jpmorgan-reduz-classificacao-de-acoes-do-brasil-para-neutra-em-portfolio-para-emergentes.htm
+- J.P. Morgan Stocks for 2027 (10/12/2026): https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/
+- J.P. Morgan reiteração (11/12/2026): https://economia.uol.com.br/noticias/redacao/2026/12/11/jpmorgan-ve-2027-dificil-para-bolsa-brasileira-e-cobra-avanco-fiscal.ghtm
+- Blue3 Stock Guide (05/12/2026): https://stockguide.blue3research.com.br/ ; https://stockguide-v2.blue3research.com.br/
+- Blue3 relatório detalhado (24/10/2026, fora da janela): https://47364075.fs1.hubspotusercontent-na1.net/hubfs/47364075/Aquisi%C3%A7%C3%A3o%20Blue3/Stock%20Guide.pdf
 
-Cobertura jornalística (datas de publicação):
-- Bloomberg Línea (04/12/2026): https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos
-- InfoMoney (02/12/2026): https://www.infomoney.com.br/onde-investir/as-5-acoes-mais-recomendadas-apos-o-beneficio-da-duvida-dado-a-trabuco-na-fazenda
-- InfoMoney/Reuters JPM (02/12/2026): https://www.infomoney.com.br/mercados/jpmorgan-reduz-classificacao-de-acoes-do-brasil-a-neutra-em-portfolio-de-emergentes/
-- CNN Brasil (02/12/2026): https://www.cnnbrasil.com.br/economia/money/macroeconomia/jp-morgan-reduz-classificacao-de-acoes-do-brasil-entre-emergentes
-- Reuters/UOL JPM (02/12/2026): https://economia.uol.com.br/noticias/reuters/2026/12/02/jpmorgan-reduz-classificacao-de-acoes-do-brasil-para-neutra-em-portfolio-para-emergentes.htm
-- Estadão BTG (01/12/2026): https://www.estadao.com.br/einvestidor/onde-investir/btg-supera-ibovespa-tira-petrobras-da-carteira-e-aumenta-risco-veja-as-novas-apostas-para-dezembro/
-- Estadão Itaú BBA (01/12/2026): https://www.estadao.com.br/einvestidor/onde-investir/carteira-de-dezembro-itau-bba-troca-petrobras-por-rival-que-pode-estrear-nos-dividendos-em-2026
-- Estadão 5 casas (02/12/2026): https://estadao.com.br/einvestidor/onde-investir/itau-petrobras-e-mais-2-acoes-sao-as-preferidas-de-5-casas-veja-as-recomendacoes-para-dezembro
-- Exame Trabuco/carteiras (02/12/2026): https://exame.com/invest/mercados/com-trabuco-bancos-voltam-a-por-risco-nas-carteiras-de-acoes-para-dezembro
-- Exame/JPM Ibovespa (09/12/2026): https://exame.com/invest/mercados/jpmorgan-preve-ibovespa-a-210-mil-pontos-em-2027-apesar-de-macro-desafiador/
-- Money Times Santander dividendos (02/12/2026): https://www.moneytimes.com.br/apesar-de-visao-construtiva-santander-substitui-axia-axia3-por-outra-companhia-do-setor-na-carteira-de-dividendos-mlem
-- VEJA/Ágora (01/12/2026): https://veja.abril.com.br/coluna/macro-intelligence/onde-investir-em-dezembro-agora-seleciona-10-acoes-e-outras-5-com-foco-em-dividendos/
+Levantamentos/cobertura (datas de publicação):
+- UOL (10/12/2026): https://economia.uol.com.br/noticias/redacao/2026/12/10/acoes-mais-recomendadas-carteiras-dezembro-2026.ghtm
+- Money Times (07/12/2026): https://www.moneytimes.com.br/a-acao-que-voa-soberana-entre-15-analistas-para-dezembro-e-derrubou-petrobras-petr4-e-itau-itub4/
+- Bloomberg Línea (04/12/2026): https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos/
+- InfoMoney (02/12/2026): https://www.infomoney.com.br/onde-investir/as-5-acoes-mais-recomendadas-apos-o-beneficio-da-duvida-dado-a-trabuco-na-fazenda/
+- Estadão 5 casas (02/12/2026): https://www.estadao.com.br/einvestidor/onde-investir/itau-petrobras-e-mais-2-acoes-sao-as-preferidas-de-5-casas-veja-as-recomendacoes-para-dezembro/
+- Valor / Carteira Valor (02/12/2026): https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/02/carteira-valor-veja-as-acoes-mais-indicadas-para-investir-em-dezembro.ghtml
+- Exame carteiras (02/12/2026): https://exame.com/invest/mercados/com-trabuco-bancos-voltam-a-por-risco-nas-carteiras-de-acoes-para-dezembro/
 - ADVFN carteiras (04/12/2026): https://br.advfn.com/jornal/2026/12/carteiras-recomendadas-de-acoes-para-dezembro-2026-e-ranking
 - ADVFN dividendos (06/12/2026): https://br.advfn.com/jornal/2026/12/carteiras-de-dividendos-para-o-mes-de-dezembro-de-2026-e-r
-- Valor Investe Carteira Valor (02/12/2026): https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/02/carteira-valor-veja-as-acoes-mais-indicadas-para-investir-em-dezembro.ghtml
-- Valor Investe/XP (09/12/2026): https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/09/estrangeiros-so-tiram-dinheiro-da-bolsa-em-dezembro-mas-xp-ve-ibovespa-a-205-mil-pontos.ghtml
-- Reuters/UOL XP (08/12/2026): https://economia.uol.com.br/noticias/reuters/2026/12/08/xp-ve-cenario-desafiador-em-2027-para-ibovespa-com-risco-de-revisao-de-lucros-de-ate-15.htm
+- SpaceMoney dividendos (03/12/2026): https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/petrobras-lidera-acoes-de-dividendos-dezembro/
 - Suno (01/12/2026): https://www.suno.com.br/noticias/acoes-recomendadas-dezembro-2026/
 
 Contexto interno (não primário para recomendação das casas):
-- INVEST.txt (07-09/12/2026 consolidação)
-- BESST.txt (09/12/2026)
-- dolar.txt, hoje.txt
+- INVEST.txt (consolidação 12/12/2026)
+- BESST.txt (ranking setorial, referência 07-10/12/2026)
+- dolar.txt (PTAX 11/12/2026), hoje.txt (recomendação conservadora 12/12/2026), STATUS.txt
 
 ========================================
 6) CONCLUSÃO GERAL
 ========================================
-- Centro de gravidade (dez/2026): qualidade + defesa + seletividade doméstica, com aumento cauteloso de risco após indicação de Trabuco.
-- Consensos efetivos mais claros: ITUB4 (banco de qualidade), SBSP3 (saneamento/defensivo), EMBJ3 (exportadora de qualidade), além de utilities/dividendos recorrentes (AXIA3/ISAE4/CPLE3/VIVT3/ALOS3).
-- Divergências principais: PETR4/PETR3 e VALE3 (commodity/política/China), peso de bancos (risco CSLL), e velocidade da rotação para domésticos/cíclicos.
-- "O que comprar" (síntese informativa das casas): sem resposta única. Se o objetivo for acompanhar o consenso das casas, o eixo mais recorrente hoje é ITUB4 + SBSP3 + EMBJ3, com complemento defensivo em utilities/transmissão (ISAE4/CPLE3/AXIA3 conforme risco). Para renda, aparecem também VIVT3/ALOS3/CPLE3. A escolha depende de perfil, prazo e tolerância a risco fiscal/juros/commodity.
-- Limitações desta coleta: Blue3 teve confirmação pública parcial (ITUB4 compra no destaque; lista nominal completa não capturada). Santander teve confirmação nominal completa para dividendos, mas não para todas as carteiras mensais em formato aberto nesta coleta.
+- Centro de gravidade (dez/2026): qualidade + defesa + seletividade doméstica, com aumento cauteloso de risco após a indicação de Trabuco e redução de exposição cambial.
+- Consensos efetivos mais claros: EMBJ3 (nome nº 1 em três levantamentos independentes), ITUB4 (banco de qualidade), RDOR3 (saúde/defensivo) e SBSP3 (saneamento). Abaixo deles, EQTL3, PRIO3, BPAC11 e JBS ganharam espaço. Em renda/dividendos, CPLE3, ISAE4, ALOS3 e VIVT3 seguem recorrentes.
+- Divergências principais: BBAS3 (J.P. Morgan underweight; BBI com corte severo), Embraer (compra ampla vs. neutralidade da Blue3 no recorte antigo e ausência no J.P. Morgan), PETR4/PETR3 e VALE3 (commodity/política/China), o nome bancário preferido (ITUB4 vs. BPAC11) e a sustentabilidade dos dividendos de utilities (Safra mais pessimista).
+- "O que comprar" (síntese informativa das casas, não recomendação pessoal): se o objetivo for acompanhar o consenso, o eixo mais recorrente hoje é EMBJ3 + ITUB4 + RDOR3 + SBSP3, com complemento em EQTL3/PRIO3/BPAC11 e, para renda, CPLE3/ISAE4/ALOS3/VIVT3. JBS aparece como aposta crescente em proteínas/exportação. Para perfil conservador, o hoje.txt prioriza ISAE4/CMIG4/PSSA3 e maior peso em renda fixa. Evitar (segundo a maioria): BBAS3 e BBSE3, além de nomes com payout insustentável. A escolha depende de perfil, prazo e tolerância a risco fiscal/juros/commodity.
+- Limitações desta coleta: (i) 12/12/2026 é sábado e a B3 está fechada, sem publicações novas neste dia — a última leva é de 07-11/12/2026; (ii) Blue3 teve confirmação pública parcial (contagem 20/86/5 em 05/12; lista nominal completa não capturada; recorte detalhado por ação é de 24/10/2026, fora da janela); (iii) as carteiras de dividendos e small caps de algumas casas variam por versão e nem sempre têm PDF aberto no mesmo formato; (iv) rankings de UOL, Money Times, InfoMoney, Bloomberg e Exame usam cestas diferentes e não devem ser somados.
