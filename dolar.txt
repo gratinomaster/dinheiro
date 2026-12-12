@@ -1,20 +1,18 @@
 Dólar comercial — atualização 11/12/2026 (sexta-feira)
-Horário da verificação: 11/12/2026 10:50 UTC (07:50 BRT).
-Mercado à vista doméstico (B3/BCB) ainda não abriu no momento da verificação
-(abertura da B3 às 10:00 BRT); o câmbio opera em regime contínuo.
-PTAX de fechamento de 11/12/2026 ainda não publicada (será divulgada após o
-pregão); abaixo está o fechamento PTAX oficial mais recente (10/12/2026) e
-referências intraday de 11/12/2026.
+Horário da verificação: 11/12/2026 21:33 BRT (12/12/2026 00:33 UTC).
+Mercado à vista doméstico (B3) encerrado; câmbio opera em regime contínuo.
+PTAX de fechamento de 11/12/2026 publicado pelo BCB.
 
-REFERÊNCIA INTRADAY 11/12/2026 (Yahoo Finance, ~10:30 UTC / 07:30 BRT) — aproximada:
-- Dólar USD/BRL: ~R$ 5,7633 (última cotação; fechamento de mercado de 10/12 em
-  R$ 5,6766; +1,53% / +R$ 0,0867).
-- Euro EUR/BRL: ~R$ 6,2500 (última cotação; fechamento anterior R$ 6,1767;
-  +1,19% / +R$ 0,0733).
-- Ibovespa (^BVSP): último fechamento registrado 165.566,44 pts (10/12/2026,
-  -1,51% / -2.545,89 pts no dia). Sem sessão da B3 em 11/12 até o momento da
-  verificação.
-  (Valores intraday sujeitos a variação; conferir B3/Valor Data/BCB para tempo real.)
+FECHAMENTO PTAX DE 11/12/2026 (sexta-feira) — Banco Central (13:09:20 BRT):
+- Dólar (USD): venda R$ 5,7407 | compra R$ 5,7401.
+  Variação (venda) sobre o fechamento PTAX de 10/12/2026 (R$ 5,7344):
+  +0,11% (+R$ 0,0063).
+- Euro (EUR): venda R$ 6,1919 | compra R$ 6,1901.
+  Paridade USD/EUR (venda/compra): 1,0786 / 1,0784.
+  Variação (venda) sobre o fechamento PTAX de 10/12/2026 (R$ 6,1834):
+  +0,14% (+R$ 0,0085).
+- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarDia e
+  CotacaoMoedaDia, boletim "Fechamento PTAX", 2026-12-11 13:09:20 BRT).
 
 FECHAMENTO PTAX DE 10/12/2026 (quinta-feira) — Banco Central (13:06 BRT):
 - Dólar (USD): venda R$ 5,7344 | compra R$ 5,7338.
@@ -55,19 +53,17 @@ FECHAMENTO DE MERCADO ANTERIOR (10/12/2026):
   Finance).
 - Fontes: BCB PTAX; Yahoo Finance; B3.
 
-CONTEXTO (10-11/12/2026):
-- O dólar subiu no fechamento de 10/12 e ampliou a alta na manhã de 11/12,
-  operando perto de R$ 5,76, com o mercado ainda digerindo o pacote fiscal
-  (PEC/PL/decreto, com CSLL dos bancos de 20% para 25%) e as decisões de juros
-  da "Super Quarta" (Copom manteve a Selic em 13,75% a.a.; Fed elevou juros em
-  0,25 p.p., faixa 4,00%-4,25%).
-- A bolsa caiu 1,51% em 10/12 (Ibovespa 165.566,44 pts), em meio à aversão a
-  risco doméstica e à queda das commodities; o câmbio seguiu como principal
-  termômetro do humor fiscal.
-- Às 07:50 BRT de 11/12 a B3 ainda não havia aberto; a referência de câmbio é
-  intraday e a PTAX oficial do dia só será conhecida após o pregão.
+CONTEXTO (11/12/2026):
+- O PTAX de 11/12 fechou praticamente estável frente a 10/12 (USD +0,11%,
+  EUR +0,14%), com o dólar em R$ 5,7407 após oscilar entre R$ 5,74 e R$ 5,79
+  nos boletins intermediários do dia.
+- O mercado seguiu digerindo o pacote fiscal (PEC/PL/decreto, com CSLL dos
+  bancos de 20% para 25%) e as decisões da "Super Quarta" (Copom manteve a
+  Selic em 13,75% a.a.; Fed elevou juros em 0,25 p.p., faixa 4,00%-4,25%).
+- Fechamento do Ibovespa em 11/12/2026 não confirmado por fonte oficial nesta
+  verificação automática; última referência consolidada: 165.566,44 pts
+  (10/12/2026, B3/Yahoo Finance).
 
 OBSERVAÇÃO:
-- Este arquivo registra o fechamento PTAX oficial de 10/12/2026 e referência
-  intraday de 11/12/2026. A PTAX de 11/12/2026 só será publicada após o pregão.
+- Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB).
   Para cotação em tempo real, consultar BCB/Valor Data/B3.

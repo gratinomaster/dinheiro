@@ -1,14 +1,13 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-11 10:50 UTC (11/12/2026, 07:50 BRT)
+Data/hora da verificação: 2026-12-11 21:33 BRT (12/12/2026 00:33 UTC)
 
-Solicitação executada: "oi, tudo bem?" (execução automática do workflow de
-câmbio/dólar; sem alteração de escopo solicitada pelo usuário).
+Solicitação executada: "Atualize os 2 arquivos de textos que estão no meu computador e a planilha do excel com informações de hoje."
 
 Conteúdo verificado (raiz):
 - BESST.txt: ranking setorial de ações (B3), data de referência 10/12/2026
   (dados de mercado/fundamentos de 07/12/2026). Mantido.
 - CASAS.txt: recomendações consolidadas das 10 casas, atualização
-  2026-12-11 04:03 UTC. Mantido.
+  2026-12-11 21:36:08 UTC. Mantido.
 - EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 09/12/2026; nenhuma
   exclusão confirmada. Mantido.
 - INVEST.txt: resumo consolidado de notícias de mercado (leitura de
@@ -16,8 +15,8 @@ Conteúdo verificado (raiz):
 - hoje.txt: recomendação objetiva de compra, perfil conservador (análise de
   07/12/2026, pós-fechamento). Mantido.
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
-  tickers; aba Cotacoes_Atuais_B3). Mantida (sem apagar abas, fórmulas ou
-  dados históricos).
+  tickers; aba Cotacoes_Atuais_B3). Metadados atualizados (sem apagar abas,
+  fórmulas ou dados históricos).
 - dolar.txt: ATUALIZADO nesta execução.
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
@@ -25,15 +24,13 @@ Conteúdo verificado (raiz):
 Ações realizadas nesta execução (11/12/2026):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
 - Consultada a API PTAX/Olinda do BCB: confirmado o Fechamento PTAX oficial
-  de 10/12/2026 (USD venda R$ 5,7344 / compra R$ 5,7338; EUR venda R$ 6,1834
-  / compra R$ 6,1816; paridade 1,0783). A PTAX de 11/12 ainda não foi
-  publicada no momento da verificação (antes do pregão).
-- Obtidas referências intraday de 11/12/2026 via Yahoo Finance (USD/BRL
-  ~R$ 5,7633; EUR/BRL ~R$ 6,2500) e o último fechamento do Ibovespa em
-  10/12/2026 (165.566,44 pts, -1,51%).
-- dolar.txt atualizado na raiz com o fechamento PTAX de 10/12 e referência
-  intraday de 11/12; histórico (09/12 e 08/12) preservado.
+  de 11/12/2026 (USD venda R$ 5,7407 / compra R$ 5,7401; EUR venda R$ 6,1919
+  / compra R$ 6,1901; paridade 1,0786), boletim 13:09:20 BRT.
+- dolar.txt atualizado na raiz com o fechamento PTAX oficial de 11/12/2026;
+  histórico (10/12, 09/12 e 08/12) preservado.
+- b3_completo_fundamentos.xlsx atualizado na aba Resumo com data/hora e
+  referências PTAX de 11/12/2026; abas, fórmulas e dados históricos preservados.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
-- Nenhum outro arquivo alterado (análises de mercado datadas de 07-11/12
-  mantidas sem fabricar dados novos; planilha Excel preservada).
+- Nenhum outro arquivo alterado (análises de mercado datadas mantidas sem
+  fabricar dados novos; cotações da planilha preservadas).
 - Nenhum arquivo criado em subpastas; pasta "resultados" não foi criada.
