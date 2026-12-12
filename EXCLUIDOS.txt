@@ -1,22 +1,32 @@
 RELATÓRIO DE EXCLUSÕES - VERIFICAÇÃO DE OPA / RECUPERAÇÃO JUDICIAL / RECUPERAÇÃO EXTRAJUDICIAL / FALÊNCIA
-Data da verificação: 2026-12-09
+Data da verificação: 2026-12-12
 Arquivo analisado: b3_completo_fundamentos.xlsx (abas: B3_Ticker_Produtos, Cotacoes_Atuais_B3, Resumo)
 
 RESULTADO: NENHUMA EMPRESA EXCLUÍDA.
 
-Motivo: Não foi confirmada, por fonte oficial vigente na data da verificação, nenhuma empresa presente na planilha em (1) OPA em andamento/vigente, (2) recuperação judicial em andamento, (3) recuperação extrajudicial em andamento, ou (4) falência decretada.
+Nenhuma empresa da planilha foi confirmada, por fonte oficial vigente na data desta verificação, em:
+(1) OPA em andamento/vigente;
+(2) Recuperação judicial em andamento;
+(3) Recuperação extrajudicial em andamento;
+(4) Falência decretada.
 
-Fontes oficiais consultadas (com data de confirmação: 2026-12-09):
-- B3 - Plantão de Notícias / Emissores em Situação Especial (oficial): https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-07-03%2008:45:22&idNoticia=3412129
-  Situação listada (RJ): AMBIPAR (AMBP), AGROGALAXY (AGXY), AMERICANAS (AMER), CONTAX (CTAX), BARDELLA (BDLL), BOMBRIL (BOBR), ESTRELA (ESTR), FICTORALIMEN (FICT), GRUPO TOKY (TOKY), HOTEIS OTHON (HOOT), JOAO FORTES (JFEN), LE BISCUIT (LLBI), LIGHT S/A (LIGT), NEXPE (NEXP), OI (OIBR), OSX BRASIL (OSXB), PARANAPANEMA (PMAM), PET MANGUINH (RPMG), ROSSI RESID (RSID), SANTANENSE (CTSA). (RE): LUPATECH (LUPA), TEX RENAUX (TXRX), P.ACUCAR-CBD (PCAR), RAIZEN (RAIZ). Desses, apenas AMER3/AMER3F e LIGT3/LIGT3F constam na planilha.
-- CVM (RAD/ENET) - Americanas S.A. (AMER3), Fato Relevante "Encerramento da Recuperação Judicial" (19/10/2026; sentença 4ª Vara Empresarial RJ, proc. 0803087-20.2023.8.19.0001): RJ encerrada (não vigente). Não excluída. https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
-- CVM (RAD/ENET) - Light S.A. (LIGT3), Fato Relevante (09/09/2026; sentença 3ª Vara Empresarial RJ, proc. 0843430-58.2023.8.19.0001): RJ encerrada (não vigente). Não excluída. https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
-- CVM - Registros suspensos de companhia aberta (oficial, posição 2026-12-09): inclui AMBIPAR, ENVIRONMENTAL ESG, REFINARIA DE MANGUINHOS (RJ), SARAIVA LIVREIROS S.A. - FALIDA, MASSA FALIDA DE POMIFRUTAS, TEKA TECELAGEM KUEHNRICH SA (RJ), SUGOI, K-INFRA RODOVIA DO AÇO, CIA INDUSTRIAL SCHLOSSER, CIA TECIDOS SANTANENSE (RJ), 2W ECOBANK (RJ), BRB. Nenhuma dessas companhias consta como ticker na planilha (BRB/BSLI3/BSLI4 consta, mas suspensão de registro CVM não é critério de exclusão; não há OPA/RJ/RE/falência decretada confirmada para BRB). https://sistemas.cvm.gov.br/asp/cvmwww/ciasabertas/suspensas.asp
-- CVM - OPAs registradas em 2026 (oficial, posição 2026-12-09): total 0 ofertas registradas no ano. https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
-- B3 - Emissores listados (referência institucional): https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/empresas-listadas.htm
+FONTES OFICIAIS CONSULTADAS (com data de confirmação: 2026-12-12):
+- B3 (Plantão de Notícias / Emissores em Situação Especial, 11/09/2026): https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
+  Lista RJ: AMBIPAR (AMBP) 22/10/2025; AGROGALAXY (AGXY) 19/09/2024; AMERICANAS (AMER) 19/01/2023; CONTAX (CTAX) 08/06/2022; BARDELLA (BDLL) 31/07/2019; BOMBRIL (BOBR) 10/02/2025; ESTRELA (ESTR) 21/05/2026; FICTORALIMEN (FICT) 27/02/2026; GRUPO TOKY (TOKY) 13/05/2026; HOTEIS OTHON (HOOT) 29/11/2018; JOAO FORTES (JFEN) 29/04/2020; LE BISCUIT (LLBI) 30/04/2026; NEXPE (NEXP) 14/02/2023; OI (OIBR) 03/03/2023; OSX BRASIL (OSXB) 23/01/2024; PARANAPANEMA (PMAM) 30/11/2022; PET MANGUINH (RPMG) 24/01/2013; ROSSI RESID (RSID) 21/09/2022; SANTANENSE (CTSA) 09/05/2024; CASAS BAHIA (BHIA) 18/08/2026.
+  Lista RE: BRASKEM (BRKM) 25/08/2026; LUPATECH (LUPA) 27/05/2026; TEX RENAUX (TXRX) 01/03/2019; P.ACUCAR-CBD (PCAR) 11/03/2026; ONCOCLINICAS (ONCO) 15/07/2026; ALLIAR (AALR) 06/08/2026.
+  Nenhum desses tickers (exceto AMER, ver abaixo) consta na planilha Cotacoes_Atuais_B3.
+- CVM - OPAs registradas em 2026 (posição 2026-12-12): 0 ofertas registradas. https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
+- CVM - OPAs em análise (posição 2026-12-12): 0 ofertas em análise. https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
 
-Verificações específicas (sem exclusão):
-- AZUL3/AZUL97/AZUL98/AZUL99 (Azul S.A.): reestruturação via Chapter 11 (EUA) concluída; não consta como RJ/RE/falência no Brasil na lista oficial da B3; sem OPA vigente. Mantida. (fonte B3 lista acima; confirmação 2026-12-09)
-- GFSA3 (Gafisa S.A.): reestruturações de dívidas/questões judiciais noticiadas, mas sem falência decretada vigente confirmada por fonte oficial conclusiva, sem RJ/RE/OPA vigente. Mantida. (consulta 2026-12-09; ver fato relevante CVM/RAD 2026-12-01 protocolo 1595280)
+VERIFICAÇÕES ESPECÍFICAS (empresas presentes na planilha, NÃO excluídas):
+- AMER3 / AMER3F (AMERICANAS S.A.): constava em RJ na lista B3 de 11/09/2026, porém a recuperação judicial foi ENCERRADA por sentença da 4ª Vara Empresarial do RJ (proc. 0803087-20.2023.8.19.0001) em 19/10/2026; fato relevante CVM/RAD (protocolo 1578480, 19/10/2026). Situação não vigente -> NÃO excluída. Fonte: https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numProtocolo=1578480&descTipo=IPE&CodigoInstituicao=1
+- LIGT3 / LIGT3F (LIGHT S.A.): RJ ENCERRADA por sentença da 3ª Vara Empresarial do RJ (proc. 0843430-58.2023.8.19.0001) em 09/09/2026; fato relevante CVM/RAD (protocolo 1566458, 09/09/2026). Já ausente da lista B3 de 11/09/2026. Situação não vigente -> NÃO excluída. Fonte: https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numProtocolo=1566458&descTipo=IPE&CodigoInstituicao=1
+- AZUL3 / AZUL3F / AZUL97 / AZUL98 / AZUL99 (AZUL S.A.): reestruturação via Chapter 11 (EUA) concluída; não consta como RJ/RE/falência no Brasil na lista oficial B3 de situação especial (11/09/2026). Sem OPA vigente. -> Mantida. Fonte B3: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775 ; Fato relevante conclusão Chapter 11 (20/02/2026): https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
+- PDGR3 / PDGR3F (PDG REALTY S.A.): recuperação judicial antiga encerrada por sentença (14/10/2021), conforme RI da companhia; não consta na lista B3 de situação especial vigente. -> Mantida. Fonte: https://ri.pdg.com.br/ShowCanal/Recuperacao-Judicial?=ZqHBJlLV%2FFSqZkNd3GD8SQ%3D%3D&linguagem=pt
+- VSTE3 / VSTE3F (VESTE S.A. ESTILO): sem RJ/RE/falência/OPA vigente confirmada em fontes oficiais; histórico de reestruturação antiga (2020/2022) não vigente como RJ/RE atual. -> Mantida. Fonte B3 perfil emissor: https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/21440/VSTE/overview?language=pt-br
+- PFRM3 / PFRM3F (PROFARMA DISTRIB PROD FARMACEUTICOS S.A.): sem indicação de RJ/RE/falência/OPA vigente nas fontes oficiais consultadas. -> Mantida.
 
-Observações: Nenhum ticker das empresas listadas pela B3 em RJ/RE (além de AMER/LIGT, já encerradas) ou em falência decretada (Saraiva/Pomifrutas, CVM suspensas) foi encontrado na aba Cotacoes_Atuais_B3. Nenhuma OPA em andamento/vigente identificada na CVM. Planilha mantida sem exclusões e com estrutura/abas/fórmulas/formatação preservadas.
+OBSERVAÇÕES:
+- A busca cobriu todos os tickers da aba Cotacoes_Atuais_B3 (1928 linhas) por cruzamento com as bases da lista oficial B3 de emissores em situação especial e por verificação nominal de casos sensíveis.
+- Não foram encontradas OPAs registradas/em análise na CVM em 2026.
+- Nenhuma exclusão realizada; planilha preservada sem alterações de conteúdo, estrutura, abas, fórmulas ou formatação.
