@@ -1,5 +1,5 @@
 Dólar comercial — verificação 12/12/2026 (sábado)
-Horário da verificação: 12/12/2026 00:51 BRT (03:51 UTC).
+Horário da verificação: 12/12/2026 16:04 BRT (19:04 UTC).
 Mercado à vista doméstico (B3) fechado (fim de semana).
 Sem nova cotação PTAX em 12/12/2026; último fechamento oficial é o de
 11/12/2026 (BCB), preservado abaixo.
@@ -82,4 +82,7 @@ CONTEXTO (11-12/12/2026):
 OBSERVAÇÃO:
 - Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB), que
   segue como última referência em 12/12/2026 (fim de semana).
+- Nova verificação em 12/12/2026 às 16:04 BRT: sem alteração de dados
+  (mercado fechado; BCB sem PTAX em 12/12). Últimos valores confirmados
+  permanecem os de 11/12/2026.
   Para cotação em tempo real, consultar BCB/Valor Data/B3.
