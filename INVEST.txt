@@ -1,190 +1,202 @@
 ================================================================================
 INVEST.TXT — RESUMO CONSOLIDADO DE NOTÍCIAS DE INVESTIMENTOS E ECONOMIA
-Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico,
-        InvestNews e Bloomberg Línea
-Data da consolidação: 12/12/2026 (referências de 10 a 12/12/2026)
+Data da consolidação: 12/12/2026
+Fontes: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico, InvestNews e
+        Bloomberg Línea
 ================================================================================
 
+1. PANORAMA DE MERCADO (fechamento de 11/12/2026)
 --------------------------------------------------------------------------------
-1. CENÁRIO DE MERCADO (fechamento mais recente)
---------------------------------------------------------------------------------
-- Ibovespa: 165.174 pts (-0,24%)
+- Ibovespa: 165.174 pontos (-0,24%)
 - Dólar comercial: R$ 5,75 (-0,55% / -0,56%)
 - Euro comercial: R$ 6,20 (-0,39%)
-- Bitcoin: ~US$ 47,4 mil (-0,44% em uma referência; +1,4% em outra)
-- Nasdaq: 23.588 pts (+1,09% no dia, mas semana de perdas)
-- Dow Jones: 49.148 pts (-3,13%) | S&P 500: 7.046 pts (-2,91%)
-- Destaques acionários: Petrobras PN R$ 39,79 (-3,94%), Vale ON R$ 57,99
-  (+1,15%), Itaú PN R$ 38,80 (+0,57%), Banco do Brasil ON R$ 15,30 (-2,05%),
-  Nubank US$ 12,62 (+3,19%)
-- Petróleo: forte volatilidade — queda de mais de 7% em uma sessão por aversão
-  ao risco e vendas algorítmicas, com tensões no Oriente Médio freando a queda.
-- Ouro: recuperação de até 1,5%, favorecido por dólar mais caro e queda do
-  petróleo; procura de ultrarricos por barras físicas cresce por risco cibernético.
+- Bitcoin: ~US$ 47,5 mil (variação mista entre as fontes; semana de perdas)
+- Nasdaq: +1,09% no dia, mas acumulou semana negativa
+- Dow Jones: -3,13% | S&P 500: -2,91% (semana)
+- Destaques do Ibovespa: Petrobras PN -3,94%; Vale ON +1,15%; Itaú PN +0,57%;
+  Banco do Brasil ON -2,05%; Bradesco PN -0,22%; Nubank +3,19%
+- Petróleo: queda forte no mês (mais de 7% em um dia), com tensão no Oriente
+  Médio freando a queda; ouro se recupera (+1,5%) com dólar mais caro
+- Real e moedas da América Latina lideraram a recuperação frente ao dólar
 
+2. AJUSTE FISCAL — O TEMA CENTRAL DA SEMANA
 --------------------------------------------------------------------------------
-2. POLÍTICA FISCAL E ECONOMIA BRASILEIRA
---------------------------------------------------------------------------------
-- AJUSTE FISCAL: Congresso promulgou a emenda constitucional do pacote fiscal.
-  A Câmara aprovou o projeto em segundo turno e rejeitou mudanças do Senado
-  sobre bancos e big techs. Medidas incluem corte de emendas parlamentares,
-  limitação de gastos com servidores e aumento de tributos sobre bancos e
-  big techs. Mercado vê avanço, mas ainda teme o desafio de cortar gastos.
-- TRABUCO NA FAZENDA: A indicação de Trabuco para o Ministério da Fazenda
-  trouxe alívio ao mercado após o estresse com a reeleição de Lula. Casas como
-  Bradesco BBI e Kapitalo elevaram exposição ao Brasil. Analistas alertam que
-  ele dependerá de Lula para decisões impopulares.
-- INFLAÇÃO: IPCA de novembro acelerou, pressionado por alimentos e bebidas,
-  atingindo o maior nível em 12 meses desde setembro de 2025 e superando a meta.
-- ATIVIDADE: IBC-Br ("prévia do PIB") subiu 0,1% em outubro, abaixo do esperado.
-- JUROS: Mercado afasta temor de alta da Selic e passa a debater corte mais cedo.
-  Economistas veem o BC sinalizando Selic estável, com atividade fraca e IPCA alto.
-- TRIBUTAÇÃO DE INVESTIMENTOS: Congresso aprovou o fim da isenção de IR para
-  LCI, LCA, CRI, CRA e outros títulos. Emissões de CRA e CRI aceleraram antes da
-  mudança. Debate sobre impactos em FIDCs e no crédito privado.
-- REFORMA TRIBUTÁRIA: CNI aponta que 8 em cada 10 empresas industriais defendem
-  adiamento da reforma. Transição para CBS/IBS em 2027 exige adaptação.
-- ESCALA 5x2 / FIM DA 6x1: PGR defende que o STF adie o início da redução da
-  jornada para dar tempo de adaptação às empresas. Ministério do Trabalho
-  regulamenta a escala e o pagamento por hora, dia ou tarefa.
-- EMPREGO E RENDA: Estudo mostra que a classe média chegou a 42,8% na América
-  Latina. Queda do desemprego na região esconde deterioração de indicadores (OIT).
-- OUTROS: Caixa pode ter de gastar quase R$ 30 bi com o BRB; Senado aprovou
-  regulamentação do streaming com taxação de Netflix, Prime Video e HBO Max;
-  Brasil captou US$ 674 milhões com sua primeira emissão de "panda bonds" na China.
+- O Congresso promulgou a emenda constitucional do ajuste fiscal. A Câmara
+  aprovou o texto em segundo turno e rejeitou mudanças do Senado sobre bancos e
+  big techs. [CNN Brasil, Valor, Bloomberg Línea]
+- Medidas incluem: corte de emendas parlamentares, limitação de gastos com
+  servidores, revisão de benefícios e aumento da tributação de bancos e big
+  techs (a taxação deve atingir de 15 a 20 plataformas digitais).
+  [CNN Brasil, Valor]
+- Apesar do avanço, analistas alertam que o desafio de cortar gastos ainda pesa
+  sobre os juros e que o mercado cobra uma "medida dura e séria" — crítica feita
+  por Henrique Meirelles ao "plano Moretti". [CNN Brasil]
+- O mercado afastou o temor de alta de juros e passou a debater um corte mais
+  cedo após o anúncio de Trabuco (futuro ministro da Fazenda). A escolha de
+  Trabuco foi bem recebida, mas há ceticismo sobre a execução fiscal.
+  [CNN Brasil, Bloomberg Línea]
+- Quem ganhou e quem perdeu com as mudanças do Congresso no pacote.
+  [Valor]
+- Caso Master: Fachin afirmou que "não havia outro caminho senão devolver a
+  investigação do Master a Mendonça"; Mendonça viu "tentativa de intimidação"
+  em pedido para investigar instituto criado por ele. [Times Brasil, Valor]
+- Lula deve apresentar os primeiros nomes de ministros petistas; MDB volta ao
+  núcleo do governo e Kassab fica com Cidades. [Valor, Times Brasil]
 
+3. INFLAÇÃO, JUROS E ATIVIDADE
 --------------------------------------------------------------------------------
-3. EMPRESAS E NEGÓCIOS
---------------------------------------------------------------------------------
-- RAÍZEN: Ometto fica fora do conselho após 15 anos e não participa do aumento
-  de capital. Plano de recuperação extrajudicial prevê cerca de R$ 40 bi em nova
-  dívida; empresa iniciou venda da distribuição de combustíveis (pode render até
-  R$ 51 bi).
-- CAIXA / BRB: possível custo de quase R$ 30 bi; hackers invadiram sistemas da
-  Caixa e transferiram R$ 140 milhões via Pix (notícia em destaque).
-- ONCOCLÍNICAS x UNIMED: empresa notificou a Unimed por dívida de R$ 92 milhões
-  e ameaça romper contrato; passivo se aproxima de R$ 1 bi.
-- MERCADO LIVRE: provisiona mais de R$ 3 bi em disputa tributária de R$ 3,4 bi
-  com a Receita; alerta que o imposto Cide-Digital pode encarecer compras.
-- ITAÚ: obteve aval de agência dos EUA para operar como banco completo no país,
-  aguardando aprovação do Fed.
-- GLOBO: reestruturação põe nota de crédito em teste após margem de 4% no 3T.
-- CSN: contrata assessores para negociar dívidas e obter waiver com credores.
-- JBS: prepara transição sem mudança de estratégia, com foco em dobrar a aposta
-  em proteína; JBS e National Beef (MBRF) são alvo de nova investigação nos EUA.
-- MUBADALA: conselho da Kepler Weber recomenda rejeitar oferta de aquisição por
-  considerar o preço baixo. Grupo amplia presença no Brasil (do Burger King a silos).
-- NUBANK: Vélez admite convite de Milei, mas banco ainda avalia entrada na
-  Argentina; CEO diz que a empresa é "cada vez menos um banco brasileiro".
-- FUSÕES E AQUISIÇÕES: Panco assina compra da Nutrella (Bimbo); fusão de
-  ex-empresas de Queiroz Galvão e Odebrecht cria a 3ª maior operadora de sondas
-  do mundo; Gestora Geribá articula compra da Océane Beauty; Joesley e Wesley
-  Batista entram como sócios da TMC no rádio.
-- ENERGIA/INFRAESTRUTURA: Porto de Santos cria regras para abastecimento de
-  navios com etanol; Lucena Infraestrutura leva concessão da Rota do Pequi;
-  Tribunal de MG suspende dois dos maiores projetos de terras raras do país (R$ 5 bi).
-- MINÉRIOS E COMMODITIES: corrida global por terras raras ganha destaque (ETF
-  RARA11 na B3); Brasil pode ter safra recorde de café, mas estoques baixos
-  mantêm mercado volátil; Bunge encerra trading de açúcar após vender usinas.
+- IPCA de novembro: alimentos e bebidas pressionaram, e a inflação em 12 meses
+  atingiu o maior nível desde setembro de 2025, ultrapassando a meta.
+  [CNN Brasil, Bloomberg Línea]
+- IBC-Br ("prévia do PIB") ficou abaixo do esperado e subiu 0,1% em outubro.
+  [CNN Brasil]
+- Selic permanece em 13,75%. O Copom sinaliza estabilidade à frente, com
+  atividade fraca e IPCA alto, segundo economistas; o BC quer observar riscos
+  antes de se mexer. [Times Brasil, Bloomberg Línea, Valor]
+- Fundos multimercados registraram em novembro a maior saída de recursos em
+  mais de um ano, após a eleição. [Bloomberg Línea]
 
+4. RENDA FIXA E TRIBUTAÇÃO DE INVESTIMENTOS
 --------------------------------------------------------------------------------
-4. MERCADOS GLOBAIS E INTERNACIONAIS
---------------------------------------------------------------------------------
-- FED: elevou juros em 0,25 p.p. e sinalizou mais dois aumentos em 2027; decisão
-  pressiona ativos globais e o câmbio em mercados emergentes.
-- IA E TECNOLOGIA: forte volatilidade. Dúvidas sobre a sustentabilidade dos
-  investimentos em IA derrubaram bolsas; Nvidia segue no centro das atenções
-  (crise e depoimento de Jensen Huang no Congresso dos EUA). OpenAI anunciou o
-  GPT-6.3 "Astra" após recepção morna do modelo anterior; notícia de estagnação
-  da receita da OpenAI reacendeu temores no setor.
-- DÍVIDA GLOBAL: chega a US$ 372 trilhões, com 2027 acendendo alerta por
-  vencimentos recordes.
-- EMERGENTES: Real e moedas da América Latina lideram recuperação frente ao
-  dólar; títulos de mercados emergentes mostram resiliência e viram refúgio.
-  O dólar em 2027 dependerá do Fed, da situação fiscal e do risco global (UBS).
-- ISRAEL: Eisenkot assume o governo e encerra a trajetória de Netanyahu no poder;
-  novo premiê promete ampliar o efetivo militar.
-- RÚSSIA/UCRÂNIA: Trump afirma que Putin concordou por telefone com cessar-fogo
-  durante as festas de fim de ano.
-- VENEZUELA: títulos sobem 70%, mas incertezas sobre dívida de US$ 238 bi
-  limitam ganhos; país retoma acesso a empréstimos do BID após quitar US$ 2,87 bi.
-- COMÉRCIO: Lula avalia pressionar Trump diante de impasse nas negociações,
-  incluindo tributação de exportações de terras raras e a Lei da Reciprocidade.
-  Embraer tem 80% do mercado de aeronaves regionais nos EUA e é ameaçada por tarifas.
-- CIBERSEGURANÇA: Maryland (EUA) decreta emergência inédita após ataques a
-  sistemas de seguro-desemprego; onda de ciberataques afeta operações de empresas
-  e suspende o maior IPO do ano no Japão. Bill Gates prevê ataques "toda semana"
-  com o avanço da IA.
+- O Congresso aprovou o fim da isenção de Imposto de Renda para LCI, LCA, CRI
+  e CRA (e outros títulos). [Valor/Valor Investe, InvestNews]
+- LCI e LCA terão de pagar mais para se manter competitivas após o novo IR.
+  [InvestNews]
+- Emissões de CRA e CRI aceleraram antes da mudança; a continuidade da isenção
+  de debêntures incentivadas pode ampliar a demanda. [Valor]
+- Tesouro concluiu emissão de US$ 674 milhões em "panda bonds" de três e cinco
+  anos na China — a primeira do Brasil. [Valor, Bloomberg Línea]
+- XP lançou ferramenta de IA para auxiliar o investidor. [Valor]
 
+5. EMPRESAS E NEGÓCIOS
 --------------------------------------------------------------------------------
-5. TECNOLOGIA, STARTUPS E CRIPTO
---------------------------------------------------------------------------------
-- CRIPTO: Bitcoin tem semana de perdas e fica longe dos US$ 50 mil; queda de 68%
-  marca o bear market mais longo da história da moeda. Avanços da IA em
-  criptografia despertam temor de colapso do bitcoin. Stablecoins avançam em
-  pagamentos internacionais e reforçam demanda por dólar. CMN proíbe derivativos
-  ligados a eventos.
-- STARTUPS: DeepSeek mira IPO de US$ 250 bi após desafiar gigantes com modelos
-  de baixo custo; Anthropic atrai mais demanda de varejo que SpaceX em seu IPO;
-  startup brasileira que chamou atenção da OpenAI já resolve 82% dos atendimentos
-  sem humanos; Decade chega a R$ 25 bi monitorados e abre execução de ordens com
-  IA via BTG Pactual.
-- IA CORPORATIVA: BlackRock vê Brasil e América Latina com papel relevante em IA
-  mesmo sem chips ou modelos próprios (hub de data centers). Goldman Sachs avalia
-  reduzir contratação de juniores com mais IA. XP lança ferramenta de IA para
-  investidores. Meta lança o agente "Muse" no Brasil.
-- DATA CENTERS: EUA resistem a que empresas construam data centers no exterior;
-  Brasil busca atrair investimentos na contramão dessa resistência.
-- SEMICONDUTORES: SK Hynix cai 13%, com ações se comportando como "fichas de
-  cassino" nos pregões pós-IPO.
+- Raízen: Ometto ficou fora do aumento de capital e perdeu assento no conselho
+  após 15 anos; plano de recuperação extrajudicial prevê cerca de R$ 40 bilhões
+  em nova dívida; a companhia iniciou a venda da distribuição de combustíveis,
+  com potencial de levantar até R$ 51 bilhões. [CNN Brasil, Valor/Pipeline,
+  InvestNews]
+- Caixa pode ter de gastar quase R$ 30 bilhões com o BRB. [Valor]
+- Hackers invadiram sistemas da Caixa e transferiram R$ 140 milhões via Pix.
+  [Times Brasil]
+- Itaú obteve aval de agência dos EUA para operar como banco completo no país e
+  aguarda aprovação do Fed. [Valor, Bloomberg Línea]
+- Oncoclínicas notificou a Unimed por dívida de R$ 92 milhões (R$ 91,7 mi) e
+  ameaça romper contrato; passivo chega a quase R$ 1 bilhão. [Valor, Bloomberg
+  Línea]
+- Tribunal de MG suspendeu dois dos maiores projetos de terras raras do Brasil,
+  avaliados em R$ 5 bilhões. [Valor]
+- Lula avalia tributar exportações de terras raras e aplicar a Lei da
+  Reciprocidade contra os EUA diante do impasse comercial. [Bloomberg Línea]
+- Mercado Livre trava disputa tributária de R$ 3,4 bilhões com a Receita e
+  critica o imposto Cide-Digital, que pode encarecer compras. [Valor,
+  InvestNews]
+- Globo: reestruturação põe nota de crédito em teste após margem de 4% no 3º
+  trimestre. [Bloomberg Línea]
+- CSN contratou assessores para negociar dívidas com credores. [Valor/Pipeline]
+- Natura fechou parceria com a Amazon para loja oficial no marketplace.
+  [Times Brasil]
+- Mubadala: conselho da Kepler Weber recomendou rejeitar a oferta de aquisição
+  por ver preço baixo. [InvestNews]
+- Panco assinou contrato para comprar a Nutrella da Bimbo. [InvestNews]
+- Fusão de ex-empresas de Queiroz Galvão e Odebrecht cria a terceira maior
+  operadora de sondas do mundo. [InvestNews]
+- Joesley e Wesley Batista entraram como sócios da TMC no setor de rádio.
+  [InvestNews]
+- Lucena Infraestrutura levou a concessão da rodovia Rota do Pequi. [Valor]
+- Indústria tem de adaptar produtos a uma ceia de Natal mais cara e menor; o
+  panetone mais caro é aposta para enfrentar crescimento modesto. [Valor]
+- Riqueza dos bilionários brasileiros cresceu 55% em um ano (de 47 para 61
+  bilionários), segundo a UBS. [Bloomberg Línea]
 
+6. TECNOLOGIA E INTELIGÊNCIA ARTIFICIAL
 --------------------------------------------------------------------------------
-6. AGRO
---------------------------------------------------------------------------------
-- Brasil perde fôlego no mercado global de carne bovina enquanto Uruguai, México
-  e Paraguai avançam; exportações brasileiras devem recuar 1,2% em 2027.
-- UE vota a favor de manter proibição de importação de aves do Brasil.
-- Governo e produtores acusam Macron de desinformação ao chamar a carne
-  brasileira de "dopada".
-- Nova tarifa dos EUA sobre o açúcar brasileiro ameaça elevar preços internacionais.
-- Eventos climáticos extremos levam a agricultura do Rio Grande do Sul ao limite;
-  chuvas intensas prejudicam perspectivas para o café arábica em Minas Gerais.
+- Nvidia no centro das atenções: a crise da empresa amplia a pressão sobre
+  Trump por causa da participação no retorno de Jensen Huang; executivo
+  prestou depoimento no Congresso dos EUA. A recuperação da Nvidia renovou o
+  otimismo com IA, mas depois o mercado voltou a duvidar da sustentabilidade
+  dos investimentos no setor. [Times Brasil, CNN Brasil, Bloomberg Línea]
+- OpenAI anunciou o GPT-6.3 Astra após recepção morna do modelo anterior; notícia
+  de estagnação da receita da OpenAI reacendeu temores no setor. [Times Brasil,
+  Bloomberg Línea]
+- DeepSeek mira IPO de US$ 250 bilhões na Bolsa de Xangai após desafiar as
+  gigantes de IA com modelos de baixo custo. [Bloomberg Línea]
+- Goldman Sachs avalia reduzir a contratação de juniores com o avanço da IA
+  ("menos banqueiros e mais IA"). [Bloomberg Línea]
+- Bill Gates afirmou que os ciberataques "acontecerão todas as semanas" com a
+  proliferação da IA. [Times Brasil, CNN Brasil]
+- Ciberataques: Maryland decretou estado de emergência inédito nos EUA após
+  ataques a sites de seguro-desemprego; hackers exigem US$ 12 milhões do
+  Hospital Albert Einstein; ataques paralisaram produção de baterias e
+  suspenderam o maior IPO do ano no Japão. [Times Brasil, Bloomberg Línea]
+- Megavazamento de passaportes afetou celebridades, políticos e bilionários.
+  [Valor]
+- Avanços da IA em criptografia despertaram temor de um colapso do bitcoin.
+  [InvestNews/WSJ]
+- Brasil e América Latina podem ter papel relevante na IA mesmo sem chips nem
+  modelos próprios, avalia a BlackRock; o país busca atrair data centers na
+  contramão da resistência nos EUA e na Europa. [Bloomberg Línea, InvestNews]
+- Xiaomi aposta em robôs e itens premium no Brasil diante da queda em celulares.
+  [Bloomberg Línea]
+- YouTube entrou no mercado de audiolivros para brigar com Spotify e Amazon.
+  [Bloomberg Línea]
 
+7. INTERNACIONAL
 --------------------------------------------------------------------------------
-7. DESTAQUES DE COMPORTAMENTO E CONSUMO (contexto econômico)
---------------------------------------------------------------------------------
-- Indústria precisa adaptar produtos a uma ceia de Natal mais cara e menor;
-  panetone mais caro é aposta para enfrentar crescimento modesto.
-- Perfumaria árabe cresce 64% no país no semestre e expõe mercado ilegal de R$ 386 mi.
-- Riqueza de bilionários brasileiros cresce 55%; país passa de 47 para 61
-  bilionários, consolidando liderança regional em número de grandes fortunas (UBS).
-- Montadoras e sindicato se unem contra o avanço de carros chineses no Brasil.
-- Netflix supera Fox e conquista direitos de transmissão da Copa do Mundo
-  masculina nos EUA (2030 e 2034), em acordo estimado entre US$ 3,5 bi e US$ 4 bi.
-- Pane no controle aéreo dos EUA expõe limites de uma rede que já operava acima
-  da capacidade.
+- Israel: Eisenkot assumiu o governo e encerrou a trajetória de Netanyahu no
+  poder; Netanyahu disse que planeja voltar ("Vou lutar até o fim").
+  [Valor, Bloomberg Línea]
+- Trump afirmou que Putin concordou por telefone com um cessar-fogo durante as
+  festas de fim de ano. [Bloomberg Línea]
+- EUA: preços ao consumidor caíram em novembro, mas a inflação persiste; o Fed
+  elevou juros em 0,25 ponto e previu mais dois aumentos em 2027.
+  [CNN Brasil, Bloomberg Línea]
+- Dívida global chega a US$ 372 trilhões, com 2027 acendendo alerta por
+  vencimentos recordes. [Bloomberg Línea]
+- Venezuela retomou acesso a empréstimos do BID após quitar dívida de US$ 2,87
+  bilhões; títulos do país subiram 70%, mas incertezas sobre a dívida de
+  US$ 238 bilhões limitam os ganhos. [Times Brasil, Bloomberg Línea]
+- Milei proibiu o BC argentino de financiar o governo — regra que o Brasil
+  adotou em 1988. Ações argentinas ficaram baratas e atraem investidores.
+  [CNN Brasil, InvestNews]
+- Airbus A350 pode quebrar a exclusividade da Boeing nos jatos de grande porte
+  da American Airlines. [Bloomberg Línea]
 
+8. ESPORTES E MÍDIA
 --------------------------------------------------------------------------------
-8. SÍNTESE E PONTOS DE ATENÇÃO
+- Netflix superou Fox (e Amazon) e conquistou os direitos de transmissão das
+  Copas do Mundo masculinas de 2030 e 2034 nos EUA, em acordo avaliado entre
+  US$ 3,5 bilhões e US$ 4 bilhões. [Times Brasil, Valor, Bloomberg Línea]
+- Senado aprovou a regulamentação do streaming, com taxação de Netflix, Prime
+  Video e HBO Max. [Bloomberg Línea]
+- Brasil estreia na Copa do Mundo Feminina de 2027 contra a Nova Zelândia; a
+  premiação feminina pode pagar menos da metade da masculina. [Times Brasil,
+  Valor]
+- NBA planeja criar uma liga na Europa e busca investidores. [Times Brasil]
+
+9. TRABALHO E SOCIEDADE
 --------------------------------------------------------------------------------
-1) O mercado brasileiro vive um "alívio cauteloso": a escolha de Trabuco para a
-   Fazenda e a aprovação do ajuste fiscal melhoraram o humor, mas a trajetória da
-   dívida e o corte efetivo de gastos seguem como principais riscos.
-2) A inflação acima da meta e a atividade fraca colocam o BC em compasso de
-   espera, com debate sobre quando começará o ciclo de corte da Selic.
-3) A taxação de LCI/LCA/CRI/CRA muda a lógica da renda fixa isenta e deve
-   redirecionar recursos no início de 2027.
-4) O cenário externo é dominado pela volatilidade da IA (Nvidia, OpenAI), pela
-   alta de juros do Fed e pelo endividamento global recorde — fatores que afetam
-   diretamente o câmbio e os fluxos para emergentes.
-5) No radar corporativo: reestruturações (Raízen, Globo, CSN), disputas
-   tributárias (Mercado Livre) e consolidação (Mubadala/Kepler Weber, Panco/Nutrella).
-6) Riscos crescentes de cibersegurança e o avanço da IA sobre empregos e
-   criptografia aparecem como temas transversais em todas as fontes.
+- Escala 5x2/6x1: a PGR defendeu que o STF adie o início da redução da jornada
+  para dar mais tempo de adaptação às empresas; o Ministério do Trabalho
+  regulamentou a escala e o pagamento por hora, dia ou tarefa. Estudo aponta
+  impacto no custo da folha de pagamento. [Times Brasil, Valor, InvestNews]
+- CNI: oito em cada dez empresas industriais defendem o adiamento da reforma
+  tributária. [Times Brasil]
+- Classe média subiu a 42,8% na América Latina. [Bloomberg Línea]
+
+10. O QUE OBSERVAR NOS PRÓXIMOS DIAS
+--------------------------------------------------------------------------------
+- Execução e regulamentação do pacote fiscal e a reação dos juros longos.
+- Formação do novo ministério e o grau de pragmatismo da equipe econômica.
+- Impacto do fim da isenção de LCI/LCA/CRI/CRA nas emissões e na alocação dos
+  investidores.
+- Desdobramentos do caso Master e da disputa Caixa/BRB.
+- Temporada de resultados e a situação financeira de Raízen, CSN e Oncoclínicas.
+- Rumos da IA (Nvidia, OpenAI, DeepSeek) e a volatilidade das bolsas globais.
+- Inflação de alimentos, decisão do Copom e trajetória da Selic.
 
 ================================================================================
-Observação: resumo elaborado a partir das manchetes e textos disponíveis nas
-páginas iniciais dos cinco veículos na data indicada. Valores de mercado são
-referenciais e podem variar ao longo do pregão. Este material é informativo e
-não constitui recomendação de investimento.
+Observação: resumo elaborado a partir das manchetes e textos publicados nas
+páginas iniciais dos cinco sites na data indicada. Valores e variações podem
+divergir levemente entre as fontes e ao longo do pregão. Não constitui
+recomendação de investimento.
 ================================================================================

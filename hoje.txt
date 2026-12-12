@@ -1,44 +1,49 @@
 ================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
 Data da análise: 12/12/2026 (sábado)
-Mercado: B3 fechada; última referência consolidada no INVEST.txt
-(10-12/12/2026). Cotações da planilha: fechamento de 07/12/2026
-(última carga disponível).
+Mercado: B3 fechada em 12/12/2026. Última referência de notícias:
+10-12/12/2026 (INVEST.txt). Cotações da planilha: fechamento de
+07/12/2026 (última carga disponível); fundamentos/proventos:
+base Fundamentus de 19/10/2026.
 ================================================================
-Fontes: INVEST.txt (notícias consolidadas em 12/12/2026), CASAS.txt
-(recomendações das 10 casas, atualização de 11/12/2026), BESST.txt
-(ranking setorial, base 07/12/2026), dolar.txt (PTAX de 11/12/2026)
-e b3_completo_fundamentos.xlsx (preços de 07/12/2026; fundamentos e
-proventos preservados da base Fundamentus de 19/10/2026).
 
-Contexto rápido: Ibovespa 165.174 pts (-0,24%); dólar comercial R$ 5,75
-(-0,55%); Selic em 13,75% (Copom de 09/12); Fed elevou juros em 0,25 p.p.
-(faixa 4,00%-4,25%) e sinalizou mais altas em 2027; IPCA de novembro
-acelerou e superou a meta; IBC-Br de outubro subiu 0,1%, abaixo do
-esperado. O pacote fiscal foi promulgado, mas a execução e o corte efetivo
-de gastos seguem em aberto. O fim da isenção de IR para LCI/LCA/CRI/CRA
-muda a conta da renda fixa.
+Fontes usadas:
+- INVEST.txt — notícias consolidadas em 12/12/2026.
+- CASAS.txt — recomendações de 10 casas, atualização de 11/12/2026.
+- BESST.txt — ranking setorial, base 07/12/2026.
+- dolar.txt — PTAX oficial de 11/12/2026.
+- b3_completo_fundamentos.xlsx — aba Cotacoes_Atuais_B3.
+
+Contexto rápido: Ibovespa em 165.174 pts (-0,24%); dólar comercial em
+R$ 5,75; Selic em 13,75% (Copom de 09/12); Fed elevou juros em 0,25 p.p.
+(faixa 4,00%-4,25%) e sinalizou mais aperto em 2027; IPCA de novembro
+acelerou e superou a meta; IBC-Br de outubro subiu apenas 0,1%. O pacote
+fiscal foi promulgado, mas a execução e o corte efetivo de gastos seguem
+em aberto. O fim da isenção de IR para LCI/LCA/CRI/CRA muda a conta da
+renda fixa.
 
 ----------------------------------------------------------------
 1. RESPOSTA DIRETA: O QUE COMPRAR
 ----------------------------------------------------------------
-Para o perfil conservador, manter o núcleo defensivo e priorizar liquidez:
+Para o perfil conservador, manter o núcleo defensivo e priorizar
+liquidez:
 
   70% em renda fixa
-    40% Tesouro Selic (ou CDB com liquidez diária, se o rendimento
-        líquido superar o do Tesouro)
-    30% Tesouro IPCA+ (juro real perto de 6,9%), preferencialmente
-        levando ao vencimento; se não puder carregar, reduzir duration
+    40% Tesouro Selic (ou CDB de banco sólido com liquidez diária e
+        proteção do FGC, se o rendimento líquido superar o do Tesouro)
+    30% Tesouro IPCA+ (com taxa real atrativa; confirmar a taxa do dia),
+        preferencialmente levando ao vencimento. Se não puder carregar
+        até o vencimento, reduzir a duration.
 
   30% em ações defensivas / qualidade
-    11% ISAE4 — transmissão, receita contratada/regulada
+    11% ISAE4 — transmissão de energia, receita contratada/regulada
     10% CMIG4 — energia regulada, maior liquidez
      9% PSSA3 — seguros, ROE alto e payout coberto
 
-Se a escolha for uma única ação: CMIG4, mantendo o limite de 10%-12% da
+Se a escolha for uma única ação: CMIG4, com limite de 10%-12% da
 carteira total.
-Se 30% em ações for desconfortável, usar 20% em ações (ISAE4 7%, CMIG4 7%
-e PSSA3 6%) e 80% em renda fixa.
+Se 30% em ações for desconfortável, usar 20% em ações (ISAE4 7%,
+CMIG4 7% e PSSA3 6%) e 80% em renda fixa.
 
 Fechamento de 07/12/2026 e indicadores (planilha):
   Ativo  Peso  Preço(R$)  Var% dia  P/L*  P/VP*  DY%*  ROE%*  Payout**
@@ -46,128 +51,138 @@ Fechamento de 07/12/2026 e indicadores (planilha):
   CMIG4  10%   11,16      +1,00%    7,15  1,13    9,04  15,75  64,7%
   PSSA3   9%   41,58      -0,62%    7,56  1,73    7,16  22,84  54,2%
 
-  * P/L, P/VP e DY: colunas da planilha (base Fundamentus 19/10/2026).
-    ** Payout = proventos 12m ÷ LPA. Preço e variação: fechamento de
-    07/12/2026. Pequenas diferenças entre preço e múltiplos podem refletir
-    a data de cálculo de cada coluna; confirmar cotação e múltiplos antes
-    da ordem.
+  * P/L, P/VP e DY: colunas da planilha. P/L e DY foram recalculados
+    com o preço de 07/12/2026; fundamentos/proventos vêm da base de
+    19/10/2026. Pequenas diferenças podem refletir a data de cálculo.
+  ** Payout = proventos de 12 meses ÷ LPA (dados da planilha).
 
-  Arredondar para lotes inteiros; a sobra vai para Tesouro Selic.
-  Manter entrada fracionada em 40% / 30% / 30% e usar ordens limitadas.
-  Evitar ordens a mercado, principalmente em dias de notícia fiscal.
+Execução:
+- Arredondar para lotes inteiros; a sobra vai para o Tesouro Selic.
+- Entrar em três tranches (40% / 30% / 30%) e usar ordens limitadas.
+- Evitar ordens a mercado, principalmente em dias de notícia fiscal.
+- Confirmar cotação, data-ex, payout e últimos resultados antes da ordem.
 
-Não comprar PETR4 apenas pelo dividendo: o petróleo caiu mais de 7% em uma
-sessão recente e a ação recuou 3,94%; risco de commodity, capex e política
-de preços não combina com perfil conservador. Não comprar LCI/LCA/CRI/CRA
-apenas pela isenção: o fim do benefício foi aprovado; comparar sempre o
-rendimento líquido com Tesouro Selic/IPCA+.
+Não comprar PETR4 apenas pelo dividendo: o petróleo caiu mais de 7% em
+uma sessão recente e a ação recuou 3,94%; risco de commodity, capex e
+política de preços não combina com preservação de capital.
+Não comprar LCI/LCA/CRI/CRA apenas pela isenção: o fim do benefício
+foi aprovado; comparar sempre o rendimento líquido com Tesouro Selic e
+Tesouro IPCA+.
 
 ----------------------------------------------------------------
 2. POR QUE ESSA ALOCAÇÃO
 ----------------------------------------------------------------
 2.1 Cenário (revisado em 12/12/2026)
-- Fiscal: o Congresso promulgou a emenda constitucional do pacote fiscal;
-  a Câmara aprovou o projeto em segundo turno e rejeitou mudanças do Senado
-  sobre bancos e big techs. O mercado viu avanço, mas ainda dúvida do corte
-  efetivo de gastos e da trajetória da dívida. A indicação de Trabuco para
-  a Fazenda trouxe alívio e casas como Bradesco BBI e Kapitalo elevaram
-  exposição ao Brasil, mas ele dependerá de Lula para decisões impopulares.
+- Fiscal: o Congresso promulgou a emenda constitucional do pacote
+  fiscal; a Câmara aprovou o texto em segundo turno e rejeitou mudanças
+  do Senado sobre bancos e big techs. O mercado viu avanço, mas ainda
+  dúvida do corte efetivo de gastos e da trajetória da dívida. A
+  indicação de Trabuco para a Fazenda trouxe alívio, e casas como o
+  Bradesco BBI mantiveram visão construtiva para o Brasil, mas ele
+  dependerá de Lula para decisões impopulares.
 - Inflação e atividade: o IPCA de novembro acelerou, pressionado por
-  alimentos e bebidas, e superou a meta; o IBC-Br de outubro subiu apenas
-  0,1%, abaixo do esperado. O quadro é de inflação alta com atividade fraca,
-  o que mantém o BC cauteloso.
-- Juros: o Copom manteve a Selic em 13,75% em 09/12; o mercado afastou o
-  temor de alta e passou a debater corte mais cedo, mas o Fed elevou juros
-  em 0,25 p.p. e sinalizou mais aperto em 2027. Juros altos mantêm o
-  carregamento da renda fixa atrativo e pressionam utilities e ações de
-  crescimento.
+  alimentos e bebidas, e superou a meta; o IBC-Br de outubro subiu
+  apenas 0,1%, abaixo do esperado. É um quadro de inflação alta com
+  atividade fraca, que mantém o BC cauteloso.
+- Juros: o Copom manteve a Selic em 13,75% em 09/12. O mercado afastou
+  o temor de alta e passou a debater corte mais cedo, mas o Fed elevou
+  juros e sinalizou mais aperto em 2027. Juros altos mantêm o
+  carregamento da renda fixa atrativo e pressionam utilities e ações
+  de crescimento.
 - Renda fixa: com o fim da isenção de LCI/LCA/CRI/CRA, o Tesouro Direto
-  (Selic e IPCA+, ainda isentos) ganha vantagem relativa para o conservador.
-  O Tesouro IPCA+ com juro real perto de 6,9% segue como âncora de longo
-  prazo; o Tesouro Selic é a reserva de liquidez.
-- Ações: o Ibovespa está em 165.174 pts, o dólar em R$ 5,75 e o ambiente
-  externo segue volatil: Fed mais duro, dúvidas sobre a sustentabilidade
-  dos investimentos em IA, petróleo com queda de mais de 7% em uma sessão e
-  dívida global recorde. Isso favorece receita previsível, baixo beta e
-  dividendos cobertos, não commodities ou crescimento.
-- Casas: o consenso de qualidade inclui ITUB4, SBSP3 e EMBJ3, mas, para o
-  recorte conservador, a combinação ISAE4/CMIG4/PSSA3 mantém menor beta,
-  receita mais previsível e menor dependência do ciclo de crédito. A
-  proposta de elevar a CSLL dos bancos de 20% para 25% reforça a cautela
-  com ITUB4, BBDC4 e BBAS3.
+  (Selic e IPCA+, ainda isentos) ganha vantagem relativa para o
+  conservador. O Tesouro Selic é a reserva de liquidez; o Tesouro IPCA+
+  é a âncora de longo prazo, desde que levado ao vencimento.
+- Ações: com Ibovespa em 165.174 pts, dólar em R$ 5,75 e ambiente
+  externo volátil (Fed mais duro, dúvidas sobre a sustentabilidade dos
+  investimentos em IA, petróleo em queda e dívida global recorde),
+  favorecem receita previsível, baixo beta e dividendos cobertos, não
+  commodities ou crescimento.
+- Casas: o consenso de qualidade inclui ITUB4, SBSP3 e EMBJ3, mas, para
+  o recorte conservador, a combinação ISAE4/CMIG4/PSSA3 mantém menor
+  beta, receita mais previsível e menor dependência do ciclo de crédito.
+  A proposta de elevar a CSLL dos bancos de 20% para 25% reforça a
+  cautela com ITUB4, BBDC4 e BBAS3.
 
 2.2 Por que cada ação
-- ISAE4: transmissão com receita contratada/regulada, P/L 6,57, P/VP 0,83,
-  DY 7,75%, ROE 12,71% e payout 50,9% (preço 07/12). É o nome mais
-  consensual dos três nas carteiras de dividendos (Ágora Top 10 e
-  Dividendos, Santander Dividendos, Genial Top Ações e BB Dividendos). O
-  desconto sobre o valor patrimonial dá margem de segurança; a receita
-  previsível justifica o maior peso. Risco: revisões tarifárias e liquidez
-  menor (3,06 milhões de ações em 07/12).
-- CMIG4: utility regulada, P/L 7,15, P/VP 1,13, DY 9,04%, ROE 15,75% e
-  payout 64,7% (preço 07/12). É a melhor do setor de energia no ranking
-  BESST por equilíbrio de métricas, com boa escala e liquidez (14,6 milhões
-  em 07/12). Receita previsível e menor sensibilidade a commodity/câmbio.
+- ISAE4: transmissão com receita contratada/regulada; P/L 6,57,
+  P/VP 0,83, DY 7,75%, ROE 12,71% e payout 50,9% (preço 07/12). É o
+  nome mais consensual dos três nas carteiras de dividendos (Ágora
+  Top 10 e Dividendos, Santander Dividendos, Genial Top Ações e BB
+  Dividendos). O desconto sobre o valor patrimonial dá margem de
+  segurança; a receita previsível justifica o maior peso.
+  Risco: revisões tarifárias e liquidez menor (3,06 milhões de ações
+  negociadas em 07/12).
+- CMIG4: utility regulada; P/L 7,15, P/VP 1,13, DY 9,04%, ROE 15,75%
+  e payout 64,7% (preço 07/12). É a melhor do setor de energia no
+  ranking BESST por equilíbrio de métricas, com boa escala e liquidez
+  (14,6 milhões de ações em 07/12). Receita previsível e menor
+  sensibilidade a commodity/câmbio.
   Risco: controle estatal e decisões políticas/regulatórias.
 - PSSA3: seguradora com ROE 22,84%, P/L 7,56, DY 7,16% e payout 54,2%
-  (preço 07/12). Aparece no Top 10 e na carteira de dividendos da Safra e
-  na carteira de dividendos do BTG. O ROE alto e o payout coberto
-  justificam o peso. Risco: sinistralidade, ciclo financeiro e liquidez
-  inferior (1,78 milhão em 07/12).
+  (preço 07/12). Aparece no Top 10 e na carteira de dividendos da Safra
+  e na carteira de dividendos do BTG. O ROE alto e o payout coberto
+  justificam o peso.
+  Risco: sinistralidade, ciclo financeiro e liquidez inferior
+  (1,78 milhão de ações em 07/12).
 
 2.3 Por que não os alternativos
-- ITUB4: boa qualidade (ROE 22,45%, P/L 9,43, DY 7,96%, payout 75,0%), mas
-  é mais sensível ao ciclo de crédito e à inadimplência, e agora está
-  diretamente afetado pela proposta de alta da CSLL dos bancos. Fica para
-  perfil moderado.
-- SBSP3: consenso forte e DY de 12,07%, mas P/VP de 2,24 e payout de 152%
-  na base (proventos 12m de R$ 3,4639 sobre LPA de R$ 2,2762), o que não é
-  sustentável/repetível; além de exigir capex e ter risco regulatório.
-  Serve como alternativa, não como núcleo conservador.
-- VIVT3: DY de 7,31%, mas payout de 124% na base e crescimento limitado;
-  não é a melhor relação risco/retorno para conservador.
-- BBSE3: DY de 12,78% e ROE de 84,38%, mas P/VP de 6,40 e resultado muito
-  dependente do ciclo de seguros; menor margem de segurança.
-- PETR4 e VALE3: bom dividendo/valuation em alguns momentos, porém o risco
-  de commodity, política de preços e ciclo global não combina com
+- ITUB4: boa qualidade (ROE 22,45%, P/L 9,43, DY 7,96%, payout 75,0%),
+  mas é mais sensível ao ciclo de crédito e à inadimplência, e está
+  diretamente afetado pela alta da CSLL dos bancos. Fica para perfil
+  moderado.
+- SBSP3: consenso forte e DY de 12,07%, mas P/VP de 2,24 e payout de
+  152,2% na base (proventos de 12 meses de R$ 3,4639 sobre LPA de
+  R$ 2,2762), o que não é sustentável/repetível; além de exigir capex e
+  ter risco regulatório. Serve como alternativa, não como núcleo.
+- VIVT3: DY de 7,31%, mas payout de 124,1% na base e crescimento
+  limitado; não é a melhor relação risco/retorno para conservador.
+- BBSE3: DY de 12,78% e ROE de 84,38%, mas P/VP de 6,40 e payout de
+  97,0%; resultado muito dependente do ciclo de seguros e menor margem
+  de segurança.
+- TAEE11: boa transmissora (DY 7,73%, ROE 20,14%, payout 64,1%), porém
+  liquidez menor e P/VP 1,67. É alternativa dentro do setor, não
+  substitui ISAE4 na primeira escolha.
+- PETR4 e VALE3: bom dividendo/valuation em alguns momentos, porém o
+  risco de commodity, política de preços e ciclo global não combina com
   preservação de capital. PETR4 caiu 3,94% na última referência.
-- Small caps ilíquidas, cripto e papéis muito sensíveis a juros ficam fora
-  do perfil conservador.
+- Small caps ilíquidas, cripto e papéis muito sensíveis a juros ficam
+  fora do perfil conservador.
 
 ----------------------------------------------------------------
 3. RISCOS
 ----------------------------------------------------------------
 - Fiscal/político: o pacote foi promulgado, mas ainda depende de
-  regulamentação e de execução; há risco de desidratação, atraso ou
-  dificuldade de cortar gastos. A dívida bruta elevada e o dólar perto de
-  R$ 5,75 mantêm o prêmio de risco. A atuação de Trabuco na Fazenda ainda
-  será testada em decisões impopulares.
-- Inflação e juros: IPCA acima da meta e Selic em 13,75% podem manter os
-  juros altos por mais tempo, pressionando utilities e ações de
+  regulamentação e execução; há risco de desidratação, atraso ou
+  dificuldade de cortar gastos. A dívida bruta elevada e o dólar perto
+  de R$ 5,75 mantêm o prêmio de risco. A atuação de Trabuco na Fazenda
+  ainda será testada em decisões impopulares.
+- Inflação e juros: IPCA acima da meta e Selic em 13,75% podem manter
+  os juros altos por mais tempo, pressionando utilities e ações de
   crescimento. O Tesouro IPCA+ longo sofre marcação a mercado se o
   investidor vender antes do vencimento.
 - Exterior: o Fed elevou juros e sinalizou mais altas em 2027; a
-  volatilidade da IA, a queda do petróleo e a dívida global recorde podem
-  aumentar a aversão a risco e pressionar o câmbio e os fluxos para
-  emergentes.
-- Tributário: o fim da isenção de LCI/LCA/CRI/CRA reduz o atrativo desses
-  papéis; o aumento da CSLL afeta bancos; mudanças na tributação de
-  investimentos podem reduzir o retorno líquido. Recalcular o líquido antes
-  de cada aplicação.
-- Regulatório: CMIG4 tem controle estatal e risco de decisões políticas;
-  ISAE4 depende de revisões tarifárias; PSSA3 está sujeita a sinistralidade
-  e regulação do setor de seguros.
-- Dividendos: payout pode cair se o lucro recuar; proventos passados não se
-  repetem automaticamente. Nomes com payout acima de 100% (SBSP3, VIVT3,
-  ALOS3) exigem cautela extra.
+  volatilidade da IA, a queda do petróleo e a dívida global recorde
+  podem aumentar a aversão a risco e pressionar o câmbio e os fluxos
+  para emergentes.
+- Tributário: o fim da isenção de LCI/LCA/CRI/CRA reduz o atrativo
+  desses papéis; a alta da CSLL afeta bancos; mudanças na tributação
+  de investimentos podem reduzir o retorno líquido. Recalcular o
+  líquido antes de cada aplicação.
+- Regulatório: CMIG4 tem controle estatal e risco de decisões
+  políticas; ISAE4 depende de revisões tarifárias; PSSA3 está sujeita a
+  sinistralidade e regulação do setor de seguros.
+- Dividendos: payout pode cair se o lucro recuar; proventos passados
+  não se repetem automaticamente. Nomes com payout acima de 100%
+  (SBSP3, VIVT3, ALOS3, CPLE3) exigem cautela extra.
 - Liquidez e execução: ISAE4 e PSSA3 têm liquidez menor; usar ordens
-  limitadas e evitar comprar em dias de notícia fiscal. PSSA3 negocia
+  limitadas e evitar comprar em dias de notícia fiscal. PSSA3 negociou
   cerca de 1,78 milhão de ações/dia na base.
 - Concentração: 30% em três ações ainda é risco relevante. Se houver
   necessidade de liquidez em até 12 meses, aumentar a renda fixa.
 - Dados: preços de fechamento de 07/12/2026 (planilha); notícias até
-  12/12/2026. Confirmar cotação, data-ex, payout e resultados antes da
-  ordem.
+  12/12/2026. Há defasagem entre a cotação e a data da análise;
+  confirmar preço, data-ex, payout e resultados antes da ordem.
 
 ----------------------------------------------------------------
 4. GATILHOS DE REVISÃO
@@ -176,10 +191,10 @@ rendimento líquido com Tesouro Selic/IPCA+.
   queda dos juros longos e dados de atividade melhores. Nesse caso, a
   parcela de ações pode subir para até 35%, priorizando ITUB4 ou SBSP3
   (qualidade/liquidez), mantendo o perfil conservador.
-- Piora: pacote desidratado ou travado na regulamentação, dólar acima de
-  R$ 5,80 por vários dias, petróleo em queda prolongada, corte de
-  guidance/dividendos, piora de crédito ou Fed mais hawkish. Nesse caso,
-  reduzir ações para 20% ou manter 100% em renda fixa até clareza.
+- Piora: pacote desidratado ou travado na regulamentação, dólar acima
+  de R$ 5,80 por vários dias, petróleo em queda prolongada, corte de
+  guidance/dividendos, piora de crédito ou Fed mais hawkish. Nesse
+  caso, reduzir ações para 20% ou manter 100% em renda fixa até clareza.
 - Próximos eventos: regulamentação e execução do pacote fiscal, IPCA e
   IBC-Br, votação do Orçamento de 2027 (até 17/12), recesso (22/12),
   próxima decisão do Copom em 2027 e temporada de resultados. Sem
@@ -189,13 +204,13 @@ rendimento líquido com Tesouro Selic/IPCA+.
 ----------------------------------------------------------------
 5. DISCLAIMER
 ----------------------------------------------------------------
-Conteúdo informativo e educacional, não é recomendação personalizada de
-investimento. Rentabilidade passada não garante resultado futuro. Faça
-suitability, diversifique e consulte profissional certificado antes de
-investir.
+Conteúdo informativo e educacional, não é recomendação personalizada
+de investimento. Rentabilidade passada não garante resultado futuro.
+Faça suitability, diversifique e consulte profissional certificado
+antes de investir.
 
 Atualização 12/12/2026 (sábado): análise refeita com as notícias de
-10-12/12/2026 e os números da planilha (fechamento de 07/12/2026). O trio
-defensivo foi mantido; o peso da ISAE4 foi levemente elevado por ser o nome
-mais consensual e com maior desconto sobre o valor patrimonial. Revalidar
-preços e notícias antes de executar ordens.
+10-12/12/2026 e os números da planilha (fechamento de 07/12/2026). O
+trio defensivo foi mantido; o peso da ISAE4 foi levemente elevado por
+ser o nome mais consensual e com maior desconto sobre o valor
+patrimonial. Revalidar preços e notícias antes de executar ordens.
