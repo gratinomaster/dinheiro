@@ -1,16 +1,15 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-13 02:12 BRT (13/12/2026 05:12 UTC)
+Data/hora da verificação: 2026-12-13 05:20 BRT (13/12/2026 08:20 UTC)
 
-Solicitação executada: "Atualize os 2 arquivos de textos que estão no meu
-computador e a planilha do excel com informações de hoje." (rotina automática
-de verificação e atualização dos arquivos de texto e da planilha Excel).
+Solicitação executada: "oi, tudo bem?" (rotina automática de verificação e
+atualização dos arquivos de texto e da planilha Excel).
 
 Conteúdo verificado (raiz):
 - BESST.txt: ranking setorial de ações (B3), data de referência 10/12/2026
   (dados de mercado/fundamentos de 07/12/2026). Mantido.
 - CASAS.txt: recomendações consolidadas das 10 casas, atualização
-  2026-12-11 21:36:08 UTC. Mantido.
-- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 09/12/2026; nenhuma
+  2026-12-13 00:32 BRT. Mantido.
+- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 12/12/2026; nenhuma
   exclusão confirmada. Mantido.
 - INVEST.txt: resumo consolidado de notícias de mercado (referências de
   10 a 12/12/2026). Mantido.
@@ -24,7 +23,7 @@ Conteúdo verificado (raiz):
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (13/12/2026, domingo, 02:12 BRT):
+Ações realizadas nesta execução (13/12/2026, domingo, 05:20 BRT):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
 - Reconsultada a API PTAX/Olinda do BCB: não há cotação para 12/12/2026 nem
   para 13/12/2026 (fim de semana; retorno vazio). Confirmado o último
@@ -34,11 +33,11 @@ Ações realizadas nesta execução (13/12/2026, domingo, 02:12 BRT):
   Ibovespa 165.174,38 pts (-0,24% / -391,62 pts vs 10/12); dólar comercial
   R$ 5,7755; euro comercial R$ 6,2073. Nenhum dado novo além de 11/12/2026.
 - dolar.txt atualizado na raiz com o novo horário de verificação
-  (02:12 BRT de 13/12/2026) e a confirmação de que, no fim de semana, os
+  (05:20 BRT de 13/12/2026) e a confirmação de que, no fim de semana, os
   dados de 11/12/2026 seguem como última referência; histórico preservado.
 - b3_completo_fundamentos.xlsx atualizado na aba Resumo com o novo horário
-  de verificação e referências de 11-13/12/2026; abas, fórmulas e dados
-  históricos preservados.
+  de verificação e referências de 11-13/12/2026; abas, fórmulas, cotações e
+  dados históricos preservados.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
 - Nenhum outro arquivo alterado (análises de mercado datadas mantidas sem
   fabricar dados novos; cotações da planilha preservadas).
