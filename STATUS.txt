@@ -1,8 +1,9 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-12 16:04 BRT (12/12/2026 19:04 UTC)
+Data/hora da verificação: 2026-12-13 02:12 BRT (13/12/2026 05:12 UTC)
 
-Solicitação executada: "oi, tudo bem?" (rotina automática de verificação e
-atualização dos arquivos de texto e da planilha Excel).
+Solicitação executada: "Atualize os 2 arquivos de textos que estão no meu
+computador e a planilha do excel com informações de hoje." (rotina automática
+de verificação e atualização dos arquivos de texto e da planilha Excel).
 
 Conteúdo verificado (raiz):
 - BESST.txt: ranking setorial de ações (B3), data de referência 10/12/2026
@@ -17,25 +18,26 @@ Conteúdo verificado (raiz):
   12/12/2026. Mantido.
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
   tickers; abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo). Metadados
-  atualizados (sem apagar abas, fórmulas ou dados históricos).
-- dolar.txt: ATUALIZADO nesta execução (horário de verificação).
+  da aba Resumo atualizados para 13/12/2026 (sem apagar abas, fórmulas ou
+  dados históricos).
+- dolar.txt: ATUALIZADO nesta execução (horário de verificação de 13/12/2026).
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (12/12/2026, sábado, 16:04 BRT):
+Ações realizadas nesta execução (13/12/2026, domingo, 02:12 BRT):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
-- Reconsultada a API PTAX/Olinda do BCB: não há cotação para 12/12/2026
-  (fim de semana; retorno vazio). Confirmado o último Fechamento PTAX
-  oficial, de 11/12/2026: USD venda R$ 5,7407 / compra R$ 5,7401; EUR
-  venda R$ 6,1919 / compra R$ 6,1901 (paridade 1,0786).
+- Reconsultada a API PTAX/Olinda do BCB: não há cotação para 12/12/2026 nem
+  para 13/12/2026 (fim de semana; retorno vazio). Confirmado o último
+  Fechamento PTAX oficial, de 11/12/2026: USD venda R$ 5,7407 / compra
+  R$ 5,7401; EUR venda R$ 6,1919 / compra R$ 6,1901 (paridade 1,0786).
 - Reconferidos, via Yahoo Finance, os fechamentos de 11/12/2026:
   Ibovespa 165.174,38 pts (-0,24% / -391,62 pts vs 10/12); dólar comercial
   R$ 5,7755; euro comercial R$ 6,2073. Nenhum dado novo além de 11/12/2026.
 - dolar.txt atualizado na raiz com o novo horário de verificação
-  (16:04 BRT) e a confirmação de que, no fim de semana, os dados de
-  11/12/2026 seguem como última referência; histórico preservado.
+  (02:12 BRT de 13/12/2026) e a confirmação de que, no fim de semana, os
+  dados de 11/12/2026 seguem como última referência; histórico preservado.
 - b3_completo_fundamentos.xlsx atualizado na aba Resumo com o novo horário
-  de verificação e referências de 11-12/12/2026; abas, fórmulas e dados
+  de verificação e referências de 11-13/12/2026; abas, fórmulas e dados
   históricos preservados.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
 - Nenhum outro arquivo alterado (análises de mercado datadas mantidas sem
