@@ -1,17 +1,19 @@
 ================================================================================
 BESST — MELHOR ATIVO POR SETOR (B3)
+Relatório comparativo de fundamentos — Bancos, Energia, Saneamento, Seguros e
+Telecomunicações
 ================================================================================
-Gerado em: 13/12/2026
-Fontes locais:
+Gerado em: 14/12/2026
+Fontes locais processadas:
 - INVEST.txt — resumo consolidado de notícias de investimentos e economia
   (consolidação de 12/12/2026).
 - b3_completo_fundamentos.xlsx — aba "Cotacoes_Atuais_B3" (1.928 linhas).
   Cotações de 07/12/2026; fundamentos/proventos preservados da base Fundamentus
-  de 19/10/2026, conforme metadados da aba "Resumo" (atualizada em 13/12/2026).
+  de 19/10/2026, conforme metadados da aba "Resumo" (atualizada em 14/12/2026).
 
-Classificação setorial: colunas "Setor" e "Subsetor" do XLSX, com filtro
-Tipo=stock. A base inclui units nesse tipo (ex.: BPAC11, ENGI11 e BRBI11).
-Universo por categoria:
+Classificação setorial: colunas "Setor" e "Subsetor" do XLSX, filtro Tipo=stock.
+A base inclui units nesse tipo (ex.: BPAC11, ENGI11, BRBI11).
+Universo identificado por categoria:
 - Bancos:           20 ativos (Finance / Bancos + Bancos Diversificados)
 - Energia:          25 ativos (Utilities / Energia Elétrica)
 - Saneamento:        4 ativos (Utilities / Água e Saneamento)
@@ -19,15 +21,16 @@ Universo por categoria:
                      Resseguros + Resseguradoras)
 - Telecomunicações:  4 ativos (Communications / Telecomunicações)
 
-Métricas usadas: P/L, P/VP, Dividend Yield (DY %), ROE (%), LPA (R$) e
-Market Cap (R$). A planilha NÃO possui colunas de margens (bruta, EBITDA ou
-líquida); por isso, a análise usa apenas as métricas efetivamente disponíveis.
-Nenhum dado ausente foi fabricado.
+Métricas efetivamente disponíveis na planilha: P/L, P/VP, Dividend Yield (DY %),
+ROE (%), LPA (R$) e Market Cap (R$).
+OBSERVAÇÃO SOBRE MARGENS: a planilha NÃO possui colunas de margens (bruta,
+EBITDA ou líquida). Como não há esse dado na fonte, a análise usa apenas as
+métricas disponíveis. Nenhum dado ausente foi estimado ou fabricado.
 
 Critério quantitativo: ranking combinado (menor score = melhor) por DY (maior
 melhor), ROE (maior melhor), P/L (menor melhor, apenas >0) e P/VP (menor melhor,
 apenas >0). P/L ou P/VP negativos/nulos recebem a pior posição. O score é uma
-triagem; a escolha final pondera qualidade, escala, liquidez e riscos.
+triagem objetiva; a escolha final pondera qualidade, escala, liquidez e riscos.
 
 CONTEXTO (INVEST.txt, 12/12/2026): a semana foi marcada pela promulgação do
 ajuste fiscal, com corte de emendas/despesas e aumento da tributação de bancos
@@ -149,8 +152,16 @@ Saneamento        SBSP3     6    12,61    2,24   12,07%   17,80%   2,2762   R$10
 Seguros           BBSE3    10    7,59     6,40   12,78%   84,38%   4,6738   R$69,11B
 Telecomunicações  VIVT3     7    16,97    1,71   7,31%    10,05%   2,0528   R$111,08B
 
+DESTAQUES DE VALOR (alternativas por múltiplo/DY)
+Setor             Ativo   Score  P/L      P/VP   DY       ROE      LPA      Market Cap
+Bancos            BAZA3    23    3,85     0,47   19,02%   12,14%   15,3768  R$3,50B
+Energia           CEEB3    27    7,91     1,42   12,91%   17,94%   5,6901   R$11,94B
+Seguros           WIZC3     8    5,13     1,37   9,58%    26,78%   1,2799   R$1,09B
+
 Observações finais:
 - O ranking quantitativo é uma triagem, não recomendação de investimento.
+- Não há colunas de margens na planilha; a comparação limita-se a P/L, P/VP,
+  DY, ROE, LPA e Market Cap, sem fabricar dados ausentes.
 - Verificar liquidez, endividamento, payout, regulação e efeitos do pacote
   fiscal (CSLL/IOF/tributação de bancos) antes de decidir.
 - Tickers fracionários (sufixo F) não foram considerados. Units sem subsetor
