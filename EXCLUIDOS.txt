@@ -1,32 +1,50 @@
-RELATÓRIO DE EXCLUSÕES - VERIFICAÇÃO DE OPA / RECUPERAÇÃO JUDICIAL / RECUPERAÇÃO EXTRAJUDICIAL / FALÊNCIA
-Data da verificação: 2026-12-12
-Arquivo analisado: b3_completo_fundamentos.xlsx (abas: B3_Ticker_Produtos, Cotacoes_Atuais_B3, Resumo)
+Nenhuma empresa foi excluída da planilha b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3).
 
-RESULTADO: NENHUMA EMPRESA EXCLUÍDA.
+Justificativa (resumo da verificação realizada em 2026-12-14, horário UTC):
+- Foram analisadas as ações/unidades listadas na aba "Cotacoes_Atuais_B3" do arquivo b3_completo_fundamentos.xlsx.
+- Foram consultadas fontes oficiais e páginas públicas (CVM/SRE, B3/Plantão de Notícias, páginas de companhias e comunicados publicados), com buscas na web e acesso a documentos citados.
+- Não foram identificadas, entre os tickers presentes na planilha, empresas com situação de (1) OPA em andamento/vigente, (2) Recuperação Judicial em andamento, (3) Recuperação Extrajudicial em andamento ou (4) Falência decretada, conforme os critérios abaixo.
 
-Nenhuma empresa da planilha foi confirmada, por fonte oficial vigente na data desta verificação, em:
-(1) OPA em andamento/vigente;
-(2) Recuperação judicial em andamento;
-(3) Recuperação extrajudicial em andamento;
-(4) Falência decretada.
+Critérios aplicados (respeitados):
+- Não exclusão por rumores/notícias sem confirmação.
+- Não exclusão de OPAs encerradas/canceladas/indeferidas (não foram identificadas OPAs vigentes aplicáveis a tickers da planilha).
+- Não exclusão de empresas que já encerraram recuperação judicial, salvo falência decretada (ex.: AMERICANAS S.A. - AMER3 teve recuperação judicial encerrada por sentença em 19/10/2026, sujeita a recursos; sem falência decretada vigente informada; não excluída).
+- Não exclusão de empresas que já encerraram recuperação extrajudicial (nenhum caso aplicável identificado na planilha).
+- Não foram alterados demais ativos; estrutura/abas não foram modificadas.
 
-FONTES OFICIAIS CONSULTADAS (com data de confirmação: 2026-12-12):
-- B3 (Plantão de Notícias / Emissores em Situação Especial, 11/09/2026): https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775
-  Lista RJ: AMBIPAR (AMBP) 22/10/2025; AGROGALAXY (AGXY) 19/09/2024; AMERICANAS (AMER) 19/01/2023; CONTAX (CTAX) 08/06/2022; BARDELLA (BDLL) 31/07/2019; BOMBRIL (BOBR) 10/02/2025; ESTRELA (ESTR) 21/05/2026; FICTORALIMEN (FICT) 27/02/2026; GRUPO TOKY (TOKY) 13/05/2026; HOTEIS OTHON (HOOT) 29/11/2018; JOAO FORTES (JFEN) 29/04/2020; LE BISCUIT (LLBI) 30/04/2026; NEXPE (NEXP) 14/02/2023; OI (OIBR) 03/03/2023; OSX BRASIL (OSXB) 23/01/2024; PARANAPANEMA (PMAM) 30/11/2022; PET MANGUINH (RPMG) 24/01/2013; ROSSI RESID (RSID) 21/09/2022; SANTANENSE (CTSA) 09/05/2024; CASAS BAHIA (BHIA) 18/08/2026.
-  Lista RE: BRASKEM (BRKM) 25/08/2026; LUPATECH (LUPA) 27/05/2026; TEX RENAUX (TXRX) 01/03/2019; P.ACUCAR-CBD (PCAR) 11/03/2026; ONCOCLINICAS (ONCO) 15/07/2026; ALLIAR (AALR) 06/08/2026.
-  Nenhum desses tickers (exceto AMER, ver abaixo) consta na planilha Cotacoes_Atuais_B3.
-- CVM - OPAs registradas em 2026 (posição 2026-12-12): 0 ofertas registradas. https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
-- CVM - OPAs em análise (posição 2026-12-12): 0 ofertas em análise. https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
+Observações específicas (tickers checados com atenção):
+1) AMER3 — AMERICANAS S.A.
+- Situação: Recuperação Judicial encerrada (sentença do Juízo da 4ª Vara Empresarial do Rio de Janeiro em 19/10/2026, decretando encerramento do processo de RJ do Grupo Americanas, com cumprimento de obrigações previstas no PRJ para vencimentos em até 2 anos após homologação; sentença sujeita a recursos). Não há indicação de falência decretada vigente decorrente desse processo no material consultado.
+- Fontes oficiais/consultadas (exemplos):
+  - Fato Relevante/Comunicado da Companhia (encerramento da RJ), divulgado em 19/10/2026: https://siteempresas.bovespa.com.br/DWL/FormDetalheDownload.asp?prot=1578480&site=C (e cópias em páginas da CVM/B3 conforme citado no fato relevante)
+  - Sentença (integral) anexa/publicada no contexto do fato relevante: https://arq.migalhas.com.br/arquivos/2026/10/93990c54_sentenca-americanas.pdf
+  - Divulgação de Resultados 3T26 (referência ao encerramento da RJ): https://www.rad.cvm.gov.br/ENETWeb/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=ext&descTipo=IPE&numProtocolo=1588037
+  - Cobertura jornalística com referência à decisão (para contexto): https://economia.uol.com.br/noticias/redacao/2026/10/19/justica-do-rio-encerra-recuperacao-judicial-da-americanas.ghtm
+- Data da confirmação: 2026-12-14 (consulta às fontes acima).
 
-VERIFICAÇÕES ESPECÍFICAS (empresas presentes na planilha, NÃO excluídas):
-- AMER3 / AMER3F (AMERICANAS S.A.): constava em RJ na lista B3 de 11/09/2026, porém a recuperação judicial foi ENCERRADA por sentença da 4ª Vara Empresarial do RJ (proc. 0803087-20.2023.8.19.0001) em 19/10/2026; fato relevante CVM/RAD (protocolo 1578480, 19/10/2026). Situação não vigente -> NÃO excluída. Fonte: https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numProtocolo=1578480&descTipo=IPE&CodigoInstituicao=1
-- LIGT3 / LIGT3F (LIGHT S.A.): RJ ENCERRADA por sentença da 3ª Vara Empresarial do RJ (proc. 0843430-58.2023.8.19.0001) em 09/09/2026; fato relevante CVM/RAD (protocolo 1566458, 09/09/2026). Já ausente da lista B3 de 11/09/2026. Situação não vigente -> NÃO excluída. Fonte: https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numProtocolo=1566458&descTipo=IPE&CodigoInstituicao=1
-- AZUL3 / AZUL3F / AZUL97 / AZUL98 / AZUL99 (AZUL S.A.): reestruturação via Chapter 11 (EUA) concluída; não consta como RJ/RE/falência no Brasil na lista oficial B3 de situação especial (11/09/2026). Sem OPA vigente. -> Mantida. Fonte B3: https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11%2009:03:19&idNoticia=3479775 ; Fato relevante conclusão Chapter 11 (20/02/2026): https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
-- PDGR3 / PDGR3F (PDG REALTY S.A.): recuperação judicial antiga encerrada por sentença (14/10/2021), conforme RI da companhia; não consta na lista B3 de situação especial vigente. -> Mantida. Fonte: https://ri.pdg.com.br/ShowCanal/Recuperacao-Judicial?=ZqHBJlLV%2FFSqZkNd3GD8SQ%3D%3D&linguagem=pt
-- VSTE3 / VSTE3F (VESTE S.A. ESTILO): sem RJ/RE/falência/OPA vigente confirmada em fontes oficiais; histórico de reestruturação antiga (2020/2022) não vigente como RJ/RE atual. -> Mantida. Fonte B3 perfil emissor: https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/21440/VSTE/overview?language=pt-br
-- PFRM3 / PFRM3F (PROFARMA DISTRIB PROD FARMACEUTICOS S.A.): sem indicação de RJ/RE/falência/OPA vigente nas fontes oficiais consultadas. -> Mantida.
+2) PDGR3 — PDG REALTY S.A. EMPREEND E PARTICIPACOES
+- Situação: Recuperação Judicial encerrada em 14/10/2021 (sentença do Juízo da 1ª Vara de Falências e Recuperações Judiciais de SP). A companhia informa cumprimento de obrigações do plano/aditamento e segue com pagamentos de créditos concursais remanescentes conforme plano (não caracterizado como RJ em andamento). Sem falência decretada vigente identificada.
+- Fontes oficiais/consultadas (exemplos):
+  - Página de RI (Recuperação Judicial / encerramento): https://ri.pdg.com.br/ShowCanal/Recuperacao-Judicial?=ZqHBJlLV%2FFSqZkNd3GD8SQ%3D%3D&linguagem=pt
+  - Release/Resultados (ex. 2T26): https://ri.pdg.com.br/ListResultados/Download.aspx?Arquivo=WWvw6VFRnj9echddAwrtIA%3D%3D&linguagem=pt
+  - Demonstrações financeiras (referências ao encerramento da RJ em 2021): https://vipfiles.valor.com.br/BDEmpresas/3fbe1b2f-36ea-4a5f-be64-70dcf70b6e50.pdf
+- Data da confirmação: 2026-12-14.
 
-OBSERVAÇÕES:
-- A busca cobriu todos os tickers da aba Cotacoes_Atuais_B3 (1928 linhas) por cruzamento com as bases da lista oficial B3 de emissores em situação especial e por verificação nominal de casos sensíveis.
-- Não foram encontradas OPAs registradas/em análise na CVM em 2026.
-- Nenhuma exclusão realizada; planilha preservada sem alterações de conteúdo, estrutura, abas, fórmulas ou formatação.
+3) GFSA3 — GAFISA S.A.
+- Situação: Não consta em Recuperação Judicial em andamento, Recuperação Extrajudicial em andamento nem Falência decretada nas consultas realizadas. Há registros públicos de pedidos de falência ajuizados contra a companhia em períodos anteriores/recorrentes, com menções a recursos/depósitos e decisões judiciais específicas (ex.: suspensão de CNPJ em caso pontual discutido pela empresa), além de reestruturações financeiras; tais fatos não equivalem, pelas fontes verificadas, a RJ/RE em andamento nem a falência decretada vigente com efeitos de exclusão nos termos solicitados.
+- Fontes oficiais/consultadas (exemplos):
+  - B3 — Empresas Listadas (GFSA3): https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/16101/GFSA/overview?language=
+  - Comunicados/Respostas a ofícios (ex.: resposta sobre requerimento de falência veiculado em 2025): https://api.mziq.com/mzfilemanager/v2/d/80a797b3-65be-44e0-9654-344e2f842bc1/86135c19-fe2c-195a-6a4e-ed5fa0b11dc8?origin=2
+  - Fato Relevante (reestruturação de passivos, 01/12/2026): https://www.rad.cvm.gov.br/ENETWeb/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=ext&descTipo=IPE&numProtocolo=1595280&numSequencia=1119986&numVersao=1
+  - Coberturas (contexto): https://valor.globo.com/legislacao/noticia/2026/02/16/gafisa-recorre-de-nono-pedido-de-falencia-e-diz-ser-vitima-de-litigancia-predatoria.ghtml
+- Data da confirmação: 2026-12-14.
+
+Notas sobre OPA (Oferta Pública de Aquisição):
+- Consultas realizadas em páginas da CVM (Sistema SRE/consulta de OPAs) e materiais da B3 indicaram, para o período recente consultado, ausência de OPAs registradas/em análise com status de “em andamento/vigente” aplicável a empresas listadas na planilha (ex.: páginas consultadas em 2026-12-14). Não houve identificação de OPA vigente que atinja tickers da aba Cotacoes_Atuais_B3.
+- Fontes consultadas (exemplos): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026 ; https://sistemas.cvm.gov.br/ofertaspre.asp ; https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
+
+Notas sobre listas de situação especial B3 (referência):
+- Foram consultados trechos de Plantão de Notícias da B3 (emissões citadas nas buscas) e listas públicas sobre empresas em RJ/RE. Os nomes/tickers com RJ/RE/falência mencionados nessas listas não constam como linhas de ações/unidades na aba Cotacoes_Atuais_B3 do arquivo analisado (exemplos checados: AMBP3, AGXY3, BOBR4, BHIA3, CTAX3, ESTR3/4, TOKY3, HOOT4, JFEN3, LLBI3, NEXP3, OSXB3, PMAM3, RPMG3, RSID3, CTSA3/4, OIBR3/4, BRKM3/5/6, LUPA3, TXRX3/4, PCAR3, ONCO3, AALR3, AERI3, FICT3/FASA3 não encontrados na planilha).
+
+Registro final:
+- Nenhuma exclusão aplicada. A planilha b3_completo_fundamentos.xlsx foi mantida sem alterações nas linhas/abas conforme solicitado.
