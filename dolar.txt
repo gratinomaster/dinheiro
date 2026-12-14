@@ -1,17 +1,22 @@
-Dólar comercial — verificação 13/12/2026 (domingo)
-Horário da verificação: 13/12/2026 05:20 BRT (08:20 UTC).
-Mercado à vista doméstico (B3) fechado (fim de semana).
-Sem nova cotação PTAX em 13/12/2026; último fechamento oficial é o de
-11/12/2026 (BCB), preservado abaixo.
+Dólar comercial — verificação 14/12/2026 (00:40 UTC; 13/12/2026 21:40 BRT)
+Horário da verificação: 14/12/2026 00:40 UTC (13/12/2026 21:40 BRT).
+Mercado à vista doméstico (B3) fechado (fim de semana no Brasil).
+Sem nova cotação PTAX em 14/12/2026 até o horário da verificação; último
+fechamento oficial é o de 11/12/2026 (BCB), preservado abaixo.
 
-STATUS DE 13/12/2026 (domingo):
-- PTAX: sem cotação em 13/12/2026 (fim de semana; BCB não publica).
+STATUS DE 14/12/2026 (00:40 UTC):
+- PTAX: sem cotação em 12/12, 13/12 e 14/12/2026 até 00:40 UTC (fim de
+  semana; BCB não publica e o PTAX de 14/12 ainda não foi divulgado).
   Último PTAX oficial: 11/12/2026 (USD venda R$ 5,7407 / compra R$ 5,7401;
   EUR venda R$ 6,1919 / compra R$ 6,1901).
 - Fechamento do mercado à vista de 11/12/2026 (Yahoo Finance):
   dólar comercial R$ 5,7755; euro comercial R$ 6,2073.
 - Fechamento da B3 em 11/12/2026 (Yahoo Finance): Ibovespa 165.174,38 pts
-  (-0,24% / -391,62 pts frente aos 165.566,00 pts de 10/12).
+  (-0,24% / -391,62 pts frente aos 165.566,00 pts de 10/12). Não há novo
+  fechamento da B3 em 12/12, 13/12 nem até 00:40 UTC de 14/12.
+- Abertura da sessão de câmbio da nova semana (Yahoo Finance, 14/12/2026
+  00:35 UTC / 13/12/2026 21:35 BRT): USD/BRL 5,7448 e EUR/BRL 6,1965.
+  Cotação de início de sessão, ainda sem fechamento oficial do dia.
 
 FECHAMENTO PTAX DE 11/12/2026 (sexta-feira) — Banco Central (13:09:20 BRT):
 - Dólar (USD): venda R$ 5,7407 | compra R$ 5,7401.
@@ -80,10 +85,24 @@ CONTEXTO (11-12/12/2026):
   nem publicação de PTAX; os dados de 11/12 permanecem como última
   referência oficial.
 
+INÍCIO DA SEMANA (14/12/2026 00:35 UTC / 13/12/2026 21:35 BRT):
+- O mercado de câmbio reabriu a sessão da nova semana no fim da noite de
+  domingo (horário de Brasília). No Yahoo Finance, a primeira atualização
+  de 14/12/2026 (00:35 UTC) marcava USD/BRL em 5,7448 e EUR/BRL em 6,1965.
+- Esse valor é apenas a abertura da sessão de câmbio; não substitui o
+  Fechamento PTAX oficial nem representa fechamento da B3. O PTAX de
+  14/12/2026 ainda não havia sido publicado às 00:40 UTC.
+- A B3 não abriu a sessão de 14/12/2026 até o horário desta verificação;
+  o último fechamento confirmado do Ibovespa continua sendo o de
+  11/12/2026 (165.174,38 pts).
+- Fontes reconsultadas: BCB PTAX/Olinda (sem cotação em 12/12, 13/12 e
+  14/12 até 00:40 UTC) e Yahoo Finance (câmbio e Ibovespa).
+
 OBSERVAÇÃO:
 - Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB), que
-  segue como última referência em 13/12/2026 (fim de semana).
-- Nova verificação em 13/12/2026 às 05:20 BRT: sem alteração de dados
-  (mercado fechado; BCB sem PTAX em 12/12 e 13/12). Últimos valores
-  confirmados permanecem os de 11/12/2026.
+  segue como última referência oficial em 14/12/2026 00:40 UTC.
+- Nova verificação em 14/12/2026 às 00:40 UTC (13/12/2026 21:40 BRT):
+  BCB ainda sem PTAX de 14/12; Yahoo Finance já registra a abertura do
+  câmbio da nova semana (USD/BRL 5,7448; EUR/BRL 6,1965, às 00:35 UTC).
+  A B3 permanece sem novo fechamento desde 11/12/2026.
   Para cotação em tempo real, consultar BCB/Valor Data/B3.
