@@ -1,113 +1,122 @@
 ========================================================================================
 BESST.TXT — RELATÓRIO COMPARATIVO FUNDAMENTALISTA (B3)
-Data de geração: 2026-12-14
+Data de geração: 2026-12-15
 Fontes locais: INVEST.txt + b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3)
+Base de cotações/fundamentos: Yahoo Finance/B3 via planilha (último pregão na fonte: 2026-12-14)
 ========================================================================================
+
+CONTEXTO (INVEST.txt, 12/12/2026):
+- Ibovespa 165.174 (-0,24%); Dólar R$ 5,75; Selic 13,75% (Copom sinaliza estabilidade).
+- Tema macro dominante: ajuste fiscal/tributação (inclui fim da isenção de IR para LCI/LCA/CRI/CRA).
+- Destaques setoriais relevantes: Itaú obteve aval nos EUA para operar como banco completo;
+  setor elétrico/infra segue sensível a juros; saneamento com privatizações/execução em foco.
 
 METODOLOGIA (resumo):
-- Base: ações/units (Tipo=stock, SubTipo=stock/unit) da planilha Cotacoes_Atuais_B3.
-- Métricas usadas: P/L, P/VP, Dividend Yield (%) e ROE (%).
-- Ranking composto: soma de ranks por métrica (P/L menor melhor, P/VP menor melhor, DY maior melhor, ROE maior melhor).
-- Penalidade para P/L<=0 ou ROE<=0. Margens não estavam disponíveis na planilha; P/VP foi usado como métrica adicional de valuation.
-- Observação: ranking é quantitativo e não considera riscos específicos, liquidez, governança ou eventos não recorrentes.
+- Universo: ações (Tipo=stock) da aba Cotacoes_Atuais_B3, classificadas por Subsetor.
+- Categorias pedidas: Bancos, Energia, Saneamento, Seguros e Telecomunicações.
+- Métricas usadas: P/L, P/VP, Dividend Yield (%) e ROE (%). "Margens" não constam na planilha.
+- Ranking composto: soma de ranks (P/L menor melhor, P/VP menor melhor, DY maior melhor, ROE maior melhor).
+- Penalidade no rank quando P/L <= 0 ou ROE <= 0 (distorção de valuation/rentabilidade).
+- Critério de elegibilidade: >=3 métricas disponíveis. Leitura quantitativa; não considera liquidez,
+  risco regulatório, governança, qualidade do lucro ou eventos não recorrentes.
 
 ----------------------------------------------------------------------------------------
-SETOR: BANCOS
+1) BANCOS (Subsetor: Bancos / Bancos Diversificados) — 20 ativos elegíveis
 ----------------------------------------------------------------------------------------
-Universo avaliado: 20 ativos com métricas completas (de 20 no setor).
+Top 7 (score composto; menor = melhor):
+#  Ticker  P/L    P/VP   DY%    ROE%    Mkt Cap      Nome
+1  BAZA3   3.90   0.47   18.79  12.14   R$ 3.47 bi   Banco da Amazônia
+2  BMGB4   4.67   0.71   11.97  14.47   R$ 3.08 bi   Banco BMG
+3  BSLI3   1.32   0.23   0.00   17.52   R$ 0.92 bi   BRB
+4  BRSR3   4.39   0.60   9.21   13.26   R$ 7.06 bi   Banrisul
+5  BNBR3   3.61   0.61   6.73   16.40   R$ 10.30 bi  Banco do Nordeste
+6  BRBI11  6.04   1.29   15.00  19.70   N/A          BR Partners
+7  BBDC3   5.71   0.83   9.14   14.13   R$ 145.11 bi Bradesco ON
 
-Top candidatos (ordenados por score composto; menor = melhor):
-Rank Ticker        P/L     P/VP      DY%     ROE%        MktCap  Nome
-1    BAZA3        3.85     0.47    19.02    12.14    R$ 3.50 bi  BCO AMAZONIA S.A. *
-2    BSLI3        1.32     0.23     0.00    17.52   R$ 918.9 mi  BRB BCO DE BRASILIA S.A.
-3    BMGB4        4.89     0.71    11.42    14.47    R$ 3.17 bi  BANCO BMG S.A.
-4    BRSR3        4.50     0.60     8.98    13.26    R$ 7.12 bi  BCO ESTADO DO RIO GRANDE DO SUL S.A.
-5    BNBR3        3.71     0.61     6.55    16.40   R$ 10.59 bi  BCO NORDESTE DO BRASIL S.A.
-6    BRBI11       6.55     1.29    13.83    19.70           N/A  BRBI BR PARTNERS S.A.
-7    ABCB4        5.97     0.84    11.54    14.05    R$ 6.40 bi  BCO ABC BRASIL S.A.
-
-MELHOR ATIVO (métrica): BAZA3 - BCO AMAZONIA S.A.
-  P/L=3.85 | P/VP=0.47 | DY=19.02% | ROE=12.14% | Market Cap=R$ 3.50 bi
-  Justificativa: Melhor score composto (menor P/L e P/VP, maior DY; ROE positivo). Observação: small cap/baixa liquidez relativa; entre large caps, BNBR3/BRSR3/ABCB4 oferecem bom equilíbrio.
-
-----------------------------------------------------------------------------------------
-SETOR: ENERGIA
-----------------------------------------------------------------------------------------
-Universo avaliado: 29 ativos com métricas completas (de 29 no setor).
-
-Top candidatos (ordenados por score composto; menor = melhor):
-Rank Ticker        P/L     P/VP      DY%     ROE%        MktCap  Nome
-1    ALLD3        2.03     0.47    37.60    23.06   R$ 766.7 mi  ALLIED TECNOLOGIA S.A.
-2    CEEB3        7.91     1.42    12.91    17.94   R$ 11.94 bi  CIA ELETRICIDADE EST. DA BAHIA - COELBA
-3    LIGT3        1.69     0.44     0.00    25.94    R$ 3.75 bi  LIGHT S.A.
-4    EQPA3        6.57     1.96    11.55    29.89   R$ 10.67 bi  EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A.
-5    CMIG4        7.15     1.13     9.04    15.75   R$ 31.98 bi  CIA ENERGETICA DE MINAS GERAIS - CEMIG *
-6    CLSC3        6.96     1.44     7.08    20.70    R$ 6.29 bi  CENTRAIS ELET DE SANTA CATARINA S.A.
-7    ISAE4        6.57     0.83     7.75    12.71   R$ 18.52 bi  ISA ENERGIA BRASIL S.A
-
-MELHOR ATIVO (métrica): CMIG4 - CIA ENERGETICA DE MINAS GERAIS - CEMIG
-  P/L=7.15 | P/VP=1.13 | DY=9.04% | ROE=15.75% | Market Cap=R$ 31.98 bi
-  Justificativa: Melhor equilíbrio entre grandes do setor: P/L 7,15, P/VP 1,13, DY 9,04% e ROE 15,75% (score composto entre líderes). Destaque: ALLD3 lidera o score numérico, mas é microcap fora do perfil típico de utility.
+MELHOR (métricas): BAZA3 (Banco da Amazônia)
+  P/L 3,90 | P/VP 0,47 | DY 18,79% | ROE 12,14%
+  Justificativa: melhor combinação de valuation (P/L e P/VP baixos) com DY muito alto e ROE positivo.
+  Observação: perfil small/mid cap e maior sensibilidade a risco específico; entre large caps, BBDC3
+  (P/L 5,71; P/VP 0,83; DY 9,14%; ROE 14,13%) e ITUB4 (P/L 9,20; P/VP 2,12; DY 8,16%; ROE 22,45%)
+  oferecem maior escala/liquidez (ITUB4 com ROE superior, mas valuation mais caro).
 
 ----------------------------------------------------------------------------------------
-SETOR: SANEAMENTO
+2) ENERGIA (Subsetor: Energia Elétrica) — 27 ativos elegíveis
 ----------------------------------------------------------------------------------------
-Universo avaliado: 4 ativos com métricas completas (de 4 no setor).
+Top 7 (score composto; menor = melhor):
+#  Ticker  P/L    P/VP   DY%    ROE%    Mkt Cap      Nome
+1  CEEB3   7.91   1.42   12.91  17.94   R$ 11.93 bi  COELBA
+2  EQPA3   6.22   1.96   12.19  29.89   R$ 10.53 bi  Equatorial Pará
+3  CMIG4   6.94   1.13   9.33   15.75   R$ 31.38 bi  Cemig PN
+4  LIGT3   1.60   0.44   0.00   25.94   R$ 3.60 bi   Light
+5  ISAE4   6.37   0.83   7.99   12.71   R$ 18.09 bi  ISA Energia PN
+6  CLSC3   6.75   1.44   7.30   20.70   R$ 6.10 bi   Celesc
+7  TAEE3   8.12   1.66   7.86   20.14   R$ 13.55 bi  Taesa ON
 
-Top candidatos (ordenados por score composto; menor = melhor):
-Rank Ticker        P/L     P/VP      DY%     ROE%        MktCap  Nome
-1    SBSP3       12.61     2.24    12.07    17.80  R$ 101.39 bi  CIA SANEAMENTO BASICO EST SAO PAULO *
-2    CSMG3       18.04     2.63     3.22    14.60   R$ 24.32 bi  CIA SANEAMENTO DE MINAS GERAIS-COPASA MG
-3    SAPR3       25.04     0.94     1.32     3.76   R$ 11.85 bi  CIA SANEAMENTO DO PARANA - SANEPAR
-4    ORVR3      204.99     2.13     0.00     1.04   R$ 10.61 bi  ORIZON VALORIZACAO DE RESIDUOS S.A.
-
-MELHOR ATIVO (métrica): SBSP3 - CIA SANEAMENTO BASICO EST SAO PAULO
-  P/L=12.61 | P/VP=2.24 | DY=12.07% | ROE=17.80% | Market Cap=R$ 101.39 bi
-  Justificativa: Lidera com folga: maior DY (12,07%), ROE mais alto (17,8%), menor P/L (12,61) e grande escala/liquidez.
-
-----------------------------------------------------------------------------------------
-SETOR: SEGUROS
-----------------------------------------------------------------------------------------
-Universo avaliado: 5 ativos com métricas completas (de 5 no setor).
-
-Top candidatos (ordenados por score composto; menor = melhor):
-Rank Ticker        P/L     P/VP      DY%     ROE%        MktCap  Nome
-1    WIZC3        5.13     1.37     9.58    26.78    R$ 1.09 bi  WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. *
-2    BBSE3        7.59     6.40    12.78    84.38   R$ 69.11 bi  BB SEGURIDADE PARTICIPAÇÕES S.A.
-3    CXSE3       12.82     4.20     7.17    32.79   R$ 56.40 bi  CAIXA SEGURIDADE PARTICIPAÇÕES S.A.
-4    PSSA3        7.56     1.73     7.16    22.84   R$ 27.13 bi  PORTO SEGURO S.A.
-5    IRBR3      -34.88     0.96     2.49    -2.76    R$ 5.14 bi  IRB - BRASIL RESSEGUROS S.A.
-
-MELHOR ATIVO (métrica): WIZC3 - WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.
-  P/L=5.13 | P/VP=1.37 | DY=9.58% | ROE=26.78% | Market Cap=R$ 1.09 bi
-  Justificativa: Melhor score composto (P/L 5,13, P/VP 1,37, DY 9,58%, ROE 26,78%). Observação: menor capitalização; entre líderes, BBSE3 tem ROE/DY excepcionais (84,38%/12,78%) porém P/VP elevado (6,40).
+MELHOR (métricas): CEEB3 (COELBA) — empate técnico no topo com EQPA3 (score 29)
+  CEEB3: P/L 7,91 | P/VP 1,42 | DY 12,91% | ROE 17,94%
+  EQPA3: P/L 6,22 | P/VP 1,96 | DY 12,19% | ROE 29,89% (maior ROE/P/L melhor, mas P/VP maior)
+  Justificativa: CEEB3 vence no desempate por valuation mais conservador (P/VP menor) e DY ligeiramente maior.
+  Destaque large cap: CMIG4 (P/L 6,94; P/VP 1,13; DY 9,33%; ROE 15,75%) combina escala e métricas equilibradas.
+  Nota: LIGT3 tem múltiplos baixos, mas DY 0% e risco operacional/judicial típico distorce comparação.
 
 ----------------------------------------------------------------------------------------
-SETOR: TELECOMUNICAÇÕES
+3) SANEAMENTO (Subsetor: Água e Saneamento) — 4 ativos elegíveis
 ----------------------------------------------------------------------------------------
-Universo avaliado: 4 ativos com métricas completas (de 4 no setor).
+Ranking completo:
+#  Ticker  P/L     P/VP   DY%    ROE%    Mkt Cap      Nome
+1  SBSP3   12.19   2.24   12.49  17.80   R$ 99.87 bi  Sabesp
+2  CSMG3   17.95   2.63   3.24   14.60   R$ 24.34 bi  Copasa
+3  SAPR3   23.55   0.94   1.40   3.76    R$ 11.47 bi  Sanepar
+4  ORVR3   195.44  2.13   0.00   1.04    R$ 10.41 bi  Orizon
 
-Top candidatos (ordenados por score composto; menor = melhor):
-Rank Ticker        P/L     P/VP      DY%     ROE%        MktCap  Nome
-1    VIVT3       16.97     1.71     7.31    10.05  R$ 111.08 bi  TELEFÔNICA BRASIL S.A *
-2    TELB3        8.04     0.65     0.00     8.14    R$ 1.11 bi  TELEC BRASILEIRAS S.A. TELEBRAS
-3    BRST3       18.82     0.71     1.59     3.77    R$ 1.14 bi  BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.
-4    TIMS3     3826.32     1.91     6.75     0.05   R$ 52.24 bi  TIM S.A.
+MELHOR (métricas): SBSP3 (Sabesp)
+  P/L 12,19 | P/VP 2,24 | DY 12,49% | ROE 17,80%
+  Justificativa: lidera em todas as métricas-chave do grupo (menor P/L, maior DY e maior ROE); P/VP acima de 1
+  é coerente com prêmio de qualidade/escala. CSMG3 é a segunda, mas com DY bem menor e múltiplos mais altos.
 
-MELHOR ATIVO (métrica): VIVT3 - TELEFÔNICA BRASIL S.A
-  P/L=16.97 | P/VP=1.71 | DY=7.31% | ROE=10.05% | Market Cap=R$ 111.08 bi
-  Justificativa: Melhor score composto entre pares: P/L 16,97 (menor entre os com lucro recorrente comparável), P/VP 1,71, DY 7,31%, ROE 10,05% e maior escala.
+----------------------------------------------------------------------------------------
+4) SEGUROS (Subsetor: Seguradoras / Resseguradoras / Corretoras) — 5 ativos elegíveis
+----------------------------------------------------------------------------------------
+Ranking completo:
+#  Ticker  P/L     P/VP   DY%    ROE%    Mkt Cap      Nome
+1  WIZC3   5.04    1.37   9.75   26.78   R$ 1.06 bi   Wiz Co
+2  BBSE3   7.53    6.40   12.88  84.38   R$ 68.54 bi  BB Seguridade
+3  PSSA3   7.43    1.73   7.29   22.84   R$ 26.85 bi  Porto Seguro
+4  CXSE3   12.64   4.20   7.27   32.79   R$ 55.92 bi  Caixa Seguridade
+5  IRBR3   -33.92  0.96   2.56   -2.76   R$ 4.99 bi   IRB Brasil
 
-========================================================================================
-RESUMO EXECUTIVO (melhor por setor)
-========================================================================================
-- Bancos: BAZA3 (P/L 3.85, P/VP 0.47, DY 19.02%, ROE 12.14%)
-- Energia: CMIG4 (P/L 7.15, P/VP 1.13, DY 9.04%, ROE 15.75%)
-- Saneamento: SBSP3 (P/L 12.61, P/VP 2.24, DY 12.07%, ROE 17.80%)
-- Seguros: WIZC3 (P/L 5.13, P/VP 1.37, DY 9.58%, ROE 26.78%)
-- Telecomunicações: VIVT3 (P/L 16.97, P/VP 1.71, DY 7.31%, ROE 10.05%)
+MELHOR (métricas): WIZC3 (Wiz Co)
+  P/L 5,04 | P/VP 1,37 | DY 9,75% | ROE 26,78%
+  Justificativa: melhor score composto por valuation baixo (P/L/P/VP) com ROE forte e DY alto.
+  Destaque large cap: BBSE3 (P/L 7,53; P/VP 6,40; DY 12,88%; ROE 84,38%) tem rentabilidade/dividendo
+  excepcionais, mas P/VP elevado (típico do modelo asset-light) penaliza o ranking de múltiplos.
+  IRBR3 fica por último por P/L e ROE negativos.
 
-Notas:
-- O arquivo INVEST.txt foi carregado; seu conteúdo é um panorama macro/notícias (sem rankings fundamentalistas por ativo), usado como contexto de mercado.
-- Para decisão de investimento, complementar com: dívida/EBITDA, margens, fluxo de caixa, qualidade do lucro, regulação e liquidez.
+----------------------------------------------------------------------------------------
+5) TELECOMUNICAÇÕES (Subsetor: Telecomunicações) — 4 ativos elegíveis
+----------------------------------------------------------------------------------------
+Ranking completo:
+#  Ticker  P/L      P/VP   DY%    ROE%    Mkt Cap      Nome
+1  VIVT3   17.01    1.71   7.30   10.05   R$ 110.54 bi Telefônica Brasil (Vivo)
+2  TELB3   7.93     0.65   0.00   8.14    R$ 1.10 bi   Telebras
+3  BRST3   18.16    0.71   1.65   3.77    R$ 1.11 bi   Brisanet
+4  TIMS3   3775.44  1.91   6.84   0.05    R$ 51.64 bi  TIM
 
+MELHOR (métricas): VIVT3 (Telefônica Brasil/Vivo)
+  P/L 17,01 | P/VP 1,71 | DY 7,30% | ROE 10,05%
+  Justificativa: melhor equilíbrio geral do setor (ROE e DY consistentes, escala/liderança). TELB3 tem
+  múltiplos baixos, mas não paga DY e tem perfil estatal/ilíquido. TIMS3 tem P/L distorcido (lucro muito
+  baixo no período) apesar de DY razoável, o que prejudica o score.
+
+----------------------------------------------------------------------------------------
+RESUMO EXECUTIVO (melhor por categoria, base métrica)
+----------------------------------------------------------------------------------------
+- Bancos:           BAZA3  (valuation baixo + DY alto; ressalva: menor liquidez)
+- Energia:          CEEB3  (DY/valuation equilibrados; empate técnico com EQPA3)
+- Saneamento:       SBSP3  (lidera o grupo em P/L, DY e ROE)
+- Seguros:          WIZC3  (melhor score composto; BBSE3 destaque em ROE/DY entre large caps)
+- Telecomunicações: VIVT3  (equilíbrio de DY, ROE e escala)
+
+Observação final: relatório automatizado para apoio comparativo; validar com demonstrativos,
+guidance, endividamento, regulação setorial e liquidez antes de decisão de investimento.
