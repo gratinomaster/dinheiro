@@ -1,25 +1,29 @@
-Dólar comercial — verificação 14/12/2026 (15:02 UTC; 12:02 BRT)
-Horário da verificação: 14/12/2026 15:02 UTC (14/12/2026 12:02 BRT).
-Mercado à vista doméstico (B3) em sessão (segunda-feira).
-Sem nova cotação PTAX em 14/12/2026 até o horário da verificação (PTAX
+Dólar comercial — verificação 15/12/2026 (11:48 UTC; 08:48 BRT)
+Horário da verificação: 15/12/2026 11:48 UTC (15/12/2026 08:48 BRT).
+Mercado à vista doméstico (B3) em sessão (terça-feira).
+Sem nova cotação PTAX em 15/12/2026 até o horário da verificação (PTAX
 ainda não divulgado para o dia; publicação costuma ocorrer por volta de
-13:00 BRT). Último fechamento oficial é o de 11/12/2026 (BCB).
+13:00 BRT). Último fechamento oficial é o de 14/12/2026 (BCB).
 
-STATUS DE 14/12/2026 (15:02 UTC / 12:02 BRT):
-- PTAX: sem cotação em 12/12, 13/12 e 14/12/2026 até 15:02 UTC (12/12 e
-  13/12 fim de semana; 14/12 ainda sem boletim divulgado). Último PTAX
-  oficial: 11/12/2026 (USD venda R$ 5,7407 / compra R$ 5,7401; EUR venda
-  R$ 6,1919 / compra R$ 6,1901).
-- Câmbio intraday (Yahoo Finance, 14/12/2026 15:03 UTC / 12:03 BRT):
-  USD/BRL 5,7628 (prev. close Yahoo 5,7445); EUR/BRL 6,2041 (prev. close
-  Yahoo 6,1936). Cotação intraday, não é PTAX oficial nem fechamento.
-- Ibovespa intraday (Yahoo Finance, 14/12/2026 14:48 UTC / 11:48 BRT):
-  164.343,89 pts (prev. close Yahoo 168.867,00). Cotação intraday;
-  último fechamento oficial confirmado permanece 11/12/2026: 165.174,38 pts
-  (-0,24%). A diferença entre o "prev. close" do Yahoo e o fechamento de
-  11/12 pode refletir ajuste de referência da fonte; conferir na B3.
-- B3: sessão de 14/12/2026 em andamento; sem fechamento oficial do dia
+STATUS DE 15/12/2026 (11:48 UTC / 08:48 BRT):
+- PTAX: sem cotação em 15/12/2026 até 11:48 UTC (boletim do dia ainda
+  não divulgado). Último PTAX oficial: 14/12/2026 (USD venda R$ 5,7686 /
+  compra R$ 5,7680; EUR venda R$ 6,1961 / compra R$ 6,1943).
+- Câmbio intraday: não consultado nesta verificação (fonte intraday
+  indisponível no momento). Usar PTAX/fechamento oficial como referência.
+- B3: sessão de 15/12/2026 em andamento; sem fechamento oficial do dia
   até o horário desta verificação.
+
+FECHAMENTO PTAX DE 14/12/2026 (segunda-feira) — Banco Central (13:02:24 BRT):
+- Dólar (USD): venda R$ 5,7686 | compra R$ 5,7680.
+  Variação (venda) sobre o fechamento PTAX de 11/12/2026 (R$ 5,7407):
+  +0,49% (+R$ 0,0279).
+- Euro (EUR): venda R$ 6,1961 | compra R$ 6,1943.
+  Paridade USD/EUR (venda/compra): 1,0741 / 1,0739.
+  Variação (venda) sobre o fechamento PTAX de 11/12/2026 (R$ 6,1919):
+  +0,07% (+R$ 0,0042).
+- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarDia e
+  CotacaoMoedaDia, boletim "Fechamento PTAX", 2026-12-14 13:02:24 BRT).
 
 FECHAMENTO PTAX DE 11/12/2026 (sexta-feira) — Banco Central (13:09:20 BRT):
 - Dólar (USD): venda R$ 5,7407 | compra R$ 5,7401.
@@ -38,70 +42,20 @@ FECHAMENTO PTAX DE 10/12/2026 (quinta-feira) — Banco Central (13:06 BRT):
   +0,86% (+R$ 0,0491).
 - Euro (EUR): venda R$ 6,1834 | compra R$ 6,1816.
   Paridade USD/EUR (venda/compra): 1,0783 / 1,0781.
-  Variação (venda) sobre o fechamento PTAX de 09/12/2026 (R$ 6,1867):
-  -0,05% (-R$ 0,0033).
+  Variação (venda) sobre o fechamento PTAX de 09/12/2026 (R$ 6,1181):
+  +1,07% (+R$ 0,0653).
 - Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarDia e
-  CotacaoMoedaPeriodo, boletim "Fechamento PTAX", 2026-12-10 13:06:31 BRT).
+  CotacaoMoedaDia, boletim "Fechamento PTAX", 2026-12-10 13:06:31 BRT).
 
-FECHAMENTO PTAX ANTERIOR (09/12/2026, quarta-feira):
-- Dólar (USD): venda R$ 5,6853 | compra R$ 5,6847.
-  Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 5,7726):
-  -1,51% (-R$ 0,0873).
-- Euro (EUR): venda R$ 6,1867 | compra R$ 6,1850.
-  Paridade USD/EUR (venda/compra): 1,0882 / 1,0880.
-  Variação (venda) sobre o fechamento PTAX de 08/12/2026 (R$ 6,2783):
-  -1,46% (-R$ 0,0916).
-- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarPeriodo e
-  CotacaoMoedaPeriodo, boletim "Fechamento PTAX", 2026-12-09 13:04:38 BRT).
+HISTÓRICO RECENTE (PTAX Fechamento, venda, BCB):
+- 15/12/2026 (seg): sem cotação até 11:48 UTC (boletim do dia não divulgado)
+- 14/12/2026 (seg): USD R$ 5,7686 | EUR R$ 6,1961 (Fechamento PTAX 13:02 BRT)
+- 12-13/12/2026: fim de semana (sem cotação)
+- 11/12/2026 (sex): USD R$ 5,7407 | EUR R$ 6,1919 (Fechamento PTAX 13:09 BRT)
+- 10/12/2026 (qui): USD R$ 5,7344 | EUR R$ 6,1834 (Fechamento PTAX 13:06 BRT)
+- 09/12/2026 (ter): USD R$ 5,6853 | EUR R$ 6,1181 (Fechamento PTAX 13:06 BRT)
+- 08/12/2026 (seg): USD R$ 5,6480 | EUR R$ 6,0681 (Fechamento PTAX 13:06 BRT)
+- 05/12/2026 (sex): USD R$ 5,6871 | EUR R$ 6,0953 (Fechamento PTAX 13:09 BRT)
 
-FECHAMENTO PTAX ANTERIOR (08/12/2026, segunda-feira):
-- Dólar (USD): venda R$ 5,7726 | compra R$ 5,7720 (Fechamento PTAX BCB).
-- Euro (EUR): venda R$ 6,2783 | compra R$ 6,2771; paridade USD/EUR 1,0876
-  (Fechamento PTAX BCB). Observação: o boletim intermediário das 13:05
-  marcava R$ 6,2800; o Fechamento PTAX oficial foi R$ 6,2783.
-- Variação do PTAX de 08/12 sobre 07/12 (venda): dólar +1,80%
-  (de R$ 5,6706) e euro +1,92% (de R$ 6,1617).
-
-FECHAMENTO DE MERCADO ANTERIOR (10/12/2026):
-- Dólar comercial: R$ 5,6766 no fechamento do mercado à vista (Yahoo Finance),
-  abaixo do PTAX de 10/12 (R$ 5,7344, capturado às 13:06 BRT).
-- Euro comercial: R$ 6,1767 no fechamento (Yahoo Finance).
-- Ibovespa: 165.566,44 pontos (-1,51% / -2.545,89 pts), devolvendo a alta de
-  09/12 e renovando a mínima recente (fechamento de 10/12; fonte: B3/Yahoo
-  Finance).
-- Fontes: BCB PTAX; Yahoo Finance; B3.
-
-CONTEXTO (11-12/12/2026):
-- O PTAX de 11/12 fechou praticamente estável frente a 10/12 (USD +0,11%,
-  EUR +0,14%), com o dólar em R$ 5,7407 após oscilar entre R$ 5,74 e R$ 5,79
-  nos boletins intermediários do dia.
-- O mercado seguiu digerindo o pacote fiscal (PEC/PL/decreto, com CSLL dos
-  bancos de 20% para 25%) e as decisões da "Super Quarta" (Copom manteve a
-  Selic em 13,75% a.a.; Fed elevou juros em 0,25 p.p., faixa 4,00%-4,25%).
-- Fechamento confirmado da B3 em 11/12/2026 (Yahoo Finance): Ibovespa
-  165.174,38 pts (-0,24% / -391,62 pts), ante 165.566,00 pts em 10/12.
-- No mercado à vista de 11/12/2026 (Yahoo Finance), o dólar comercial fechou
-  em R$ 5,7755 e o euro comercial em R$ 6,2073. A diferença frente ao PTAX
-  reflete o horário de captura do PTAX (início da tarde) versus o fechamento
-  do mercado à vista.
-- Em 12/12/2026 (sábado) e 13/12/2026 (domingo) não há negociação na B3
-  nem publicação de PTAX; os dados de 11/12 permanecem como última
-  referência oficial.
-
-ABERTURA DA SEMANA (14/12/2026):
-- A B3 reabriu em 14/12/2026 (segunda-feira). Às 15:02 UTC (12:02 BRT) a
-  sessão estava em andamento e o PTAX do dia ainda não havia sido publicado.
-- Yahoo Finance (intraday, 15:03 UTC / 12:03 BRT): USD/BRL 5,7628 e
-  EUR/BRL 6,2041. Ibovespa intraday (14:48 UTC / 11:48 BRT): 164.343,89 pts
-  (referência Yahoo; conferir fechamento oficial na B3). Valores intraday,
-  sujeitos a mudança até o fechamento.
-- Fontes reconsultadas: BCB PTAX/Olinda (sem cotação em 12/12, 13/12 e
-  14/12 até 15:02 UTC) e Yahoo Finance (câmbio e Ibovespa intraday).
-
-OBSERVAÇÃO:
-- Este arquivo registra o fechamento PTAX oficial de 11/12/2026 (BCB), que
-  segue como última referência oficial em 14/12/2026 15:02 UTC.
-- Nova verificação em 14/12/2026 às 15:02 UTC (12:02 BRT): BCB ainda sem
-  PTAX de 14/12; Yahoo Finance registra câmbio e Ibovespa intraday na sessão
-  de 14/12 (USD/BRL 5,7628; EUR/BRL 6,2041; Ibovespa 164.343,89 pts).
-  Para cotação/fechamento oficial, consultar BCB/Valor Data/B3.
+Observação: valores PTAX são oficiais (BCB). Cotações intraday, quando
+informadas, são apenas referência e podem divergir do fechamento oficial.
