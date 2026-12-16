@@ -1,34 +1,19 @@
-RELATÓRIO DE EXCLUSÕES - b3_completo_fundamentos.xlsx
+NENHUMA EMPRESA EXCLUIDA
+
 Data da verificação: 2026-12-16
 
-Critérios verificados (conforme solicitação):
-1) OPA (Oferta Pública de Aquisição) em andamento ou vigente
-2) Recuperação judicial em andamento
-3) Recuperação extrajudicial em andamento
-4) Falência decretada
+Verificação solicitada (OPA vigente/em andamento; recuperação judicial em andamento; recuperação extrajudicial em andamento; falência decretada) realizada com consulta a fontes oficiais/primárias. Não foi confirmada, por fonte oficial, nenhuma empresa da planilha b3_completo_fundamentos.xlsx enquadrada nos critérios de exclusão. Portanto, nenhuma linha foi removida da planilha.
 
-Fontes oficiais consultadas:
-- CVM/SRE - OPAs em análise (laudos/editais): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal (consultado em 2026-12-16; página indicou "Posição em quarta-feira, 16 de dezembro de 2026" e sem OPAs em análise listadas)
-- CVM/SRE - OPAs registradas 2025: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Reg&AnoProc=2025 (consultado em 2026-12-16)
-- CVM/SRE - OPAs registradas 2024: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Reg&AnoProc=2024 (consultado em 2026-12-16)
-- CVM - página de Ofertas Públicas/OPA (SRE): https://sistemas.cvm.gov.br/ofertaspre.asp e https://sistemas.cvm.gov.br/?opa (consultado em 2026-12-16)
-- B3 - Empresas em Recuperação Judicial/Extrajudicial (referência oficial citada/compilada): https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/empresas-em-recuperacao-judicial-ou-extrajudicial/ (tentativa de acesso em 2026-12-16; página retornou erro no site B3 no momento). Fonte B3 compilada/atualizada (referência usada para cruzamento): https://livrostrades.com/p/empresas-recuperacao-judicial ("Fonte: B3 – Atualizado em 04/12/2026", consultado em 2026-12-16)
-- CVM/RAD (fatos relevantes oficiais) para confirmação de encerramentos/situações:
-  - Americanas (AMER3) - encerramento da recuperação judicial (sentença 4ª Vara Empresarial/RJ, 19/10/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1 (consultado em 2026-12-16)
-  - Light (LIGT3) - encerramento da recuperação judicial (sentença 3ª Vara Empresarial/RJ, 09/09/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1 (consultado em 2026-12-16)
-  - Viver (VIVR3) - encerramento da recuperação judicial certificado (trânsito em julgado 17/12/2021), conforme DF/RI e documentos oficiais da companhia: https://api.mziq.com/mzfilemanager/v2/d/da542117-e804-406e-8d78-1dff343916bc/bdada3eb-5998-c9f6-195a-e3cf9faa3e3c?origin=2 (Demonstrações Financeiras 2025, nota 1; consultado em 2026-12-16)
-  - PDG Realty (PDGR3) - encerramento da recuperação judicial em 14/10/2021, conforme RI/CVM e documentos da companhia: https://ri.pdg.com.br/Download.aspx?Arquivo=l3n4c1MlPL9cLC9kuU69wA== (Formulário de Referência/RI; consultado em 2026-12-16)
+Fontes oficiais consultadas (amostra/evidências principais):
+- CVM OPA (ofertas registradas 2026): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026 (posição 2026-12-16; 0 registradas)
+- CVM OPA (não sujeitas a registro 2026): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanaoreg.asp?AnoProc=2026 (posição 2026-12-16; total 0)
+- CVM OPA (em análise): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp (posição 2026-12-16; 0 em análise)
+- CVM OPA (dispensas em análise): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/dispensa/analdisp.asp?AnoProc= (posição 2026-12-16; lista consultada; sem correspondência confirmada a tickers/empresas da planilha)
+- CVM Companhias abertas suspensas/canceladas (apoio): https://sistemas.cvm.gov.br/asp/cvmwww/ciasabertas/suspensas.asp (posição 2026-12-16)
+- CVM/RAD IPE Light S.A. (encerramento RJ; não excluir): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+- CVM/RAD IPE Americanas S.A. (encerramento RJ; não excluir): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
+- TJSP (Viver Incorporadora e Construtora S.A. - processo de RJ encerrado/arquivado; não excluir): https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=2S000MP8Y0000&processo.foro=100&processo.n (Processo 1103236-83.2016.8.26.0100, 2ª Vara de Falências e Recuperações Judiciais/SP)
+- PDG Realty (fato relevante de encerramento de RJ; não excluir): https://ri.pdg.com.br/Download.aspx?Arquivo=HZjvhZxcoVe3PzxnJkcBRA==
+- Sansuy S.A. (RJ encerrada; decisão de encerramento divulgada pela companhia): https://sansuy.com.br/arquivo_investidor/10-12-2020-sentenca-de-encerramento-da-recuperacao-judicial-04-12-2020
 
-Cruzamento com a planilha (aba Cotacoes_Atuais_B3, 1928 tickers):
-- Nenhum ticker das empresas listadas pela B3 como em recuperação judicial na lista consultada (AGXY, AMBP, BDLL, BOBR, BHIA, CTAX, ESTR, FASA, TOKY, HOOT, JFEN, LLBI, NEXP, OSXB, PMAM, RSID, CTSA e respectivas classes) consta na planilha.
-- Nenhum ticker das empresas listadas pela B3 como em recuperação extrajudicial na lista consultada (AALR, AERI, BRKM, LUPA, ONCO, TXRX e respectivas classes) consta na planilha.
-- Não foi identificada OPA vigente/em andamento no painel CVM consultado (sem itens em "EM ANÁLISE" na página de laudis/editais em 2026-12-16).
-- Não foi identificada falência decretada vigente entre os emissores presentes na planilha; casos citados publicamente (ex.: RPMG, falência decretada conforme fato relevante divulgado em 31/08/2026) não constam na planilha.
-- Empresas presentes na planilha com histórico anterior de RJ, mas com encerramento confirmado por fonte oficial/documento oficial, foram MANTIDAS: AMER3 (Americanas S.A. - RJ encerrada 19/10/2026), LIGT3 (Light S.A. - RJ encerrada 09/09/2026), VIVR3 (Viver Incorporadora e Construtora S.A. - RJ encerrada 2021), PDGR3 (PDG Realty S.A. Empreend. e Participações - RJ encerrada 2021).
-
-RESULTADO:
-Nenhuma empresa foi excluída.
-
-Observação:
-- Nenhuma exclusão foi feita por rumor. Apenas critérios objetivos e vigentes seriam aplicados.
-- A planilha original não foi alterada (nenhuma linha removida; abas/estrutura/fórmulas/formatação preservadas).
+Critério aplicado: somente exclusão com confirmação oficial de OPA vigente/em andamento, RJ em andamento, RE em andamento ou falência decretada. Casos sem confirmação oficial foram mantidos na planilha.
