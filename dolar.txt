@@ -1,18 +1,28 @@
-Dólar comercial — verificação 15/12/2026 (11:48 UTC; 08:48 BRT)
-Horário da verificação: 15/12/2026 11:48 UTC (15/12/2026 08:48 BRT).
-Mercado à vista doméstico (B3) em sessão (terça-feira).
-Sem nova cotação PTAX em 15/12/2026 até o horário da verificação (PTAX
+Dólar comercial — verificação 16/12/2026 (05:21 UTC; 02:21 BRT)
+Horário da verificação: 16/12/2026 05:21 UTC (16/12/2026 02:21 BRT).
+Mercado à vista doméstico (B3) fechado neste horário (terça-feira).
+Sem nova cotação PTAX em 16/12/2026 até o horário da verificação (PTAX
 ainda não divulgado para o dia; publicação costuma ocorrer por volta de
-13:00 BRT). Último fechamento oficial é o de 14/12/2026 (BCB).
+13:00 BRT). Último fechamento oficial é o de 15/12/2026 (BCB).
 
-STATUS DE 15/12/2026 (11:48 UTC / 08:48 BRT):
-- PTAX: sem cotação em 15/12/2026 até 11:48 UTC (boletim do dia ainda
-  não divulgado). Último PTAX oficial: 14/12/2026 (USD venda R$ 5,7686 /
-  compra R$ 5,7680; EUR venda R$ 6,1961 / compra R$ 6,1943).
+STATUS DE 16/12/2026 (05:21 UTC / 02:21 BRT):
+- PTAX: sem cotação em 16/12/2026 até 05:21 UTC (boletim do dia ainda
+  não divulgado). Último PTAX oficial: 15/12/2026 (USD venda R$ 5,7868 /
+  compra R$ 5,7862; EUR venda R$ 6,2208 / compra R$ 6,2190).
 - Câmbio intraday: não consultado nesta verificação (fonte intraday
   indisponível no momento). Usar PTAX/fechamento oficial como referência.
-- B3: sessão de 15/12/2026 em andamento; sem fechamento oficial do dia
-  até o horário desta verificação.
+- B3: fora do horário de pregão neste momento.
+
+FECHAMENTO PTAX DE 15/12/2026 (terça-feira) — Banco Central (13:07:31 BRT):
+- Dólar (USD): venda R$ 5,7868 | compra R$ 5,7862.
+  Variação (venda) sobre o fechamento PTAX de 14/12/2026 (R$ 5,7686):
+  +0,32% (+R$ 0,0182).
+- Euro (EUR): venda R$ 6,2208 | compra R$ 6,2190.
+  Paridade USD/EUR (venda/compra): 1,0750 / 1,0748.
+  Variação (venda) sobre o fechamento PTAX de 14/12/2026 (R$ 6,1961):
+  +0,40% (+R$ 0,0247).
+- Fonte: Banco Central do Brasil (API PTAX/Olinda, CotacaoDolarDia e
+  CotacaoMoedaDia, boletim "Fechamento PTAX", 2026-12-15 13:07:31 BRT).
 
 FECHAMENTO PTAX DE 14/12/2026 (segunda-feira) — Banco Central (13:02:24 BRT):
 - Dólar (USD): venda R$ 5,7686 | compra R$ 5,7680.
@@ -48,7 +58,8 @@ FECHAMENTO PTAX DE 10/12/2026 (quinta-feira) — Banco Central (13:06 BRT):
   CotacaoMoedaDia, boletim "Fechamento PTAX", 2026-12-10 13:06:31 BRT).
 
 HISTÓRICO RECENTE (PTAX Fechamento, venda, BCB):
-- 15/12/2026 (seg): sem cotação até 11:48 UTC (boletim do dia não divulgado)
+- 16/12/2026 (qua): sem cotação até 05:21 UTC (boletim do dia não divulgado)
+- 15/12/2026 (ter): USD R$ 5,7868 | EUR R$ 6,2208 (Fechamento PTAX 13:07 BRT)
 - 14/12/2026 (seg): USD R$ 5,7686 | EUR R$ 6,1961 (Fechamento PTAX 13:02 BRT)
 - 12-13/12/2026: fim de semana (sem cotação)
 - 11/12/2026 (sex): USD R$ 5,7407 | EUR R$ 6,1919 (Fechamento PTAX 13:09 BRT)

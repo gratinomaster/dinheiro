@@ -1,15 +1,15 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-15 11:52 UTC (15/12/2026 08:52 BRT)
+Data/hora da verificação: 2026-12-16 05:21 UTC (16/12/2026 02:21 BRT)
 
-Solicitação executada: "oi, tudo bem?" (rotina automática de verificação e
-atualização dos arquivos de texto e da planilha Excel).
+Solicitação executada: "oi, tudo bem?" (rotina de verificação e atualização
+dos arquivos de texto e da planilha Excel).
 
 Conteúdo verificado (raiz):
-- BESST.txt: ranking setorial de ações (B3), data de geração 2026-12-14
+- BESST.txt: ranking setorial de ações (B3), data de geração 2026-12-15
   (base local: INVEST.txt + cotações da planilha). Mantido.
 - CASAS.txt: recomendações consolidadas das 10 casas, atualização
   2026-12-13 00:32 BRT. Mantido.
-- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 14/12/2026; nenhuma
+- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 16/12/2026; nenhuma
   exclusão confirmada. Mantido.
 - INVEST.txt: resumo consolidado de notícias de mercado (referências de
   10 a 12/12/2026). Mantido.
@@ -17,25 +17,25 @@ Conteúdo verificado (raiz):
   12/12/2026. Mantido.
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
   tickers; abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo). Metadados
-  da aba Resumo atualizados para 15/12/2026 11:52 UTC (sem apagar abas,
+  da aba Resumo atualizados para 16/12/2026 05:21 UTC (sem apagar abas,
   fórmulas ou dados históricos). Cotações preservadas (última carga
   automática 2026-12-15 07:15 UTC, último pregão na fonte 2026-12-14).
-- dolar.txt: ATUALIZADO nesta execução com Fechamento PTAX de 14/12/2026
-  (USD venda R$ 5,7686 / compra R$ 5,7680; EUR venda R$ 6,1961 / compra
-  R$ 6,1943) e status de 15/12/2026 (sem boletim PTAX até 11:52 UTC).
+- dolar.txt: ATUALIZADO nesta execução com Fechamento PTAX de 15/12/2026
+  (USD venda R$ 5,7868 / compra R$ 5,7862; EUR venda R$ 6,2208 / compra
+  R$ 6,2190) e status de 16/12/2026 (sem boletim PTAX até 05:21 UTC).
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (15/12/2026 11:52 UTC):
+Ações realizadas nesta execução (16/12/2026 05:21 UTC):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
 - Consultada a API PTAX/Olinda do BCB: confirmado Fechamento PTAX de
-  14/12/2026 (USD venda R$ 5,7686 / compra R$ 5,7680; EUR venda R$ 6,1961
-  / compra R$ 6,1943; paridade EUR 1,0741; 13:02:24 BRT). Sem cotação
-  PTAX para 15/12/2026 até 11:52 UTC.
-- dolar.txt atualizado na raiz com o PTAX oficial de 14/12/2026, status
-  de 15/12/2026 e histórico preservado.
+  15/12/2026 (USD venda R$ 5,7868 / compra R$ 5,7862; EUR venda R$ 6,2208
+  / compra R$ 6,2190; paridade EUR 1,0750; 13:07:31 BRT). Sem cotação
+  PTAX para 16/12/2026 até 05:21 UTC.
+- dolar.txt atualizado na raiz com o PTAX oficial de 15/12/2026, status
+  de 16/12/2026 e histórico preservado.
 - b3_completo_fundamentos.xlsx: aba Resumo atualizada com verificação de
-  15/12/2026 e referências oficiais (PTAX 14/12/2026). Abas, fórmulas,
+  16/12/2026 e referências oficiais (PTAX 15/12/2026). Abas, fórmulas,
   cotações e dados históricos preservados.
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
 - Nenhum outro arquivo alterado (BESST/CASAS/EXCLUIDOS/INVEST/hoje
@@ -46,6 +46,4 @@ Observações:
 - Esta execução verificou e atualizou os artefatos na raiz conforme
   solicitado. Dados de mercado datados (INVEST/hoje/CASAS/BESST) foram
   preservados por não haver nova base local confiável para regenerá-los.
-- PTAX oficial mais recente confirmado: 14/12/2026 (USD R$ 5,7686 venda).
-- O workflow "dolar" salva em /tmp/opencode (fora da raiz) e o workflow
-  "updateall" possui instrução genérica; os workflows não foram alterados.
+- PTAX oficial mais recente confirmado: 15/12/2026 (USD R$ 5,7868 venda).
