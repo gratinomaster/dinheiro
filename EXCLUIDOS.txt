@@ -1,51 +1,34 @@
-Nenhuma empresa foi excluída da planilha b3_completo_fundamentos.xlsx (aba Cotacoes_Atuais_B3).
+RELATÓRIO DE EXCLUSÕES - b3_completo_fundamentos.xlsx
+Data da verificação: 2026-12-16
 
-Data da verificação final: 2026-12-15 (UTC).
-
-Critérios aplicados:
-- Exclusão apenas para tickers presentes na aba Cotacoes_Atuais_B3 com OPA em andamento/vigente (publicada/registrada e ainda não encerrada), Recuperação Judicial em andamento, Recuperação Extrajudicial em andamento ou Falência decretada.
-- Não exclusão de OPA encerrada, revogada, indeferida ou apenas protocolada/em análise sem edital registrado/vigente.
-- Não exclusão de recuperação judicial/extrajudicial encerrada, de simples pedido de falência sem decretação judicial, de reestruturação estrangeira encerrada ou de situação incerta.
-- Não exclusão por listas não oficiais, rumores ou notícias genéricas; fontes oficiais foram usadas como base das decisões.
-- Foram mantidas a estrutura, fórmulas, formatação, abas, filtros e freeze panes da planilha.
+Critérios verificados (conforme solicitação):
+1) OPA (Oferta Pública de Aquisição) em andamento ou vigente
+2) Recuperação judicial em andamento
+3) Recuperação extrajudicial em andamento
+4) Falência decretada
 
 Fontes oficiais consultadas:
-- B3 — OPAs: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
-- CVM — Laudos e editais de OPAs em análise (posição em 15/12/2026): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal
-- CVM — consulta geral de OPAs: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp
-- B3 — Plantão de Notícias, "EMISSORES EM SITUACAO ESPECIAL" (09/11/2026, edição mais recente localizada): https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-11-09%2008%3A53%3A16&idNoticia=3546553
-- B3 — Plantão de Notícias, "EMISSORES EM SITUACAO ESPECIAL" (11/09/2026): https://sistemasweb.b3.com.br/PlantaoNoticias/Noticias/Detail?agencia=18&dataNoticia=2026-09-11+09%3A03%3A19&idNoticia=3479775
-- CVM/RAD — Fato Relevante Americanas, encerramento da RJ (19/10/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
-- CVM/RAD — Fato Relevante Light, encerramento da RJ (09/09/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
-- CVM/RAD — Fato Relevante Mills, protocolo do pedido de registro da OPA (07/12/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1597738&numSequencia=1122444&numVersao=1
-- CVM/RAD — Brava Energia, conclusão/liquidação da OPA (17/08/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1558700&numSequencia=1083406&numVersao=1
-- CVM/RAD — Oi S.A., falência decretada e cancelamento de listagem (18/09/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1569457&numSequencia=1094163&numVersao=1
-- CVM/RAD — FASA, pedido de convolação da RJ em falência ainda sem decisão (02/12/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1596051&numSequencia=1120757&numVersao=1
-- SEC — Azul, conclusão do Chapter 11 (20/02/2026): https://www.sec.gov/Archives/edgar/data/1432364/000129281426000452/azul20260220_6k.htm
+- CVM/SRE - OPAs em análise (laudos/editais): https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal (consultado em 2026-12-16; página indicou "Posição em quarta-feira, 16 de dezembro de 2026" e sem OPAs em análise listadas)
+- CVM/SRE - OPAs registradas 2025: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Reg&AnoProc=2025 (consultado em 2026-12-16)
+- CVM/SRE - OPAs registradas 2024: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Reg&AnoProc=2024 (consultado em 2026-12-16)
+- CVM - página de Ofertas Públicas/OPA (SRE): https://sistemas.cvm.gov.br/ofertaspre.asp e https://sistemas.cvm.gov.br/?opa (consultado em 2026-12-16)
+- B3 - Empresas em Recuperação Judicial/Extrajudicial (referência oficial citada/compilada): https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/empresas-em-recuperacao-judicial-ou-extrajudicial/ (tentativa de acesso em 2026-12-16; página retornou erro no site B3 no momento). Fonte B3 compilada/atualizada (referência usada para cruzamento): https://livrostrades.com/p/empresas-recuperacao-judicial ("Fonte: B3 – Atualizado em 04/12/2026", consultado em 2026-12-16)
+- CVM/RAD (fatos relevantes oficiais) para confirmação de encerramentos/situações:
+  - Americanas (AMER3) - encerramento da recuperação judicial (sentença 4ª Vara Empresarial/RJ, 19/10/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1 (consultado em 2026-12-16)
+  - Light (LIGT3) - encerramento da recuperação judicial (sentença 3ª Vara Empresarial/RJ, 09/09/2026): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1 (consultado em 2026-12-16)
+  - Viver (VIVR3) - encerramento da recuperação judicial certificado (trânsito em julgado 17/12/2021), conforme DF/RI e documentos oficiais da companhia: https://api.mziq.com/mzfilemanager/v2/d/da542117-e804-406e-8d78-1dff343916bc/bdada3eb-5998-c9f6-195a-e3cf9faa3e3c?origin=2 (Demonstrações Financeiras 2025, nota 1; consultado em 2026-12-16)
+  - PDG Realty (PDGR3) - encerramento da recuperação judicial em 14/10/2021, conforme RI/CVM e documentos da companhia: https://ri.pdg.com.br/Download.aspx?Arquivo=l3n4c1MlPL9cLC9kuU69wA== (Formulário de Referência/RI; consultado em 2026-12-16)
 
-Resultado da verificação:
-1) OPAs
-- A página de OPAs da B3 apresentava, na consulta final, os seguintes itens não encerrados: Unifique Telecomunicações S.A. ("Em análise"), Desktop S.A. ("Em análise"), Kepler Weber S.A. ("Publicada", leilão em 17/12/2026) e Mills Locação, Serviços e Logística S.A. ("Em análise").
-- Unifique, Desktop e Kepler Weber não possuem tickers na aba Cotacoes_Atuais_B3: DESK3, KEPL3 e UNIF* não foram encontrados.
-- Mills possui MILS3 e MILS3F na planilha, mas a OPA consta apenas como pedido protocolado/em análise, sem edital registrado, sem leilão vigente e sem item correspondente na consulta CVM de laudos/editais em análise em 15/12/2026. Mantida, portanto, por não ser OPA em andamento/vigente nos termos adotados.
-- BRAV3 e BRAV3F (Brava Energia) tiveram OPA voluntária encerrada em 2026; não foi identificada nova OPA vigente.
-- Todas as demais OPAs recentes decompostas na consulta (ex.: Braskem, T4F, Neoenergia, Neogrid, Randoncorp, Arandu, Monteiro Aranha, Tekno, Mercantil Financeira, Serena Energia, Santos Brasil, Zamp, Wilson Sons, RNI, Kora Saúde, Eletromidia, Mobly, Fictor, GOL) estavam encerradas, revogadas ou indeferidas; nenhuma era aplicável a ticker da planilha.
+Cruzamento com a planilha (aba Cotacoes_Atuais_B3, 1928 tickers):
+- Nenhum ticker das empresas listadas pela B3 como em recuperação judicial na lista consultada (AGXY, AMBP, BDLL, BOBR, BHIA, CTAX, ESTR, FASA, TOKY, HOOT, JFEN, LLBI, NEXP, OSXB, PMAM, RSID, CTSA e respectivas classes) consta na planilha.
+- Nenhum ticker das empresas listadas pela B3 como em recuperação extrajudicial na lista consultada (AALR, AERI, BRKM, LUPA, ONCO, TXRX e respectivas classes) consta na planilha.
+- Não foi identificada OPA vigente/em andamento no painel CVM consultado (sem itens em "EM ANÁLISE" na página de laudis/editais em 2026-12-16).
+- Não foi identificada falência decretada vigente entre os emissores presentes na planilha; casos citados publicamente (ex.: RPMG, falência decretada conforme fato relevante divulgado em 31/08/2026) não constam na planilha.
+- Empresas presentes na planilha com histórico anterior de RJ, mas com encerramento confirmado por fonte oficial/documento oficial, foram MANTIDAS: AMER3 (Americanas S.A. - RJ encerrada 19/10/2026), LIGT3 (Light S.A. - RJ encerrada 09/09/2026), VIVR3 (Viver Incorporadora e Construtora S.A. - RJ encerrada 2021), PDGR3 (PDG Realty S.A. Empreend. e Participações - RJ encerrada 2021).
 
-2) Recuperação Judicial e Recuperação Extrajudicial
-- A edição mais recente localizada do Plantão da B3 (09/11/2026) listava em Recuperação Judicial: AMBP, AGXY, CTAX, BDLL, BOBR, ESTR, FICT, TOKY, HOOT, JFEN, LLBI, NEXP, OSXB, PMAM, RSID, CTSA e BHIA. Desses, nenhum ticker está presente na planilha.
-- A mesma edição listava em Recuperação Extrajudicial: BRKM, LUPA, TXRX, ONCO, AALR e AERI. Desses, nenhum ticker está presente na planilha.
-- AMER3 e AMER3F (Americanas) constaram em edição anterior da lista B3, mas há Fato Relevante/CVM de 19/10/2026 decretando o encerramento da RJ; a edição de 09/11/2026 não mais os lista como em RJ. Mantidos.
-- LIGT3 e LIGT3F (Light) constaram em edição anterior da lista B3, mas há Fato Relevante/CVM de 09/09/2026 decretando o encerramento da RJ; a edição de 09/11/2026 não mais os lista como em RJ. Mantidos.
-- PDGR3 e PDGR3F (PDG Realty), VIVR3 e VIVR3F (Viver), VSTE3 e VSTE3F (Veste) possuem histórico de recuperação judicial/extrajudicial encerrada; não foi identificada situação em andamento vigente. Mantidos.
-- AZUL3, AZUL3F, AZUL97, AZUL98 e AZUL99 (Azul) tiveram reestruturação Chapter 11 concluída em 20/02/2026 e não possuem RJ brasileira em andamento ou falência decretada confirmada. Mantidos.
-- GFSA3, GFSA3F, CEAB3, CEAB3F, GEPA3, GEPA4, GEPA3F, GEPA4F, DOTZ3, DOTZ3F e demais tickers checados não constavam nas listas oficiais B3 em RJ/RE nem possuíam decretação de falência confirmada nas fontes oficiais consultadas.
+RESULTADO:
+Nenhuma empresa foi excluída.
 
-3) Falência decretada
-- Oi S.A. teve falência decretada, mas OIBR3/OIBR4 não estão presentes na planilha.
-- FASA S.A. e FICT estavam em RJ, mas FASA/FICT não estão presentes na planilha; o documento CVM de 02/12/2026 informa expressamente que a falência da companhia não havia sido decretada até aquela data.
-- Gafisa possui pedidos de falência noticiados/contestados, mas não foi encontrada decretação judicial vigente em fontes oficiais. Mantida.
-- Nenhum outro ticker da planilha possuía falência decretada confirmada.
-
-Registro final:
-- Nenhuma exclusão aplicada.
-- Planilha b3_completo_fundamentos.xlsx mantida sem alterações nas linhas, abas, fórmulas, formatação, filtros ou freeze panes.
+Observação:
+- Nenhuma exclusão foi feita por rumor. Apenas critérios objetivos e vigentes seriam aplicados.
+- A planilha original não foi alterada (nenhuma linha removida; abas/estrutura/fórmulas/formatação preservadas).
