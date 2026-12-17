@@ -1,31 +1,62 @@
 RELATÓRIO DE EXCLUSÕES - b3_completo_fundamentos.xlsx
-Data da verificação: 2026-12-17
+Data da verificação concluída: 2026-12-17 (09:38-10:05 UTC)
 
 Nenhuma empresa foi excluída da planilha.
 
-Resumo da verificação (fontes oficiais consultadas):
-- CVM - Ofertas Públicas / OPA (SRE): https://sistemas.cvm.gov.br/ofertaspre.asp (consulta em 2026-12-17; páginas antigas de OPA: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/laudedit4.asp?Sit=Anal e https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opanal.asp - acesso por timeout; usado espelho B3/arquivos oficiais abaixo)
-- B3 - OPAs (Leilões): https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/ (consulta em 2026-12-17)
-- CVM - Companhias com registro suspenso (inclui casos de RJ/falência quando indicado): https://sistemas.cvm.gov.br/asp/cvmwww/ciasabertas/suspensas.asp (consulta em 2026-12-17; página com timeout, não pôde ser lida integralmente)
-- B3/CVM - Lista de empresas em recuperação judicial/extrajudicial (referência consolidada com base em B3, usada para triagem e confirmada por fatos relevantes): https://livrostrades.com/p/empresas-recuperacao-judicial (fonte citada: B3, atualizado em 2026-12-04; consulta em 2026-12-17)
-- Fatos relevantes CVM (RAD/ENET) para confirmações pontuais:
-  - Mills (MILS3) - fechamento aquisição de controle Loxam e protocolo de pedido de OPA unificada (em análise/pendente de registro): https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1597738&numSequencia=1122444&numVersao=1 (publicado 2026-12-07; consulta 2026-12-17)
-  - Desktop (DESK3) - conclusão de aquisição de controle pela Claro NXT e pedido de OPA unificada protocolado: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1573490&numSequencia=1098196&numVersao=1 (publicado 2026-10-01; consulta 2026-12-17)
-  - Unifique (FIQE3) - OPA anunciada; pedido de registro/andamento conforme fatos relevantes: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1592315&numSequencia=1117021&numVersao=1 (publicado 2026-11-23; consulta 2026-12-17)
-  - Kepler Weber (KEPL3) - OPA voluntária parcial registrada/publicada, leilão 2026-12-17: https://www.b3.com.br/data/files/89/D4/CF/B5/A4152A100E75222AAC094EA8/Projeto%20Lift%20-%20Edital%20%20-%20Consolidado%20-%20limpo%20%20-%2006.12.2026.pdf (edital consolidado; consulta 2026-12-17) e https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1600121&numSequencia=1124827&numVersao=1 (fato relevante 2026-12-11; consulta 2026-12-17)
-  - PDG Realty (PDGR3) - recuperação judicial encerrada em 14/10/2021 (não vigente): https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ== (fato relevante/encerramento; consulta 2026-12-17)
-  - Viver (VIVR3) - recuperação judicial encerrada em 17/12/2021 (não vigente): https://api.mziq.com/mzfilemanager/v2/d/da542117-e804-406e-8d78-1dff343916bc/19dd82f3-3de7-e2a9-16af-a55be66995c9?origin=2 (ITR 2T26, nota 1.1; consulta 2026-12-17)
-  - Light (LIGT3) - encerramento de RJ informado (não vigente): https://rad.cvm.gov.br/ENETWEB/frmExibirArquivoIPEExterno.aspx?ID=1566458 (fato relevante 2026-09-09; citado por B3/Livros&Trades; consulta 2026-12-17)
-  - Americanas (AMER3) - encerramento de RJ informado (não vigente): https://rad.cvm.gov.br/ENETWEB/frmExibirArquivoIPEExterno.aspx?ID=1578480 (fato relevante 2026-10-19; citado por B3/Livros&Trades; consulta 2026-12-17)
+A planilha original foi preservada sem alterações: 1928 ativos em Cotacoes_Atuais_B3, formulas, formatacao, abas, filtros e freeze panes mantidos.
 
-Empresas presentes na planilha verificadas e NÃO excluídas (motivo):
-- MILS3 (MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.) - OPA unificada por alienação de controle/conversão de registro protocolada na CVM; na página oficial de OPAs da B3 consta status "Em análise" (sem registro/leilão vigente confirmado). Não excluída por não haver confirmação de OPA vigente/em andamento nos termos de oferta registrada/vigente. Fontes: B3 OPAs https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/ (2026-12-17); CVM fato relevante https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1597738&numSequencia=1122444&numVersao=1 (2026-12-07).
-- AMER3 (AMERICANAS S.A.) - RJ encerrada (fato relevante 2026-10-19). Não excluída. Fonte: https://rad.cvm.gov.br/ENETWEB/frmExibirArquivoIPEExterno.aspx?ID=1578480 (consulta 2026-12-17).
-- LIGT3 (LIGHT S.A.) - RJ encerrada (fato relevante 2026-09-09). Não excluída. Fonte: https://rad.cvm.gov.br/ENETWEB/frmExibirArquivoIPEExterno.aspx?ID=1566458 (consulta 2026-12-17).
-- PDGR3 (PDG REALTY S.A.) - RJ encerrada em 2021; pagamentos seguem conforme plano, mas não é RJ em andamento. Não excluída. Fonte: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ== (consulta 2026-12-17).
-- VIVR3 (VIVER INCORPORADORA E CONSTRUTORA S.A.) - RJ encerrada em 2021. Não excluída. Fonte: https://api.mziq.com/mzfilemanager/v2/d/da542117-e804-406e-8d78-1dff343916bc/19dd82f3-3de7-e2a9-16af-a55be66995c9?origin=2 (consulta 2026-12-17).
-- HBRE3 (HBR REALTY) / ARML3 (ARMAC) - sem confirmação oficial de OPA vigente/RJ/RE/falência encontrada nas fontes consultadas. Mantidas.
+CRITERIO APLICADO
+- Excluir somente ativos da planilha com OPA registrada/publicada/vigente, recuperacao judicial em andamento, recuperacao extrajudicial em andamento ou falencia decretada, confirmados por fontes oficiais e atualizadas.
+- Nao excluir: OPA encerrada/cancelada/indeferida ou apenas em analise/pedido sem registro; RJ/RE encerrada; suspensao de registro por atraso informacional; rumores ou listas nao oficiais sem confirmacao.
+- Em caso de duvida, manter o ativo.
 
-Empresas de listas de RJ/RE/falência consultadas (B3/Livros&Trades, atualizado 2026-12-04) que NÃO constam na planilha: AGXY3, AMBP3, BDLL3/4, BOBR3/4, BHIA3, CTAX3/4, ESTR3/4, FASA3, TOKY3, HOOT4, JFEN3, LLBI3, NEXP3, OSXB3, PMAM3, RSID3, CTSA3/4, AALR3, AERI3, BRKM3/5/6, LUPA3, ONCO3, TXRX3/4, OIBR3/4, RPMG3, SLED3/4.
+FONTES OFICIAIS CONSULTADAS (2026-12-17)
+- B3 - OPAs/Leiloes: https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/leiloes/opas/
+- CVM - cadastro de companhias abertas (CAD): https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv
+- CVM - Informe de Dados Economico-Financeiros/IPE 2026: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip
+- CVM - registro de ofertas publicas/SRE: https://web.cvm.gov.br/sre-publico-cvm/#/consulta-oferta-publica
+- CVM - OPA registradas 2026: https://sistemas.cvm.gov.br/asp/cvmwww/registro/opa/opareg.asp?AnoProc=2026
+- CVM - companhias com registro suspenso: https://sistemas.cvm.gov.br/asp/cvmwww/ciasabertas/suspensas.asp
+- CVM/RAD - encerramento da RJ da Americanas, 19/10/2026, processo 0803087-20.2023.8.19.0001: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1578480&numSequencia=1103186&numVersao=1
+- CVM/RAD - encerramento da RJ da Light, 09/09/2026, processo 0843430-58.2023.8.19.0001: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566458&numSequencia=1091164&numVersao=1
+- CVM/RAD - sentenca de encerramento da RJ da Light, protocolo 1566459: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1566459&numSequencia=1091165&numVersao=1
+- CVM/RAD - parecer favoravel a OPA da B100, edital 29/05/2026: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1534329&numSequencia=1059035&numVersao=1
+- CVM/RAD - encerramento do prazo de adesao a OPA da EMAE, 27/05/2026: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1527614&numSequencia=1052320&numVersao=1
+- B3/CVM - edital/resumo/aditamentos da OPA da Kepler Weber: https://www.b3.com.br/data/files/1D/06/53/A8/09C22A100E75222AAC094EA8/Edital%20da%20OPA%20Kleper%20Weber%20S.A.%20-%20vf.pdf , https://www.b3.com.br/data/files/F9/E4/5A/0B/E4152A100E75222AAC094EA8/Resumo%20do%20Edital%20-%20OPA%20Kleper%20Weber%20S.A..pdf e https://www.b3.com.br/data/files/A6/A1/98/F3/62F72A108844552AAC094EA8/2026%2012%2015%20-%20Projeto%20Lift%20-%20segundo%20aditamento%20Edital.pdf
+- CVM/RAD - fato relevante da OPA da Kepler Weber, 11/12/2026: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1600121&numSequencia=1124827&numVersao=1
+- CVM/RAD - OPA da Mills, pedido unificado protocolado/em analise: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1597738&numSequencia=1122444&numVersao=1
+- CVM/RAD - OPA da Desktop, pedido unificado protocolado/em analise: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1573490&numSequencia=1098196&numVersao=1
+- CVM/RAD - OPA da Unifique, pedido/anuncio em analise: https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1592315&numSequencia=1117021&numVersao=1
+- CVM/RAD - PDG Realty, RJ encerrada em 14/10/2021: https://ri.pdg.com.br/Download.aspx?Arquivo=kARPHAhCVUmb3dlfrkNjeQ==
+- CVM/RAD - Viver, RJ encerrada em 17/12/2021: https://api.mziq.com/mzfilemanager/v2/d/da542117-e804-406e-8d78-1dff343916bc/19dd82f3-3de7-e2a9-16af-a55be66995c9?origin=2
 
-Observação: não foram excluídas empresas por rumores. OPAs encerradas/canceladas/indeferidas não foram usadas como critério de exclusão. Onde houve dúvida ou ausência de confirmação oficial de vigência, o ativo foi mantido.
+VARREDURA SISTEMATICA
+- Planilha: 1928 ativos; Codigos CVM e nomes cruzados com CAD (2682 registros) e IPE 2026 (44221 eventos).
+- CAD: 46 emissoras em "EM RECUPERACAO JUDICIAL OU EQUIVALENTE", 8 em "EM RECUPERACAO EXTRAJUDICIAL", 22 "FALIDA", 17 em "LIQUIDACAO EXTRAJUDICIAL", 3 em "LIQUIDACAO JUDICIAL" e 5 "PARALISADA". Apenas FALIDA corresponde automaticamente ao critrio de falencia decretada; os demais statuses foram confirmados caso a caso com IPE/RAD.
+- IPE 2026: 19 eventos de "OPA - Edital de Oferta Publica de Acoes", 271 eventos de RJ/RE e 23 eventos de falencia foram cruzados com os ativos presentes na planilha.
+- Resultado: nenhum ativo presente na planilha satisfaz os criterios de exclusao apos a validacao oficial.
+
+VERIFICACOES PONTUAIS DE ATIVOS PRESENTES NA PLANILHA (NAO EXCLUIDOS)
+- AMER3 / AMER3F (Americanas): manter. RJ encerrada por sentenca em 19/10/2026, processo 0803087-20.2023.8.19.0001, art. 63 da Lei 11.101/2005, com pareceres favoraveis da Administracao Judicial e do Ministerio Publico. O CAD ainda traz status antigo de RJ, mas o IPE/RAD de 19/10/2026 e o Earnings Release 3T26 confirmam o encerramento. A sentenca sujeita a recursos nao caracteriza RJ em andamento; o pedido de encerramento ja foi julgado.
+- LIGT3 / LIGT3F (Light): manter. RJ encerrada por sentenca em 09/09/2026, processo 0843430-58.2023.8.19.0001; obrigacoes vencidas no periodo de fiscalizacao declaradas cumpridas. O IPE 2026 registra "Encerramento da Recuperacao Judicial" em 09/09/2026 (protocolos 1566458 e 1566459).
+- BRAV3 / BRAV3F (Brava Energia): manter. OPA encerrada; CAD em FASE OPERACIONAL.
+- B1003 (B100): manter. OPA com edital em 29/05/2026 e comunicacao em 16/07/2026, com liquidacao/resultado posterior; B3 mostra condicoes excepcionais por free float de 0,12%, sem oferta vigente. CAD em FASE OPERACIONAL.
+- EMAE4 / EMAE4F (EMAE): manter. Comunicado CVM de 27/05/2026 informou encerramento do prazo de adesao da OPA da Sabesp, sem adesoes, com prazo adicional ate 26/06/2026. CAD em FASE OPERACIONAL.
+- MILS3 / MILS3F (Mills): manter. OPA unificada por alienacao de controle apenas em analise/pedido na B3 e na CVM; sem registro/leilao vigente confirmado. CAD em FASE OPERACIONAL.
+- GEPA3 / GEPA4 / GEPA3F / GEPA4F (Rio Paranapanema Energia): manter. Companhia em FASE OPERACIONAL/ATIVA desde 1999-07-14, distinta de "Paranapanema S.A. - EM RECUPERACAO JUDICIAL", que nao consta na planilha.
+- BSLI3 / BSLI4 (Blue Line): manter. Suspensao de registro por atraso informacional nao e uma das condicoes de exclusao.
+- PDGR3 (PDG Realty) e VIVR3 (Viver): manter. RJ encerrada em 2021; sem RJ/RE em andamento, OPA vigente ou falencia decretada confirmada.
+- HBRE3 (HBR Realty) e ARML3 (Armac): manter. Nenhuma confirmacao oficial de OPA vigente, RJ/RE em andamento ou falencia decretada nas fontes consultadas.
+
+OPAS/RJ/RE IDENTIFICADAS FORA DA PLANILHA OU JA ENCERRADAS
+- KEPL3 (Kepler Weber): OPA registrada/publicada com leilao em 17/12/2026, mas KEPL3 nao consta na planilha.
+- DESK3 (Desktop) e FIQE3 (Unifique): OPA em analise/pedido e nao constam na planilha.
+- PCAR3 / Companhia Brasileira de Distribuicao (GPA/CBD): nao constam na planilha, embora aparecam em fontes CVM como recuperacao extrajudicial.
+- Paranapanema S.A. - EM RECUPERACAO JUDICIAL: nao consta na planilha; nao confundir com Rio Paranapanema Energia.
+- OIBR3/OIBR4 e demais companhias em RJ/RE das listas de triagem: nao constam na planilha.
+- B100, EMAE e BRAVA: OPAs encerradas; ativos presentes mantidos.
+
+OBSERVACOES
+- Fontes secundarias (por exemplo, listas consolidadas de RJ/RE) foram usadas apenas para triagem; toda decisao de exclusao exigiria confirmacao em fonte oficial CVM/B3/Poder Judiciario.
+- Nao foram excluidas empresas por rumores, pedido de OPA sem registro/leilao vigente, OPA encerrada, RJ/RE encerrada ou pendencia informacional.
+- Onde houve dúvida ou ausência de confirmação oficial de vigência, o ativo foi mantido.
