@@ -1,5 +1,5 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-16 23:20 UTC (16/12/2026 20:20 BRT)
+Data/hora da verificação: 2026-12-17 03:41 UTC (17/12/2026 00:41 BRT)
 
 Solicitação executada: "oi, tudo bem?" (saudação + rotina de verificação
 do repositório; análise e atualização dos arquivos de controle na raiz).
@@ -9,37 +9,42 @@ Conteúdo verificado (raiz):
   (base local: INVEST.txt + cotações da planilha). Mantido.
 - CASAS.txt: recomendações consolidadas das 10 casas, atualização
   2026-12-13 00:32 BRT. Mantido.
-- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 16/12/2026; nenhuma
-  exclusão confirmada. Mantido.
+- EXCLUIDOS.txt: verificação de OPA/RJ/RE/falência de 17/12/2026; nenhuma
+  exclusão confirmada (OPA Kepler/KEPL3 parcial voluntária com leilão
+  17/12/2026 e pendências; Santander permuta/OPA em registro, sem impacto
+  nos ativos da planilha; demais casos pendentes/encerrados já
+  documentados). Mantido.
 - INVEST.txt: resumo consolidado de notícias de mercado (referências de
   10 a 12/12/2026). Mantido.
 - hoje.txt: recomendação objetiva de compra, perfil conservador, datada de
   12/12/2026. Mantido.
 - b3_completo_fundamentos.xlsx: planilha de fundamentos/cotações B3 (1928
-  tickers; abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo). Aba
-  Resumo atualizada nesta execução (metadados de verificação 16/12/2026
-  23:20 UTC). Abas, fórmulas, cotações e dados históricos preservados
-  (última carga automática 2026-12-15 07:15 UTC, último pregão na fonte
-  2026-12-14).
-- dolar.txt: conferido (já atualizado no dia) — Fechamento PTAX de
+  tickers; abas B3_Ticker_Produtos, Cotacoes_Atuais_B3 e Resumo). Mantida
+  (verificação de metadados anterior: 16/12/2026 23:20 UTC; sem apagar
+  abas, fórmulas ou dados históricos; última carga automática 2026-12-15
+  07:15 UTC, último pregão na fonte 2026-12-14).
+- dolar.txt: conferido — Fechamento PTAX mais recente disponível:
   16/12/2026 (USD venda R$ 5,7691 / compra R$ 5,7685; EUR venda R$ 6,1643
-  / compra R$ 6,1625; 13:10:05 BRT). Mantido sem alteração.
+  / compra R$ 6,1625; 13:10:05 BRT). Sem cotação PTAX de 17/12/2026
+  publicada neste horário. Mantido sem alteração.
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (16/12/2026 23:20 UTC / 20:20 BRT):
+Ações realizadas nesta execução (2026-12-17 03:41 UTC / 00:41 BRT):
 - Repositório analisado (estrutura, histórico git, workflows e arquivos).
 - API PTAX/Olinda (BCB) reconsultada: confirmado Fechamento PTAX de
-  16/12/2026 sem alteração (USD venda R$ 5,7691 / compra R$ 5,7685; EUR
-  venda R$ 6,1643 / compra R$ 6,1625; paridade EUR/USD 1,0685; 13:10:05
-  BRT).
+  16/12/2026 como último disponível (USD venda R$ 5,7691 / compra R$
+  5,7685; EUR venda R$ 6,1643 / compra R$ 6,1625; paridade EUR/USD
+  1,0685; 13:10:05 BRT). Não há boletim PTAX de 17/12/2026 até o momento.
 - dolar.txt conferido e mantido (já refletia o PTAX oficial de 16/12/2026).
-- b3_completo_fundamentos.xlsx: aba Resumo atualizada (linhas de
-  verificação/referência de câmbio) para 16/12/2026 23:20 UTC; sem apagar
-  abas, fórmulas ou dados históricos.
+- Verificação web de OPAs/RJ/RE/falência: sem nova exclusão confirmada
+  para tickers da planilha (KEPL3: OPA parcial voluntária registrada, sem
+  fechamento de capital/cancelamento; Santander: registro de permuta/OPA
+  em andamento, não afeta tickers da planilha; MILS3/DESK3/FIQE3 mantidos
+  conforme critério já documentado).
 - STATUS.txt atualizado na raiz com data/hora desta verificação.
-- Nenhum outro arquivo alterado (BESST/CASAS/EXCLUIDOS/INVEST/hoje mantidos;
-  sem fabricação de dados novos).
+- Nenhum outro arquivo alterado (BESST/CASAS/EXCLUIDOS/INVEST/hoje/dolar/
+  xlsx mantidos; sem fabricação de dados novos).
 - Nenhum arquivo criado em subpastas; pasta "resultados" não foi criada.
 
 Observações:
