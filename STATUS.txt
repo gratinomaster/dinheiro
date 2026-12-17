@@ -1,5 +1,5 @@
 STATUS DO REPOSITÓRIO
-Data/hora da verificação: 2026-12-17 10:51 UTC (17/12/2026 07:51 BRT)
+Data/hora da verificação: 2026-12-17 17:02 UTC (17/12/2026 14:02 BRT)
 
 Solicitação executada: "Atualize os 2 arquivos de textos que estão no meu computador e a planilha do excel com informações de hoje."
 
@@ -20,32 +20,28 @@ Conteúdo verificado (raiz):
   (A1:V1929, incluindo cabeçalho); abas B3_Ticker_Produtos,
   Cotacoes_Atuais_B3 e Resumo preservadas. Metadados de verificação
   atualizados em 17/12/2026 (sem inventar cotações). Mantida.
-- dolar.txt: atualizado com verificação de 17/12/2026 10:51 UTC; PTAX de
-  17/12/2026 ainda não publicado na consulta (BCB/Olinda). Último
-  fechamento PTAX mantido: 16/12/2026 (USD venda R$ 5,7691 / compra R$
-  5,7685; EUR venda R$ 6,1643 / compra R$ 6,1625; 13:10:05 BRT).
+- dolar.txt: atualizado com Fechamento PTAX de 17/12/2026 (BCB/Olinda,
+  13:10:25 BRT). USD venda R$ 5,7256 / compra R$ 5,7250; EUR venda
+  R$ 6,1270 / compra R$ 6,1252 (paridade EUR/USD 1,0701/1,0699).
 - .github/workflows/: automações (besst, casas, dolar, removefalencia,
   tabelarun, updateall, blank). Mantidas.
 
-Ações realizadas nesta execução (2026-12-17 10:51 UTC / 07:51 BRT):
+Ações realizadas nesta execução (2026-12-17 17:02 UTC / 14:02 BRT):
 - Repositório analisado (estrutura raiz, histórico git, workflows e
   arquivos de controle).
-- API PTAX/Olinda (BCB) consultada para 17/12/2026: CotacaoDolarDia e
-  CotacaoMoedaDia sem cotação publicada até o momento; último fechamento
-  confirmado 16/12/2026 (USD 5,7685/5,7691 compra/venda; EUR
-  6,1625/6,1643; paridade EUR/USD 1,0685/1,0683; 13:10:05 BRT).
-- dolar.txt atualizado com o status de 17/12/2026 e referência ao último
-  PTAX oficial disponível (16/12/2026).
+- API PTAX/Olinda (BCB) consultada para 17/12/2026: Fechamento PTAX
+  confirmado (17/12/2026 13:10:25 BRT) — USD 5,7250/5,7256 compra/venda;
+  EUR 6,1252/6,1270; paridade EUR/USD 1,0699/1,0701.
+- dolar.txt atualizado na raiz com o Fechamento PTAX oficial de 17/12/2026
+  e variação vs. 16/12/2026.
 - STATUS.txt atualizado na raiz com data/hora e resultado desta verificação.
 - b3_completo_fundamentos.xlsx: metadados da aba Resumo atualizados para
-  refletir a verificação de 17/12/2026; cotações/fórmulas/abas/dados
-  históricos preservados (sem nova carga de preços inventada).
+  refletir a verificação de 17/12/2026 com PTAX do dia; cotações/fórmulas/
+  abas/dados históricos preservados (sem nova carga de preços inventada).
 - Nenhum dado novo fabricado; nenhuma pasta "resultados" criada.
 
 Observações:
 - Os 2 arquivos de texto atualizados nesta execução: dolar.txt e STATUS.txt.
 - Planilha Excel atualizada: b3_completo_fundamentos.xlsx (metadados de
   verificação de 17/12/2026).
-- INVEST.txt e hoje.txt permanecem datados de 12/12/2026; preservados por
-  não haver base local confiável para regenerá-los sem inventar dados.
-- PTAX oficial mais recente confirmado: 16/12/2026 (USD R$ 5,7691 venda).
+- PTAX oficial confirmado (17/12/2026, Fechamento 13:10:25 BRT): USD R$ 5,7256 venda (-0,75% vs 16/12); EUR R$ 6,1270 venda (-0,61% vs 16/12).
