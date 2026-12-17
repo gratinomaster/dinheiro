@@ -1,16 +1,18 @@
-Dólar comercial — verificação 16/12/2026 (16:24 UTC; 13:24 BRT)
-Horário da verificação: 16/12/2026 16:24 UTC (16/12/2026 13:24 BRT).
-Mercado à vista doméstico (B3) em pregão neste horário (quarta-feira).
-Cotação PTAX de 16/12/2026 já divulgada (fechamento PTAX 13:10:05 BRT).
+Dólar comercial — verificação 17/12/2026 (10:51 UTC; 07:51 BRT)
+Horário da verificação: 17/12/2026 10:51 UTC (17/12/2026 07:51 BRT).
+Mercado à vista doméstico (B3) ainda não aberto neste horário (quinta-feira).
+Cotação PTAX de 17/12/2026 ainda não divulgada no momento da consulta.
 
-STATUS DE 16/12/2026 (16:24 UTC / 13:24 BRT):
-- PTAX (oficial, BCB): FECHAMENTO PTAX de 16/12/2026 divulgado.
+STATUS DE 17/12/2026 (10:51 UTC / 07:51 BRT):
+- PTAX (oficial, BCB): sem cotação PTAX publicada para 17/12/2026 até o momento
+  da consulta (API PTAX/Olinda: CotacaoDolarDia e CotacaoMoedaDia sem valores).
+- Último fechamento PTAX disponível: 16/12/2026.
   USD venda R$ 5,7691 | compra R$ 5,7685 (13:10:05 BRT).
   EUR venda R$ 6,1643 | compra R$ 6,1625 (paridade EUR/USD 1,0685/1,0683).
 - Variação USD (venda) vs fechamento PTAX de 15/12/2026 (R$ 5,7868): -0,31% (-R$ 0,0177).
 - Variação EUR (venda) vs fechamento PTAX de 15/12/2026 (R$ 6,2208): -0,91% (-R$ 0,0565).
 - Câmbio intraday: não consultado nesta verificação além do boletim PTAX. Usar PTAX/fechamento oficial como referência.
-- B3: em horário de pregão neste momento (referência operacional).
+- B3: fora do horário de pregão neste momento (referência operacional).
 
 FECHAMENTO PTAX DE 16/12/2026 (quarta-feira) — Banco Central (13:10:05 BRT):
 - Dólar (USD): venda R$ 5,7691 | compra R$ 5,7685.
