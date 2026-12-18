@@ -19,7 +19,7 @@ concurrency:
 jobs:
   executar-opencode:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 360
 
     steps:
 
@@ -66,29 +66,18 @@ jobs:
       # 4. VERIFICAR INSTALAÇÃO
       # =====================================
       - name: Verificar OpenCode
-        env:
-          OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL }}
         run: |
           set -euo pipefail
 
           opencode --version
 
-          if [ -z "${OPENCODE_MODEL:-}" ]; then
-            echo "::error::Configure OPENCODE_MODEL nas variáveis do GitHub."
-            exit 1
-          fi
-
-          echo "Modelo: $OPENCODE_MODEL"
+          echo "OpenCode instalado."
+          echo "Utilizando a configuração padrão do repositório."
 
       # =====================================
-      # 5. EXECUTAR PESQUISA AUTOMÁTICA
+      # 5. EXECUTAR SOLICITAÇÃO AUTOMÁTICA
       # =====================================
       - name: Atualizar youtubers.txt
-        env:
-          OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL }}
-
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-
         run: |
           set -euo pipefail
 
@@ -100,8 +89,6 @@ jobs:
 
           opencode run \
             --standalone \
-            --model "$OPENCODE_MODEL" \
-            --title "Pesquisa semanal de mercado financeiro" \
             "Pesquise na internet o que 3 dos maiores e mais relevantes YouTubers brasileiros de conteúdo sobre mercado financeiro estão falando e publicando nos últimos 7 dias.
 
           OBJETIVO:
@@ -186,11 +173,10 @@ jobs:
 
           ls -lh youtubers.txt
 
-          echo "Linhas geradas:"
-          wc -l < youtubers.txt
+          wc -l youtubers.txt
 
       # =====================================
-      # 6. VERIFICAR ALTERAÇÕES
+      # 6. VERIFICAR ARQUIVOS
       # =====================================
       - name: Verificar arquivos atualizados
         run: |
@@ -208,18 +194,10 @@ jobs:
           echo "ARQUIVO GERADO"
           echo "===================================="
 
-          find . -maxdepth 1 -type f \
-            -iname "youtubers.txt" \
-            -print
-
-          echo "===================================="
-          echo "INÍCIO DO RELATÓRIO"
-          echo "===================================="
-
           head -n 40 youtubers.txt
 
       # =====================================
-      # 7. COMMIT E PUSH AUTOMÁTICOS
+      # 7. COMMIT E PUSH
       # =====================================
       - name: Commit e push para o GitHub
         run: |
@@ -252,7 +230,7 @@ jobs:
           fi
 
       # =====================================
-      # 8. RESUMO DA EXECUÇÃO
+      # 8. RESUMO
       # =====================================
       - name: Resumo da execução
         if: success()
@@ -282,6 +260,5 @@ jobs:
           echo "===================================="
 
           echo "Verifique os logs das etapas anteriores."
-          echo "Confira a autenticação e o modelo do OpenCode."
 
           echo "===================================="
