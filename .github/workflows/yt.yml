@@ -1,5 +1,6 @@
 
 name: yt
+
 on:
   # Executar automaticamente a cada hora
   schedule:
@@ -18,12 +19,12 @@ concurrency:
 jobs:
   executar-opencode:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 60
 
     steps:
 
       # =====================================
-      # 1. Baixar repositório
+      # 1. BAIXAR REPOSITÓRIO
       # =====================================
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -32,10 +33,12 @@ jobs:
           persist-credentials: true
 
       # =====================================
-      # 2. Instalar dependências
+      # 2. INSTALAR DEPENDÊNCIAS
       # =====================================
       - name: Instalar dependências
         run: |
+          set -euo pipefail
+
           sudo apt-get update
 
           sudo apt-get install -y \
@@ -48,91 +51,197 @@ jobs:
             git
 
       # =====================================
-      # 3. Instalar OpenCode
+      # 3. INSTALAR OPENCODE
       # =====================================
       - name: Instalar OpenCode
         run: |
+          set -euo pipefail
+
           curl -fsSL https://opencode.ai/install | bash
 
           echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       # =====================================
-      # 4. Verificar instalação
+      # 4. VERIFICAR INSTALAÇÃO
       # =====================================
       - name: Verificar OpenCode
-        run: |
-          opencode --version
-
-      # =====================================
-      # 5. Executar solicitação automática
-      # =====================================
-      - name: Atualizar arquivos de texto e Excel
+        env:
+          OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL }}
         run: |
           set -euo pipefail
+
+          opencode --version
+
+          if [ -z "${OPENCODE_MODEL:-}" ]; then
+            echo "::error::Configure OPENCODE_MODEL nas variáveis do GitHub."
+            exit 1
+          fi
+
+          echo "Modelo: $OPENCODE_MODEL"
+
+      # =====================================
+      # 5. EXECUTAR PESQUISA AUTOMÁTICA
+      # =====================================
+      - name: Atualizar youtubers.txt
+        env:
+          OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL }}
+
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+        run: |
+          set -euo pipefail
+
+          cd "$GITHUB_WORKSPACE"
 
           echo "===================================="
           echo "INICIANDO ATUALIZAÇÃO"
           echo "===================================="
 
-          opencode run --dir "$GITHUB_WORKSPACE" \
-            "veja o que 3 dos maiores youtubers estão falando sobre mercado financeiro nessa semana e salve o resultado no arquivo youtubers.txt."
+          opencode run \
+            --standalone \
+            --model "$OPENCODE_MODEL" \
+            --title "Pesquisa semanal de mercado financeiro" \
+            "Pesquise na internet o que 3 dos maiores e mais relevantes YouTubers brasileiros de conteúdo sobre mercado financeiro estão falando e publicando nos últimos 7 dias.
 
+          OBJETIVO:
 
+          Produzir um relatório atualizado sobre os principais assuntos discutidos pelos três criadores.
+
+          1. IDENTIFICAÇÃO DOS CANAIS
+
+          Selecione três grandes criadores brasileiros do segmento financeiro, considerando relevância, audiência e atividade recente.
+
+          Para cada um, informe:
+          - Nome do YouTuber.
+          - Nome do canal.
+          - Link do canal.
+
+          2. PESQUISA DOS VÍDEOS
+
+          Pesquise os vídeos publicados nos últimos 7 dias.
+
+          Identifique:
+          - Título dos vídeos.
+          - Data de publicação.
+          - Link original.
+          - Principais assuntos abordados.
+          - Resumo das opiniões e análises.
+
+          3. TEMAS DO MERCADO FINANCEIRO
+
+          Observe especialmente:
+          - Bolsa de valores brasileira.
+          - Ações e fundos imobiliários.
+          - Economia brasileira.
+          - Taxa Selic e juros.
+          - Inflação.
+          - Dólar.
+          - Economia internacional.
+          - Investimentos e oportunidades.
+          - Riscos e perspectivas do mercado.
+
+          4. COMPARAÇÃO
+
+          Compare os três criadores e identifique:
+          - Temas em comum.
+          - Divergências de opiniões.
+          - Assuntos que receberam maior atenção.
+          - Tendências e expectativas mencionadas.
+
+          5. CONCLUSÃO
+
+          Apresente uma síntese dos principais acontecimentos e discussões da semana.
+
+          REGRAS IMPORTANTES:
+
+          - Utilize informações recentes e verificáveis.
+          - Priorize vídeos publicados nos últimos 7 dias.
+          - Não invente declarações, datas, títulos ou links.
+          - Diferencie opiniões dos YouTubers de fatos econômicos.
+          - Inclua os links das fontes consultadas.
+          - Se não encontrar informações suficientes, informe isso claramente.
+          - Escreva em português brasileiro.
+
+          ARQUIVO DE DESTINO:
+
+          Crie ou atualize o arquivo youtubers.txt na raiz do repositório.
+
+          Substitua o conteúdo anterior por uma nova pesquisa completa.
+
+          Organize o documento com título, data da pesquisa, identificação dos canais, análises individuais, comparação e conclusão."
+
+          # =====================================
+          # VERIFICAR ARQUIVO GERADO
+          # =====================================
+
+          if [ ! -s youtubers.txt ]; then
+            echo "::error::O OpenCode não criou youtubers.txt."
+            exit 1
+          fi
+
+          echo "===================================="
+          echo "PESQUISA CONCLUÍDA"
+          echo "===================================="
+
+          ls -lh youtubers.txt
+
+          echo "Linhas geradas:"
+          wc -l < youtubers.txt
 
       # =====================================
-      # 6. Verificar arquivos
+      # 6. VERIFICAR ALTERAÇÕES
       # =====================================
       - name: Verificar arquivos atualizados
         run: |
           set -euo pipefail
 
+          cd "$GITHUB_WORKSPACE"
+
           echo "===================================="
-          echo "ARQUIVOS DO REPOSITÓRIO"
+          echo "STATUS DO REPOSITÓRIO"
           echo "===================================="
 
           git status --short
 
           echo "===================================="
-          echo "ARQUIVOS DE TEXTO"
+          echo "ARQUIVO GERADO"
           echo "===================================="
 
-          find . -type f \
-            \( -iname "*.txt" -o -iname "*.md" \) \
-            -not -path "./.git/*" \
+          find . -maxdepth 1 -type f \
+            -iname "youtubers.txt" \
             -print
 
           echo "===================================="
-          echo "PLANILHAS EXCEL"
+          echo "INÍCIO DO RELATÓRIO"
           echo "===================================="
 
-          find . -type f \
-            -iname "*.xlsx" \
-            -not -path "./.git/*" \
-            -print
+          head -n 40 youtubers.txt
 
       # =====================================
-      # 7. Commit e push
+      # 7. COMMIT E PUSH AUTOMÁTICOS
       # =====================================
       - name: Commit e push para o GitHub
         run: |
           set -euo pipefail
+
+          cd "$GITHUB_WORKSPACE"
 
           git config user.name "github-actions[bot]"
 
           git config user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -A
+          git add -- youtubers.txt
 
           if git diff --cached --quiet; then
 
-            echo "Nenhuma alteração para commit."
+            echo "Nenhuma alteração para publicar."
 
           else
 
             git commit -m \
-              "Atualização automática dos arquivos de texto e Excel"
+              "Atualização automática da pesquisa financeira"
 
             git push origin "HEAD:${GITHUB_REF_NAME}"
 
@@ -143,7 +252,7 @@ jobs:
           fi
 
       # =====================================
-      # 8. Resumo
+      # 8. RESUMO DA EXECUÇÃO
       # =====================================
       - name: Resumo da execução
         if: success()
@@ -152,16 +261,27 @@ jobs:
           echo "EXECUÇÃO CONCLUÍDA"
           echo "===================================="
 
-          echo "Solicitação:"
-          echo "Atualizar os 2 arquivos de textos e a planilha Excel."
-
-          echo "Frequência: A cada 1 hora"
+          echo "Pesquisa: 3 YouTubers financeiros"
+          echo "Período: Últimos 7 dias"
+          echo "Arquivo: youtubers.txt"
+          echo "Frequência: A cada hora"
           echo "Destino: Raiz do repositório"
           echo "Commit: Automático"
           echo "Push: Automático"
 
           echo "===================================="
-          
-          
-          
-  
+
+      # =====================================
+      # 9. INFORMAR FALHAS
+      # =====================================
+      - name: Informar falha
+        if: failure()
+        run: |
+          echo "===================================="
+          echo "A EXECUÇÃO FALHOU"
+          echo "===================================="
+
+          echo "Verifique os logs das etapas anteriores."
+          echo "Confira a autenticação e o modelo do OpenCode."
+
+          echo "===================================="
