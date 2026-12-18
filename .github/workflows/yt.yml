@@ -2,11 +2,9 @@
 name: yt
 
 on:
-  # Executar automaticamente a cada hora
   schedule:
     - cron: '0 * * * *'
 
-  # Permitir execução manual
   workflow_dispatch:
 
 permissions:
@@ -63,19 +61,19 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       # =====================================
-      # 4. VERIFICAR INSTALAÇÃO
+      # 4. VERIFICAR OPENCODE
       # =====================================
-      - name: Verificar OpenCode
+      - name: Verificar instalação
         run: |
           set -euo pipefail
 
           opencode --version
 
           echo "OpenCode instalado."
-          echo "Utilizando a configuração padrão do repositório."
+          echo "Modelo: DeepSeek Flash Free"
 
       # =====================================
-      # 5. EXECUTAR SOLICITAÇÃO AUTOMÁTICA
+      # 5. PESQUISAR E ATUALIZAR ARQUIVO
       # =====================================
       - name: Atualizar youtubers.txt
         run: |
@@ -84,11 +82,14 @@ jobs:
           cd "$GITHUB_WORKSPACE"
 
           echo "===================================="
-          echo "INICIANDO ATUALIZAÇÃO"
+          echo "INICIANDO PESQUISA"
           echo "===================================="
 
           opencode run \
             --standalone \
+            --auto \
+            --model opencode/deepseek-v4.1-flash-free \
+            --title "Pesquisa de mercado financeiro" \
             "Pesquise na internet o que 3 dos maiores e mais relevantes YouTubers brasileiros de conteúdo sobre mercado financeiro estão falando e publicando nos últimos 7 dias.
 
           OBJETIVO:
@@ -102,6 +103,7 @@ jobs:
           Para cada um, informe:
           - Nome do YouTuber.
           - Nome do canal.
+          - Quantidade aproximada de inscritos.
           - Link do canal.
 
           2. PESQUISA DOS VÍDEOS
@@ -109,8 +111,8 @@ jobs:
           Pesquise os vídeos publicados nos últimos 7 dias.
 
           Identifique:
-          - Título dos vídeos.
-          - Data de publicação.
+          - Título original em português.
+          - Data exata de publicação.
           - Link original.
           - Principais assuntos abordados.
           - Resumo das opiniões e análises.
@@ -136,18 +138,24 @@ jobs:
           - Assuntos que receberam maior atenção.
           - Tendências e expectativas mencionadas.
 
-          5. CONCLUSÃO
+          5. CHECAGEM DE FATOS
+
+          Consulte fontes externas confiáveis, como Banco Central, Copom, IBGE, B3 e instituições financeiras.
+
+          Separe claramente fatos econômicos de opiniões dos criadores.
+
+          6. CONCLUSÃO
 
           Apresente uma síntese dos principais acontecimentos e discussões da semana.
 
           REGRAS IMPORTANTES:
 
-          - Utilize informações recentes e verificáveis.
-          - Priorize vídeos publicados nos últimos 7 dias.
-          - Não invente declarações, datas, títulos ou links.
+          - Considere os últimos 7 dias a partir da data atual.
+          - Não inclua vídeos anteriores à janela como se fossem recentes.
+          - Não invente declarações, datas, títulos, inscritos ou links.
           - Diferencie opiniões dos YouTubers de fatos econômicos.
-          - Inclua os links das fontes consultadas.
-          - Se não encontrar informações suficientes, informe isso claramente.
+          - Inclua links verificáveis das fontes consultadas.
+          - Se não conseguir acessar transcrições, utilize descrições e capítulos oficiais e informe essa limitação.
           - Escreva em português brasileiro.
 
           ARQUIVO DE DESTINO:
@@ -156,27 +164,39 @@ jobs:
 
           Substitua o conteúdo anterior por uma nova pesquisa completa.
 
-          Organize o documento com título, data da pesquisa, identificação dos canais, análises individuais, comparação e conclusão."
+          Organize o documento com:
+          - Título e data da pesquisa.
+          - Período analisado.
+          - Identificação dos três canais.
+          - Relação dos vídeos.
+          - Análises individuais.
+          - Comparação dos criadores.
+          - Checagem dos fatos econômicos.
+          - Limitações da pesquisa.
+          - Conclusão.
+
+          Salve o arquivo antes de finalizar."
 
           # =====================================
-          # VERIFICAR ARQUIVO GERADO
+          # 6. VERIFICAR ARQUIVO
           # =====================================
+          echo "===================================="
+          echo "VERIFICANDO RESULTADO"
+          echo "===================================="
 
           if [ ! -s youtubers.txt ]; then
-            echo "::error::O OpenCode não criou youtubers.txt."
+            echo "::error::Arquivo youtubers.txt não foi criado."
             exit 1
           fi
 
-          echo "===================================="
-          echo "PESQUISA CONCLUÍDA"
-          echo "===================================="
-
+          echo "Arquivo encontrado:"
           ls -lh youtubers.txt
 
+          echo "Quantidade de linhas:"
           wc -l youtubers.txt
 
       # =====================================
-      # 6. VERIFICAR ARQUIVOS
+      # 7. VERIFICAR ALTERAÇÕES
       # =====================================
       - name: Verificar arquivos atualizados
         run: |
@@ -184,20 +204,16 @@ jobs:
 
           cd "$GITHUB_WORKSPACE"
 
-          echo "===================================="
-          echo "STATUS DO REPOSITÓRIO"
-          echo "===================================="
-
           git status --short
 
           echo "===================================="
-          echo "ARQUIVO GERADO"
+          echo "INÍCIO DO RELATÓRIO"
           echo "===================================="
 
           head -n 40 youtubers.txt
 
       # =====================================
-      # 7. COMMIT E PUSH
+      # 8. COMMIT E PUSH
       # =====================================
       - name: Commit e push para o GitHub
         run: |
@@ -230,7 +246,7 @@ jobs:
           fi
 
       # =====================================
-      # 8. RESUMO
+      # 9. RESUMO
       # =====================================
       - name: Resumo da execução
         if: success()
@@ -239,18 +255,18 @@ jobs:
           echo "EXECUÇÃO CONCLUÍDA"
           echo "===================================="
 
+          echo "Modelo: DeepSeek Flash Free"
           echo "Pesquisa: 3 YouTubers financeiros"
           echo "Período: Últimos 7 dias"
           echo "Arquivo: youtubers.txt"
           echo "Frequência: A cada hora"
-          echo "Destino: Raiz do repositório"
           echo "Commit: Automático"
           echo "Push: Automático"
 
           echo "===================================="
 
       # =====================================
-      # 9. INFORMAR FALHAS
+      # 10. INFORMAR FALHAS
       # =====================================
       - name: Informar falha
         if: failure()
@@ -259,6 +275,7 @@ jobs:
           echo "A EXECUÇÃO FALHOU"
           echo "===================================="
 
-          echo "Verifique os logs das etapas anteriores."
+          echo "Verifique as permissões, o modelo,"
+          echo "a autenticação e o acesso à pesquisa web."
 
           echo "===================================="
