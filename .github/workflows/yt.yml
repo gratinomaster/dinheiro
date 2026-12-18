@@ -1,6 +1,5 @@
 
-name: BESSST
-
+name: yt
 on:
   # Executar automaticamente a cada hora
   schedule:
