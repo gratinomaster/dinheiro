@@ -1,149 +1,69 @@
-================================================================
 RECOMENDAÇÃO OBJETIVA DE COMPRA — PERFIL CONSERVADOR
-Data da análise: 18/12/2026 (sexta-feira)
-================================================================
+Data da análise: 25/12/2026 (quinta-feira, Natal; B3 fechada)
 
-Fontes e datas da informação (sem inventar cotação de hoje):
-- INVEST.txt — notícias coletadas em 18/12/2026.
-- b3_completo_fundamentos.xlsx, aba Cotacoes_Atuais_B3 — preço, variação
-  e volume do pregão de 14/12/2026 (carga em 15/12/2026); fundamentos e
-  proventos da base Fundamentus de 19/10/2026. P/L e DY da planilha já
-  foram recalculados com o preço de 14/12/2026.
-- CASAS.txt — consolidação de 10 casas, atualizada em 17/12/2026.
-- BESST.txt — ranking fundamentalista por setor, 17/12/2026.
-- dolar.txt — PTAX oficial BCB de 17/12/2026: USD venda R$ 5,7256.
-  INVEST.txt indica Ibovespa em queda no dia e dólar em torno de R$ 5,68.
+Fontes usadas (sem inventar cotação em tempo real):
+- INVEST.txt — consolidação de notícias de 25/12/2026 (Times Brasil, CNN Brasil Money, Valor, InvestNews, Bloomberg Línea).
+- b3_completo_fundamentos.xlsx, aba Cotacoes_Atuais_B3 — preços/variação/volume do fechamento de 21/12/2026 (fonte Yahoo Finance; última carga registrada em 21/12/2026 17:11:06 BRT). Fundamentos/proventos preservados da base Fundamentus (19/10/2026); P/L e DY recalculados com o preço de 21/12/2026.
+- BESST.txt (17/12/2026) e STATUS.txt (17/12/2026) — contexto de ranking e verificação do repositório.
+
+Contexto (notícias): Ibovespa ~166,9 mil pts e dólar ~R$ 5,65 no pano de mercado (INVEST.txt). Debate sobre corte antecipado da Selic convive com Orçamento 2027 rígido (R$ 2,8 tri; só 10,6% remanejável), inflação resiliente, risco fiscal e alerta de recessão/juros altos por mais tempo. No exterior, Fed com viés de juros altos, dívida global elevada, restrições a chips de IA e tensões geopolíticas (Cuba, Rússia/Finlândia) aumentam volatilidade; o real segue exposto ao carry trade. No Brasil, reforma tributária adiada (impacto fiscal estimado de R$ 11,3 bi), casos de reestruturação de dívida (Casas Bahia, Raízen) e ruído regulatório/político reforçam cautela.
 
 ----------------------------------------------------------------
-O QUE MUDOU DESDE A ÚLTIMA ANÁLISE (12/12) — POR QUE REDUZIR RISCO
+1) O QUE COMPRAR (objetivo)
 ----------------------------------------------------------------
-- Inflação: o BC prevê que a inflação se distancie "ainda mais" da meta;
-  o mercado elevou expectativas para 2027 e 2029 e o BC cortou a projeção
-  de PIB de 2027. Selic em 13,75%, com debate entre corte antecipado e
-  manutenção por mais tempo (INVEST.txt, CASAS.txt).
-- Bancos: decisões do STF no caso Banco Master/BRB e passivos ligados ao
-  Master no balanço do BRB adicionam risco de governança ao setor; a
-  proposta de CSLL de bancos segue no radar (INVEST.txt, CASAS.txt).
-- Petróleo: Brent perto de US$ 90 com ataques a petroleiros iranianos
-  fora do Estreito de Ormuz — alta de commodity é risco de inflação, não
-  abrigo para preservação de capital (INVEST.txt).
-- Exterior: "triple witching" em Wall Street (~US$ 7,6 tri em opções) e
-  queda de Micron pressionando futuros do Nasdaq → mais volatilidade.
-- Positivo, mas insuficiente: arrecadação federal recorde em novembro
-  (R$ 253,92 bi), LDO e regras para corte de emendas aprovadas. A execução
-  fiscal e o corte efetivo de gastos ainda não estão comprovados.
-- Reforma tributária: STF manteve o cronograma do IBS/CBS e a Receita
-  restringiu créditos para CBS — custo de compliance segue presente.
+Alocação sugerida para perfil conservador: 85% renda fixa / 15% ações defensivas.
 
-----------------------------------------------------------------
-1) RESPOSTA DIRETA: O QUE COMPRAR
-----------------------------------------------------------------
-Alocação recomendada hoje: 80% renda fixa / 20% ações defensivas.
+RENDA FIXA — 85% (núcleo da carteira)
+- 50% Tesouro Selic (ou CDB 100% CDI com liquidez diária e garantia FGC): reserva, liquidez e menor marcação a mercado.
+- 35% Tesouro IPCA+ com vencimento compatível com o objetivo (levar até o vencimento). Evitar vender antes do prazo em cenário de estresse de juros.
 
-RENDA FIXA — 80%
-  45% Tesouro Selic (reserva de liquidez). CDB com FGC e liquidez
-      diária só se o rendimento líquido superar o do Tesouro.
-  35% Tesouro IPCA+ (âncora de longo prazo), somente levado ao
-      vencimento. Se precisar vender antes, encurtar a duration.
-      Evitar prefixado longo enquanto expectativas de inflação sobem.
+AÇÕES DEFENSIVAS — 15% (somente dinheiro que pode ficar investido por 3+ anos)
+- 9% ISAE4 (ISA Energia Brasil) — compra principal.
+- 6% CMIG4 (Cemig PN) — complemento para diversificação dentro de utilities.
 
-AÇÕES — 20%
-  8% ISAE4 — transmissão de energia, receita contratada/regulada.
-  7% CMIG4 — utility regulada, maior liquidez entre as três.
-  5% PSSA3 — seguros, ROE alto e payout coberto; peso menor pela
-      liquidez inferior.
+Se quiser comprar apenas 1 ação: ISAE4, com limite de 8%–10% da carteira total.
+Se não quiser risco de bolsa agora: 100% renda fixa (60% Selic / 40% IPCA+ até o vencimento).
 
-Se quiser uma única ação: ISAE4, com teto de 8%-10% da carteira total.
-Se 20% em ações for desconfortável: 90% renda fixa (50% Selic / 40%
-IPCA+) e 10% apenas em ISAE4.
+Números da planilha (fechamento 21/12/2026; fundamentos/proventos base 19/10/2026):
+  Ticker  Preço(R$)  Var.dia  P/L   P/VP  DY%   ROE%   Payout*  Vol.(dia)  Última data-ex
+  ISAE4     26,29    +1,43%  6,56  0,83  7,76  12,71   50,9%   2,12 mi    08/10/2026
+  CMIG4     11,40    +1,60%  7,22  1,13  8,96  15,75   64,7%   4,69 mi    22/09/2026
+  (*Payout = Proventos 12m / LPA, calculado com dados da planilha: ISAE4 2,0397/4,0070; CMIG4 1,0211/1,5780.)
 
-Números da planilha (fechamento de 14/12/2026; fundamentos de 19/10/2026):
-  Ativo  Peso  Preço(R$)  Var%dia  P/L   P/VP  DY%   ROE%  Payout*  Volume
-  ISAE4   8%     25,54     -0,89   6,37  0,83  7,99  12,71  50,9%   6,38 mi
-  CMIG4   7%     10,95     +0,55   6,94  1,13  9,33  15,75  64,7%  47,73 mi
-  PSSA3   5%     41,15     -0,15   7,43  1,73  7,29  22,84  54,2%   2,70 mi
-  * Payout = proventos de 12 meses ÷ LPA (dados da planilha).
-
-Execução: arredondar para lotes inteiros; sobra vai para o Tesouro Selic;
-entrar em três tranches (40% / 30% / 30%) com ordens limitadas; evitar
-ordens a mercado em dias de notícia fiscal ou de expiração de opções;
-revalidar preço, data-ex, payout e últimos resultados antes da ordem.
+Execução (quando a B3 reabrir): usar ordens limitadas; dividir em 2–3 entradas; arredondar para lotes inteiros e deixar sobra no Tesouro Selic; conferir cotação atual, liquidez, data-com/ex e fatos relevantes antes da ordem. Não usar ordem a mercado na abertura.
 
 ----------------------------------------------------------------
 2) JUSTIFICATIVA
 ----------------------------------------------------------------
-- Renda fixa: com Selic de 13,75% e inflação acima da meta, o carrego é
-  a melhor proteção para perfil conservador. O Tesouro Selic dá liquidez
-  para aproveitar oportunidades; o IPCA+ protege poder de compra apenas
-  se mantido até o vencimento.
-- ISAE4: P/L de 6,37 e P/VP de 0,83 (desconto sobre o valor patrimonial),
-  DY de 7,99% com payout de 50,9% e receita previsível. É o nome mais
-  consensual entre os três: Ágora Top 10 e Dividendos, Genial, BB
-  Dividendos e Santander Dividendos (CASAS.txt).
-- CMIG4: DY de 9,33%, P/L de 6,94 e payout de 64,7%, com 47,7 milhões de
-  ações negociadas na base — a maior liquidez do trio. Boa relação entre
-  renda e previsibilidade no ranking BESST, sem depender de commodity.
-- PSSA3: ROE de 22,84%, DY de 7,29% e payout de 54,2%. Aparece no Top 10
-  e na carteira de dividendos da Safra, na carteira de dividendos do BTG
-  e como COMPRA na Blue3. Peso reduzido por negociar ~2,7 milhões/dia.
-- Por que 20% e não 30% em ações: inflação se afastando da meta, caso
-  Master/BRB, petróleo em alta e volatilidade externa aumentam o risco de
-  perda temporária. Preservação de capital vem antes de maximize yield.
+- Por que renda fixa primeiro: para conservador, com Selic ainda alta e incerteza fiscal/inflação/global, o carrego da renda fixa protege capital melhor que buscar "yield" alto em ação. Selic dá liquidez; IPCA+ protege poder de compra se carregado ao vencimento.
+- Por que ISAE4: negócio de transmissão/energia regulada (receita mais previsível), P/VP 0,83 (abaixo de 1), P/L 6,56, DY 7,76% e payout de 50,9% (dividendo coberto pelo lucro na base). É o nome mais equilibrado entre preço, previsibilidade e sustentabilidade do provento.
+- Por que CMIG4 como complemento: DY 8,96% com payout 64,7%, P/L 7,22 e volume maior (4,69 mi), oferecendo diversificação no setor elétrico sem concentrar tudo em um único papel.
+- Por que não aumentar a fatia em ações: o noticiário mostra riscos simultâneos (fiscal, juros globais, geopolítica, regulação de chips/IA, câmbio). Preservação de capital tem prioridade sobre retorno.
 
-Onde NÃO colocar agora:
-- ITUB4 (R$ 38,80; P/L 9,20; DY 8,16%; payout 75,0%): é consenso das
-  casas, mas o caso Master/BRB, a CSLL de bancos e o crédito mais fraco
-  o tiram do núcleo conservador. Fica em watchlist.
-- RDOR3 (DY 11,64% / payout 191,9%), SBSP3 (12,49% / 152,2%), VIVT3
-  (7,30% / 124,1%), ALOS3 (12,22% / 177,3%), CPLE3 (7,16% / 101,9%) e
-  EQTL3 (payout 206,5%): dividendos não cobertos pelo LPA na base.
-- EMBJ3 (P/L 35,49; DY 1,08%): consenso das casas, mas tese de crescimento
-  e câmbio, inadequada ao perfil.
-- PETR4/PRIO3: Brent perto de US$ 90 eleva o preço, mas também o risco
-  geopolítico e de inflação; PETR4 variou -3,94% no pregão da planilha.
-- BAZA3 (DY 18,79%; P/L 3,90): apenas 1,5 mil ações negociadas — ilíquido.
-- Cripto, small caps ilíquidas e empresas em reestruturação citadas nas
-  notícias (Raízen, CSN, Braskem) ficam de fora.
+O que NÃO comprar agora (perfil conservador):
+- PETR4/PRIO3: exposição a petróleo/geopolítica; preço pode oscilar com choques externos (boa empresa não significa risco baixo para conservador).
+- BAZA3: apesar de múltiplos baratos, liquidez muito baixa (1,3 mil ações no registro da planilha) — risco de não conseguir sair.
+- BBAS3/BBSE3/ITUB4/BBDC4 como núcleo conservador agora: bancos/financeiros sensíveis a juros, crédito, fiscal e ruído político/jurídico; BBSE3 tem P/VP elevado (6,40) e payout próximo de 100%.
+- SBSP3/CEBR3/VIVT3/CPLE3: payout acima de ~100% na base (dividendo pode não se repetir).
+- EMBJ3: P/L 34,76 e tese de crescimento/câmbio, inadequada para preservação.
+- Small caps ilíquidas, FIDCs, cripto, "apostas" de IA e empresas em reestruturação citadas nas notícias (Raízen, Casas Bahia).
 
 ----------------------------------------------------------------
-3) RISCOS
+3) RISCOS PRINCIPAIS
 ----------------------------------------------------------------
-- Inflação e juros: IPCA acima da meta e expectativas em alta podem
-  manter a Selic em 13,75% por mais tempo; o Tesouro IPCA+ sofre
-  marcação a mercado se vendido antes do vencimento.
-- Fiscal: arrecadação recorde e LDO ajudam, mas execução e corte de gastos
-  seguem incertos; o pacote pode ser desidratado na regulamentação.
-- Regulatório/setorial: ISAE4 depende de revisões tarifárias; CMIG4 tem
-  controle estatal e risco de decisões políticas; PSSA3 está sujeita a
-  sinistralidade e regulação de seguros.
-- Governança bancária: o caso Master/BRB e a CSLL podem contaminar o
-  setor financeiro — motivo para manter ITUB4 fora do núcleo.
-- Geopolítica: ataques a petroleiros e Brent perto de US$ 90 podem
-  pressionar inflação global, câmbio e fluxo para emergentes.
-- Exterior: expiração de opções (~US$ 7,6 tri) e volatilidade de IA/chips
-  podem aumentar a aversão a risco e atingir a B3.
-- Tributário: IBS/CBS, créditos CBS e mudanças na tributação de
-  investimentos podem reduzir o retorno líquido — recalcular sempre.
-- Dividendos: payout passado não se repete; os proventos de 12 meses vêm
-  da base de 19/10/2026 e podem mudar.
-- Dados e liquidez: os preços da planilha são de 14/12/2026, não de hoje;
-  ISAE4 e PSSA3 têm volume menor que CMIG4. Usar ordens limitadas.
+- Mercado/juro: corte da Selic pode demorar; juros longos podem subir e pressionar preços de ações e marcação de IPCA+ antes do vencimento.
+- Fiscal/político: execução do Orçamento 2027, reforma tributária e ruído político podem afetar câmbio, inflação e prêmio de risco.
+- Regulatório/setorial: ISAE4/CMIG4 dependem de regras do setor elétrico, revisões tarifárias/contratuais, hidrologia e decisões regulatórias; CMIG4 também tem componente de risco de governança estatal.
+- Dividendos: DY e payout são históricos (base 19/10/2026) e não são garantia; podem cair por lucro menor, investimento ou decisão de assembleia.
+- Dados de preço: a planilha reflete fechamento de 21/12/2026; o próximo preço de negociação pode abrir com gap. Confirmar cotação, volume e eventos antes de comprar.
+- Liquidez/execução: ISAE4 tem volume menor que blue chips; usar ordem limitada.
+- Risco externo: Fed, dólar forte, geopolítica e aversão a risco podem derrubar a bolsa mesmo em ativos defensivos.
 
 ----------------------------------------------------------------
 4) GATILHOS DE REVISÃO
 ----------------------------------------------------------------
-- Elevar ações para 25%-30%: execução fiscal crível, expectativas de
-  inflação em queda, PTAX abaixo de R$ 5,60 e juros longos recuando.
-  Nesse cenário, ITUB4 pode entrar com até 5%.
-- Reduzir para 10% em ações ou ficar 100% em renda fixa: piora do caso
-  Master/BRB, pacote fiscal travado, dólar acima de R$ 5,80 por vários
-  dias, petróleo em alta sustentada ou corte de dividendos.
-- Antes de executar: confirmar cotação de 18/12/2026, data-ex, resultados
-  e a taxa vigente do Tesouro Direto.
+- Aumentar ações para 20%-25%: inflação em queda consistente, sinalização crível de corte de juros, melhora fiscal e dólar mais comportado.
+- Reduzir ações para 0%-10%: piora fiscal, dólar acima de ~R$ 5,90 de forma persistente, alta forte de juros longos, ou corte relevante de dividendos/fato negativo em ISAE4/CMIG4.
+- Revisar esta recomendação: no próximo pregão útil (confirmar preço de abertura), em divulgação de resultados/fatos relevantes, ou se houver mudança de meta fiscal/tributária.
 
-----------------------------------------------------------------
-5) DISCLAIMER
-----------------------------------------------------------------
-Conteúdo informativo e educacional, não é recomendação personalizada de
-investimento. Rentabilidade passada não garante resultado futuro.
-Diversifique, faça o suitability e consulte um profissional certificado.
+Observação: conteúdo educativo/informativo, não é recomendação individual personalizada. Para decisão final, considere seu horizonte, liquidez, reserva de emergência, tributação e perfil de risco.

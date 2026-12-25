@@ -1,54 +1,147 @@
-# INVEST.txt — Resumo consolidado de notícias (18/12/2026)
-Fontes consultadas: Times Brasil (CNBC), CNN Brasil Money, Valor Econômico, InvestNews, Bloomberg Línea.
-Observação: resumo baseado nas manchetes e chamadas visíveis nas homepages no momento da coleta.
+RESUMO CONSOLIDADO DE NOTÍCIAS — INVESTIMENTOS, ECONOMIA E NEGÓCIOS
+Data da coleta: 25/12/2026
+Fontes consultadas (páginas iniciais / capas):
+  - Times Brasil (timesbrasil.com.br)
+  - CNN Brasil Money (cnnbrasil.com.br/money/)
+  - Valor Econômico (valor.globo.com)
+  - InvestNews (investnews.com.br)
+  - Bloomberg Línea (bloomberglinea.com.br)
+Nota: os números abaixo refletem manchetes e cotações exibidas nas capas, em horários distintos de atualização.
 
-## 1) Brasil — política, fiscal e Judiciário
-- **STF / caso Master e desdobramentos:** Destaques sobre investigações relacionadas ao caso Banco Master/BRB, incluindo decisão do STF para bloqueio de bens de Ibaneis Rocha e Antônio Rueda (Times Brasil/Valor) e movimentações envolvendo Vorcaro e questionamentos sobre passivos ligados ao Master no balanço do BRB (Bloomberg Línea/Valor/CNN Money). Governadora do DF afirmou que BRB continuará 100% público (CNN Money).
-- **STF / governança interna:** Fachin propôs prazo de 90 dias para análise de código de conduta no STF e defendeu transparência; também cobrou conclusão de julgamento no TSE sobre caso Deltan Dallagnol (Times Brasil/Valor). Houve menções a decisões/liminares envolvendo Dallagnol (Valor).
-- **Orçamento e regras fiscais:** Congresso aprovou LDO e definiu regras para cortes de emendas parlamentares (CNN Money). Arrecadação federal de novembro somou R$ 253,92 bilhões, recorde para o mês (Valor).
-- **Salário mínimo:** Projeção de salário mínimo de R$ 1.743 em 2027, ainda dependente de decreto (Times Brasil).
-- **Reforma tributária:** Debate sobre adaptação das empresas ao IBS/CBS mesmo com prazo maior para pagamento (Times Brasil); Receita restringiria uso de créditos para pagamento da CBS (Valor). Maioria no STF votou para manter cronograma da reforma tributária (Valor).
-- **Outros:** Governo assinou compra de mais 16 caças Gripen (R$ 12,2 bi), elevando frota para 52 aeronaves (Times Brasil). José Sarney transferido para hospital em SP com pneumonia e insuficiência cardíaca (Valor).
+======================================================================
+1. PANORAMA DE MERCADO (cotações exibidas nas capas)
+======================================================================
+- Ibovespa: 166.987,43 pts (+0,63% na Bloomberg Línea; Valor registra 166.987 pts em 23/12, +0,63%).
+- Dólar: R$ 5,6476 (-0,03%) na Bloomberg Línea; R$ 5,6773 (compra/venda, +0,54%) no Valor (24/12, 12h01); Times Brasil exibe Dólar Comercial a R$ 5,65 e Turismo a R$ 5,84.
+- Euro comercial: R$ 6,0759 (+0,81%, Valor); R$ 6,03 (Times Brasil).
+- Bitcoin: US$ 49.391,97 a US$ 50.073,79 (+1,6% a +1,7% no dia), após queda acumulada de cerca de 46% no ano.
+- Nasdaq Composite: 25.187,15 (+0,63%); S&P 500: 7.430,93 (+0,71%); Dow Jones: 50.539,15 (+0,86%); DAX: 26.305,62 (+1,41%); Nikkei: 60.615,39 (+0,70%).
+- Ações brasileiras na Bloomberg Línea: Petrobras PN R$ 41,04 (+0,59%), Vale ON R$ 55,10 (+0,29%), Itaú PN R$ 39,23 (+0,95%), Bradesco PN R$ 14,22 (+1,14%), Banco do Brasil ON R$ 14,44 (-0,41%), Nubank US$ 13,41 (+1,28%).
 
-## 2) Economia e política monetária (Brasil)
-- **Inflação e BC:** Banco Central prevê que inflação deve se distanciar “ainda mais” da meta; mercado elevou expectativas de inflação para 2027 e 2029 (CNN Money/Times Brasil destaque de análises). BC reduziu projeção de PIB para 2027 e previu inflação acima da meta (Bloomberg Línea). Análises apontam perda de credibilidade e debate sobre trajetória da Selic.
-- **Juros/Selic:** Mercado discute corte de juros mais cedo após declarações de Trabuco; ao mesmo tempo, há leituras de que BC pode manter Selic estável por mais tempo diante de atividade fraca e IPCA alto (CNN Money/Bloomberg Línea).
-- **Crédito e habitação:** FGTS/Conselho Curador aprovou redução de juros e aumento de limites em faixas do Minha Casa Minha Vida (CNN Money/Valor).
+======================================================================
+2. PRINCIPAIS TEMAS CONSOLIDADOS (presentes em mais de um veículo)
+======================================================================
 
-## 3) Mercados e investimentos
-- **Bolsas e câmbio (Brasil):** Ibovespa operava em queda no dia; dólar ensaiava recuperação frente ao real (Times Brasil/Valor). Cotações de referência nas homepages indicavam dólar comercial em torno de R$ 5,68.
-- **Wall Street / juros EUA:** Futuros do Nasdaq-100 pressionados por queda das ações da Micron após resultados/projeções (Times Brasil). Treasuries de 10 anos oscilando abaixo de 5% (Times Brasil). Títulos dos EUA atraem investidores com juros de 5% após período de perdas (Bloomberg Línea). Bloomberg Línea também destacou maior vencimento de opções da história em Wall Street (“triple witching”, ~US$ 7,6 tri citados no Times Brasil).
-- **Petróleo e geopolítica:** Petróleo Brent perto de US$ 90 com expansão de ataques a petroleiros iranianos para além do Estreito de Ormuz (Times Brasil). Outras notas apontam tensões no Oriente Médio influenciando preços (CNN Money).
-- **Cripto:** Bitcoin em queda/volatilidade nas cotações exibidas (Bloomberg Línea mostrava queda no dia; Times Brasil mostrava alta pontual no ticker). Reportagens citam “bear market” mais longo do bitcoin e discussões sobre regulação/staking (Times Brasil/Bloomberg Línea).
+A) Transição de governo e equipe econômica de Lula 4
+- Trabuco anunciou a equipe econômica: Samuel Pessôa na Secretaria de Política Econômica (Fazenda) e George Santoro na Secretaria Executiva; Rui Costa foi nomeado ministro de Minas e Energia (Bloomberg Línea).
+- A nova equipe herda um Orçamento de R$ 2,8 trilhões para 2027, com apenas 10,6% dos gastos passíveis de remanejamento, R$ 300,5 bilhões em despesas discricionárias (incluindo R$ 57,4 bilhões em emendas parlamentares) e R$ 2,8 trilhões em gastos primários (CNN Money e Times Brasil).
+- O mercado afasta o temor de alta de juros e passa a debater um corte mais cedo da Selic após a indicação de Trabuco; juros tiveram queda firme com Pessôa na Fazenda (CNN Money, Valor).
+- Contraponto: JPMorgan projeta cenário pouco otimista para 2027, e Cassiana Fernandez ("Não descartaria uma recessão também em 2027") e Henrique Meirelles alertam para riscos se persistir o "Plano Moretti"; inflação e fragilidade fiscal limitam espaço para reduzir a Selic em 2027 (CNN Money, Valor).
+- Lula, no pronunciamento de Natal, prometeu tarifa zero no transporte público aos fins de semana em 2027 e redução do preço dos alimentos; citou aumento de vagas de trabalho e desafio de melhorar a qualidade do emprego (Valor, CNN Brasil).
+- Decreto oficializa salário mínimo de R$ 1.743 em 2027 (alta de 7,5%), com impacto em aposentadorias, abono, seguro-desemprego e contribuição do MEI (Valor, InvestNews, Times Brasil).
 
-## 4) Empresas e negócios (destaques)
-- **Raízen:** Concluiu maior recuperação extrajudicial do país (Pipeline/Valor) e fez/planejou oferta de títulos no contexto da reestruturação (Bloomberg Línea). “Nova Raízen” estreia na B3 e gera dúvidas sobre impactos para acionistas e detentores de dívida (InvestNews). Interesse de grupos (BTG, J&F, etc.) por ativos/distribuidora foi citado (Bloomberg Línea).
-- **CSN:** Negocia empréstimo de até R$ 6 bilhões com bancos para aliviar caixa (InvestNews/Bloomberg Línea).
-- **Biolab/MedQuímica:** Biolab comprou MedQuímica (da Lupin) e ampliou presença em genéricos (Valor/InvestNews).
-- **Boticário (Grupo):** Destaques sobre escala do negócio (R$ 38 bi em vendas) e força da marca Malbec (InvestNews/Bloomberg Línea).
-- **Motiva/ViaMobilidade:** Crise nos trens de São Paulo vista como ponto sensível para a Motiva (InvestNews).
-- **Invepar/GRU Airport:** Invepar aprovou dar participação no Aeroporto de Guarulhos como garantia a bancos (InvestNews).
-- **JBS:** CEO alertou que exportar alimentos não basta; Austrália contratou financiamento para parceria na Indonésia (InvestNews/Times Brasil). Mudanças de governança/gestão também apareceram em notas (InvestNews).
-- **Braskem/Petrobras:** Braskem obteve novo prazo para reestruturar dívidas; Petrobras deve analisar aporte de US$ 1,3 bilhão (Times Brasil).
-- **Varejo/consumo:** Setor de shoppings e varejo físico em debate frente ao e-commerce (CNN Money vídeos/destaques). Nike com trimestre fraco e queda nas ações (Bloomberg Línea).
-- **Outros:** Latam atingiu 400 aeronaves (Times Brasil). BYD ampliou participação e virou 3ª mais vendida no mês no Brasil (Bloomberg Línea). Trousseau teve ano recorde em hotéis e avalia produção fora para competir nos EUA (Bloomberg Línea).
+B) Reforma tributária, agenda fiscal e legislação
+- Adiamento da reforma tributária para março de 2027 pode ter impacto fiscal de até R$ 11,3 bilhões em 2027, segundo estimativa do governo; eleições e fim da escala 6x1 pesaram na decisão (Times Brasil, InvestNews, CNN Money).
+- Levantamento do Valor aponta 96 tópicos pendentes de regulamentação na reforma; na semana foram publicadas normas para importadores, construção civil, imobiliárias e seguros.
+- Liminares derrubam medida do pacote de ajuste fiscal (Valor); quatro em cada dez empresas já desistiram do "Simples híbrido" (InvestNews); ITCM muda em 2027, mas seis estados ainda não atualizaram alíquotas (InvestNews).
+- IPCA-15 reacende temor do mercado sobre o efeito inflacionário do fim da escala 6x1 (Valor Intraday).
 
-## 5) Tecnologia, IA e setor digital
-- **IA e chips:** Micron no foco do mercado (queda após resultados/projeções; impacto em futuros de Nasdaq). Ações ligadas à IA seguem voláteis; debate sobre sustentabilidade dos investimentos em IA aparece em várias chamadas (CNN Money/Bloomberg Línea/Valor/InvestNews contextos de mercado).
-- **Nvidia:** Notícias sobre pressão regulatória/reputação em Washington e volatilidade das ações (CNN Money/Bloomberg Línea).
-- **Plataformas e regulação:** TikTok multado em € 1,91 bilhão na UE por recursos considerados viciantes (Bloomberg Línea). Google fechou acordo de US$ 1 bilhão e permitirá que escolas limitem uso de IA nas buscas (Bloomberg Línea). Meta registrou falhas em apps (Bloomberg Línea).
-- **Cibersegurança:** Empresas transformando ataques hackers com IA em negócio (CNN Money).
+C) Juros globais, dívida e perspectivas para 2027
+- O Fed elevou a taxa em 0,25 ponto e prevê mais dois aumentos em 2027; economistas divergem sobre 2027, com projeções que vão de juros em 3,25% a 5%, enquanto investidores cobram retorno das centenas de bilhões aplicados em IA (Bloomberg Línea).
+- Títulos do Tesouro dos EUA atraem investidores com juros de 5% após seis anos de perdas; dívida global chega a US$ 372 trilhões e empresas mais frágeis enfrentam US$ 2,1 trilhões em vencimentos até 2030 (Bloomberg Línea).
+- Juros altos nos EUA podem acelerar aquisições e a expansão do crédito privado no Brasil em 2027 (Times Brasil); "Não há negócio que se sustente com Selic maior de 10%" é o alerta de conselheiro ouvido pela CNN Money.
+- Para o real: Neuberger e GMO alertam que o real entra em 2027 mais dependente de juros elevados e cautela com o carry trade após prejuízos em 2026 (Valor Intraday); Bloomberg Intelligence classifica o real como a moeda mais exposta a riscos na região em 2027; gestoras como Pimco e BlackRock adotam cautela com emergentes, com o Brasil no radar (Bloomberg Línea).
+- Inflação ganha força na América Latina e se distancia das metas dos bancos centrais (Bloomberg Línea); custo de vida na Grande São Paulo subiu 5,11% em 12 meses, segundo FecomercioSP (CNN Money e Times Brasil).
 
-## 6) Internacional (panorama)
-- **EUA:** Debate sobre juros, inflação e impacto de energia; tensões políticas e regulatórias sobre tecnologia/IA; mercado de títulos e dólar fortes em alguns momentos (CNN Money/Bloomberg Línea).
-- **América Latina:** Chile sob pressão econômica com mudança de equipe no governo; inflação regional ganhando força; Bolívia aprovou lei para atrair capital privado (Bloomberg Línea).
-- **Energia/geopolítica:** América Latina amplia produção de petróleo e gás em cenário de crise global de oferta (Bloomberg Línea). Conflitos/tensões no Oriente Médio seguem afetando petróleo.
+D) Inteligência artificial, chips e regulação tech
+- Trump sanciona lei que restringe o acesso da China a chips de IA; Pequim alerta para contramedidas, e ações de fabricantes de chips caem (CNN Money, Valor, Bloomberg Línea). A CNN analisa como o Brasil pode ser afetado pela proibição de exportações de chips de IA pelos EUA.
+- A corrida por quase US$ 1 trilhão em dívida para financiar IA deve elevar o custo global do crédito; ações de IA sustentam Wall Street na véspera do Natal, mas dividem analistas sobre retorno e sustentabilidade (Bloomberg Línea). Nvidia acumula perda de 50% desde o pico e tem nota de crédito rebaixada pela S&P por falhas de governança (Bloomberg Línea).
+- Regulação e segurança: TikTok é multado em € 1,91 bilhão na União Europeia; óculos inteligentes da Meta são proibidos na Holanda por violação de privacidade (Bloomberg Línea, Times Brasil); onda de ciberataques com IA eleva risco para empresas e governos, e o Brasil tem 72% mais ataques digitais que a média mundial (Bloomberg Línea, Times Brasil, CNN Money).
+- Papa Leão XIV usa a missa de Natal para alertar sobre riscos da IA e concentração de poder (Valor, Times Brasil). OpenAI reforça segurança e lança programa Voyager de acesso antecipado a empresas; IPO da Anthropic atrai mais demanda de varejo que o da SpaceX, e a empresa tem BDRs negociados na B3 (Bloomberg Línea, CNN Money).
+- Indústria e big techs pedem mais tempo para o PL da Inteligência Artificial (CNN Brasil); Secretário do GSI diz que avanço da IA pode acelerar mudanças nos sistemas de segurança digital do Brasil (Times Brasil).
 
-## 7) Temas transversais observados
-- **Reforma tributária e custo de compliance:** empresas se preparam para IBS/CBS, mudanças em créditos e apuração assistida.
-- **Endividamento e reestruturações:** casos de grandes grupos (Raízen, CSN, Braskem, varejo) indicam ambiente de crédito mais apertado.
-- **IA como motor e risco de mercado:** entusiasmo com semicondutores/IA convive com receios de valuations e regulação.
-- **Risco geopolítico e commodities:** petróleo sensível a conflitos; impacto potencial sobre inflação global.
+E) Empresas, crédito e investimentos no Brasil
+- Casas Bahia busca renegociar R$ 15,5 bilhões em dívidas (InvestNews); Raízen faz oferta de até R$ 10 bilhões em títulos como parte da reestruturação de dívida (Bloomberg Línea); onda de recuperações judiciais atinge grandes marcas (CNN Money).
+- BRB: Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do banco, e lei foi publicada em edição extra do Diário Oficial (Valor, Times Brasil). No caso Master, Fachin promete rigor na análise do pedido para tirar Mendonça da relatoria, e a PGR propõe excluir quatro ministros de eventual sorteio (Times Brasil).
+- CVM amplia de 15% para 20%, em caráter experimental, o limite de RLP no minicontrato de Ibovespa (Valor).
+- Investimentos: ETFs de renda fixa mais que dobram na B3 com vantagem fiscal (IR de 15%) no curto prazo; ETF de ouro sobe 126% em 3 anos e atrai 135 mil cotistas; crianças e adolescentes já investem R$ 3,5 bilhões em ações, FIIs e ETFs; bancos cortam rentabilidade de LCIs e LCAs na corrida pela isenção; liquidação do BMP pelo BC acende alerta sobre riscos em FIDCs (InvestNews).
+- Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras; fusões e aquisições devem movimentar US$ 5,6 trilhões em 2026 e podem bater recorde (InvestNews, Valor).
+- Agro e commodities: Vale, BHP e Rio Tinto disputam cobre na América do Sul (InvestNews); CEO da JBS alerta que só exportar alimentos já não basta; clima seco no Brasil impulsiona preços da soja em Chicago; UE mantém proibição de importação de aves do Brasil; JBS e National Beef são alvo de nova investigação dos EUA; Raízen e crise financeira no agro (Bloomberg Línea, InvestNews).
+- Outras empresas: ASC Brands fecha acordo com Mondelez e prevê relançar Ping Pong e Ploc no 1º semestre de 2027; "Está ficando mais complexo vender cerveja"; Petrobras reverte ciclo de desinvestimentos e volta a setores estratégicos; Stellantis busca tecnologia chinesa (Huawei/JAC) para recuperar a Maserati; Shell obtém direitos sobre campo de gás na Venezuela (Valor, CNN Money, Bloomberg Línea).
 
----
-Resumo gerado automaticamente a partir das páginas iniciais das fontes em 18/12/2026. Para detalhes completos, consultar as matérias originais em cada site.
+F) Consumo, inflação de alimentos e economia real
+- Brasil se aproxima da nona maior economia do mundo no 3º trimestre, com dólar e queda na atividade como desafios para confirmar projeções do FMI (Valor).
+- Canetas emagrecedoras (GLP-1) mudam hábitos: 41% das famílias adaptam a ceia de Natal, e consultoria britânica estima redução de milhões de reais em gastos com alimentos festivos; surgem buffets de comida à vontade como paradoxo do Ozempic (Times Brasil, Bloomberg Línea).
+- Brasileiro prioriza guardar dinheiro e pagar dívidas com o 13º salário antes de gastar no Natal (Times Brasil, exclusivo).
+- Outros indicadores: Mosaic vê produtor adiando compra de fertilizantes, mas podendo pagar mais em 2027 (CNN Brasil); BradSaúde vê pressão sobre planos de saúde com desaceleração do PIB e escala 5x2; custo do transporte internacional pesa sobre contas externas (CNN Brasil).
+
+G) Cripto e geopolítica
+- Bitcoin oscila perto de US$ 49,5 mil a US$ 50 mil após bear market mais longo da história (-46% no ano); Mercado Bitcoin projeta retorno a US$ 80 mil em 2027; CMN proíbe derivativos ligados a eventos; stablecoins avançam em pagamentos internacionais e reforçam demanda por dólar; ETFs "zumbis" marcam o efeito da corrida de Wall Street por cripto (Times Brasil, Bloomberg Línea).
+- EXCLUSIVO CNBC: o "xeique espião" dos Emirados (Tahnoon bin Zayed Al Nahyan) desiste de fatia de 49% no banco de criptomoedas da família Trump; Polícia Federal acusa o ex-ministro Paulo Guedes de crimes financeiros ligados a suposto esquema de fraude com cripto (Times Brasil, Bloomberg Línea).
+- Trump cogita ação militar contra Cuba; democratas nos EUA dizem que se oporão, e China cobra fim das ameaças (Valor, Bloomberg Línea, InvestNews, Times Brasil). Finlândia diz ter abatido provável míssil de cruzeiro russo em seu espaço aéreo e convoca embaixadora de Moscou (Valor, Times Brasil).
+- China prorroga trégua comercial com os EUA, mas mantém pressão sobre Trump por chips; economia argentina recua 1,8% em outubro; Paraguai testa Wall Street com emissão de US$ 2 bilhões em títulos (Bloomberg Línea).
+- Saúde e clima: nova variante da covid-19 está presente em todo o Brasil (Fiocruz) e avanço da mpox aumenta pressão por vacinas às vésperas do Carnaval (Valor, Bloomberg Línea); onda de calor atinge 16 estados e o DF com alerta vermelho e máximas acima de 40°C (Times Brasil, Valor).
+
+======================================================================
+3. RESUMO POR VEÍCULO
+======================================================================
+
+[TIMES BRASIL | timesbrasil.com.br]
+1. EXCLUSIVO CNBC: "Xeique espião" dos Emirados desiste de fatia de 49% do banco de criptomoedas da família Trump.
+2. Trump sanciona lei agrícola, reforça rede de segurança ao setor e adia cortes no programa de assistência alimentar (SNAP).
+3. CNBC: boom da Bolsa, bônus em fábricas de chips e IA no K-pop mostram como tecnologia mudou a Coreia do Sul em 2026.
+4. Fachin promete serenidade e rigor jurídico na análise do pedido para tirar Mendonça do caso Master; PGR propõe excluir quatro ministros de sorteio para relatoria.
+5. Orçamento 2027: Trabuco herda R$ 2,8 trilhões em gastos primários, com apenas 10,6% passíveis de remanejamento; BRB tem lei da estatal publicada.
+6. Juros em alta nos EUA podem acelerar aquisições e expansão do crédito privado no Brasil em 2027.
+7. Custo de vida na Grande São Paulo sobe 5,11% em 12 meses; Reforma Tributária adiada para março pode ter impacto fiscal de até R$ 11,3 bilhões em 2027.
+8. Exclusivos: avanço da IA pode acelerar mudanças na segurança digital do Brasil (GSI); Brasil tem 72% mais ataques digitais que a média mundial; brasileiro prioriza poupar e pagar dívidas com o 13º.
+9. Cripto Brasil: stablecoins avançam em pagamentos internacionais e reforçam demanda por dólar; CMN proíbe derivativos ligados a eventos.
+10. Mundo: Finlândia abate possível míssil russo e convoca embaixadora; China cobra fim de ameaças dos EUA a Cuba; Papa Leão XIV alerta sobre IA na missa de Natal; Meta suspende venda de óculos inteligentes na Holanda; Coreia do Sul suspeita de ataque hacker com IA que expôs dados de 860 mil viajantes.
+11. Decreto do salário mínimo 2027 (R$ 1.743, +7,5%) e calendário da B3 no fim de ano estão entre as mais lidas.
+
+[CNN BRASIL MONEY | cnnbrasil.com.br/money/]
+1. Trabuco herdará Orçamento de R$ 2,8 trilhões com apenas 10,6% dos gastos passíveis de remanejamento; R$ 300,5 bilhões em despesas discricionárias, incluindo R$ 57,4 bilhões em emendas.
+2. "Não descartaria uma recessão também em 2027", diz Cassiana Fernandez (JPMorgan); previsões pouco otimistas para o Brasil.
+3. Mercado afasta temor de alta de juros e debate corte mais cedo após Trabuco.
+4. Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para reação e CNN analisa impacto ao Brasil.
+5. Petrobras reverte ciclo de desinvestimentos e volta a setores estratégicos.
+6. Custo de vida em São Paulo sobe 5,11% em 12 meses (FecomercioSP); eleições e fim da escala 6x1 pesaram para adiar a reforma tributária, avalia Appy.
+7. Nova onda de tensão no Oriente Médio freia queda do petróleo.
+8. Análise: Trabuco prega harmonia com o BC, mas a batalha é fiscal; O juro alto já cobra a conta e 2027 vai cobrar mais.
+9. Colunas: BradSaúde vê pressão sobre planos com desaceleração do PIB e escala 5x2; custo do transporte internacional consome ganhos da balança comercial; verão intenso e El Niño podem pesar na conta de energia de 2027.
+10. Spotlight IA: seres humanos são os principais riscos em ataques hackers com IA; agentes da Anthropic podem agir por conta própria.
+
+[VALOR ECONÔMICO | valor.globo.com]
+1. Brasil se aproxima da nona maior economia do mundo no 3º tri; dólar e queda na atividade desafiam projeções do FMI.
+2. Lula promete tarifa zero no transporte público e redução do preço dos alimentos em 2027; decreto oficializa salário mínimo de 2027.
+3. Reforma tributária tem 96 tópicos pendentes de regulamentação; liminares derrubam medida do pacote de ajuste fiscal.
+4. FT: vencedores e perdedores do mercado de ações em 2026; ações de fabricantes de chips caem com restrições dos EUA.
+5. Intraday: inflação e fragilidade fiscal limitam queda da Selic em 2027; Neuberger alerta sobre cautela com o carry trade do real; real entra em 2027 mais dependente de juros altos (GMO); juros caem com Pessôa na Fazenda.
+6. Câmara do DF aprova estatal para assumir obrigações do BRB; bancos enfrentam suspeita de litigância predatória; CVM amplia limite de RLP de 15% para 20% no minicontrato de Ibovespa.
+7. Fusões e aquisições devem movimentar US$ 5,6 tri em 2026 e podem bater recorde.
+8. Empresas: ASC Brands fecha acordo com Mondelez e prevê relançar Ping Pong e Ploc em 2027; "Está ficando mais complexo vender cerveja"; IA evitou 250 horas de paradas não planejadas na fábrica da Novelis.
+9. Mundo: Trump vai sancionar lei contra chips para a China; democratas se opõem a ação militar dos EUA em Cuba; Finlândia diz ter abatido provável míssil russo; Papa Leão XIV faz apelo de Natal sobre riscos da IA.
+10. Mais lidas incluem ainda a retrospectiva 2026 (reviravoltas políticas no Brasil e mundo em conflito) e a nova variante da covid-19 em todo o país (Fiocruz).
+
+[INVESTNEWS | investnews.com.br]
+1. Onda de calor à parte, 2026 foi um bom ano para as mudanças climáticas; OMM prevê calor excepcional nos próximos meses; expansão da energia solar no Brasil deve encolher em 2027 pelo 3º ano seguido.
+2. Da soja no Brasil aos tribunais dos EUA, a Monsanto ainda pesa na Bayer; crise da Braskem pesou na decisão de encarecer resina nos EUA e Canadá.
+3. Lula assina decreto que fixa salário mínimo de 2027 em R$ 1.743; adiamento da reforma tributária pode custar R$ 11,3 bilhões ao governo em 2027.
+4. Vale, BHP e Rio Tinto: a corrida pelo cobre na América do Sul; alerta do CEO da JBS ao Brasil ("só exportar alimentos já não basta").
+5. Casas Bahia: plano para renegociar R$ 15,5 bilhões em dívidas; trens de São Paulo se tornam calcanhar de Aquiles da Motiva.
+6. Investimentos: ETFs de renda fixa mais que dobram na B3 com IR de 15% para o curto prazo; ETF com hedge cambial para bolsa americana; ETF de ouro sobe 126% em 3 anos e atrai 135 mil cotistas; crianças e adolescentes já investem R$ 3,5 bilhões em ações, FIIs e ETFs.
+7. Bancos cortam rentabilidade de LCIs e LCAs na corrida pela isenção; liquidação do BMP pelo BC acende alerta sobre riscos em FIDCs; mudanças no Minha Casa, Minha Vida impulsionam incorporadoras.
+8. Descomplica PJ: quatro em cada dez empresas desistiram do Simples híbrido; fim da escala 6x1 e impacto no custo da folha; ITCM muda em 2027.
+9. WSJ (via InvestNews): era da tecnologia barata chegou ao fim (PlayStation a R$ 5 mil); Apple perde poder de negociação com fabricantes de chips; golpes online viraram o crime mais lucrativo do mundo.
+10. Economia: pane no controle aéreo dos EUA expõe limites da rede; calendário do Copom 2027; segunda parcela do 13º salário.
+
+[BLOOMBERG LÍNEA | bloomberglinea.com.br]
+1. Juros e aposta em IA ampliam divergências em Wall St sobre 2027 após ano turbulento (projeções para o Fed entre 3,25% e 5%); ações de tecnologia sustentam recuperação na véspera do Natal.
+2. Dívida global chega a US$ 372 tri com vencimentos recordes em 2027; empresas frágeis têm US$ 2,1 tri a vencer até 2030; corrida por quase US$ 1 tri em dívida para financiar IA deve encarecer crédito.
+3. Fed elevou juros em 0,25 p.p. e prevê mais dois aumentos em 2027; títulos dos EUA com juros de 5% atraem investidores; ouro cai com aperto monetário.
+4. Brasil: Trabuco anuncia equipe econômica com Samuel Pessôa e George Santoro; Lula começa a formatar debate sobre sucessão; PF acusa ex-ministro Paulo Guedes de crimes relacionados a cripto; real é a moeda mais exposta a riscos na região em 2027 (BI); Pimco e BlackRock cautelosas com emergentes.
+5. Mercado: gestora Vista faz parceria com XP Asset após perdas de 46% no ano; Petrobras lidera lista das 10 empresas mais valiosas da América Latina; Brasil planeja primeira emissão de "panda bond" de até 5 bilhões de yuans; S&P rebaixa nota da Nvidia; Tesla e SpaceX encerram negociações de fusão por impasse em valuation.
+6. Empresas e agro: Raízen oferta de até R$ 10 bi em títulos; Stellantis busca tecnologia chinesa para recuperar Maserati; soja recupera preços com clima seco no Brasil; UE vota manter proibição de aves brasileiras; Bunge encerra trading de açúcar; JBS e National Beef sob investigação dos EUA.
+7. Tech: TikTok multado em € 1,91 bi na UE; óculos inteligentes da Meta proibidos na Holanda; robô humanoide doméstico de US$ 50 mil da Amazon; OpenAI lança programa Voyager e reforça segurança; onda de ciberataques com IA; Siemens vê fábrica sem humanos ainda distante.
+8. Cripto: Bitcoin acumula queda de 46% no bear market mais longo da história; Mercado Bitcoin prevê US$ 80 mil em 2027; ETFs "zumbis" e efeito da corrida de Wall Street por cripto; BDRs da Anthropic negociados na B3.
+9. Consumo e estilo de vida: canetas emagrecedoras reduzem gastos de fim de ano e transformam supermercados; bilheteria de Hollywood supera US$ 10 bilhões pela primeira vez desde 2019; Shopping Leblon aposta em alta renda para R$ 2 bi em vendas em 2027; Aurora fatura R$ 874,8 milhões.
+10. Internacional: Trump cogita atacar Cuba e ilha aposta em guerrilha; derrota eleitoral de Trump enfraquece presidente e muda equilíbrio de poder nos EUA; China prorroga trégua comercial mas pressiona por chips; Goldman Sachs sob pressão política por negócios com o Pentágono; gastos de consumidores dos EUA sobem em novembro com inflação em desaceleração; economia argentina recua 1,8% em outubro; avanço da mpox no Brasil pressiona vacinação antes do Carnaval.
+
+======================================================================
+4. LEITURA CONSOLIDADA (síntese)
+======================================================================
+O dia é dominado pela transição para o governo Lula 4 e pelo desenho da política econômica de 2027: a indicação de Samuel Pessôa para a Fazenda e a equipe de Trabuco são lidas com alívio pelo mercado (juros em queda, debate sobre corte antecipado da Selic), mas convivem com um Orçamento rígido de R$ 2,8 trilhões, apenas 10,6% de gastos remanejáveis, inflação resiliente (IPCA-15, fim da 6x1) e advertências de JPMorgan, Meirelles e gestores sobre risco de recessão ou de juros altos por mais tempo. A reforma tributária, adiada para março, e o pacote fiscal seguem como pontos de tensão (impacto de R$ 11,3 bi e 96 tópicos pendentes de regulamentação).
+
+No exterior, o eixo juros altos + IA define o humor de Wall Street: o Fed já subiu 0,25 p.p. e projeta mais dois aumentos em 2027, enquanto a dúvida sobre o retorno de quase US$ 1 trilhão em dívida para infraestrutura de IA divide projeções (3,25% a 5%) e derrubou a Nvidia do pico. Restrições dos EUA a chips para a China e tensões geopolíticas (Cuba, Finlândia/Rússia) completam o cenário de risco. Para o Brasil, o real aparece como a moeda latino-americana mais exposta em 2027, dependente de juros elevados e do comportamento do carry trade.
+
+No micro, o consumo mostra sinais de mudança (canetas GLP-1 alterando compras de Natal, 13º direcionado a poupança e dívida), enquanto empresas endividadas (Casas Bahia, Raízen) e o agro enfrentam reestruturações; por outro lado, ETFs de renda fixa, ouro e o mercado de fusões e aquisições (US$ 5,6 tri) seguem atraentes. Cripto permanece em bear market prolongado, com cerca de -46% no ano e regeneração regulatória (CMN, derivativos; stablecoins; BDRs da Anthropic).
